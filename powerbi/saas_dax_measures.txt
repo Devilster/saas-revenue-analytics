@@ -1,0 +1,139 @@
+==============================================================================
+SAAS RECURRING REVENUE & PRODUCT ENGAGEMENT ANALYTICS PLATFORM (SRREAP)
+Power BI Ready-to-Use SaaS DAX Measures Reference Sheet
+Author: Antigravity Portfolio Architect
+==============================================================================
+
+This reference sheet contains highly specialized B2B SaaS (Software-as-a-Service) 
+DAX formulas to model recurring subscriptions, churn risk, and unit economics.
+
+Tip: Store all these measures inside a dedicated blank table named "_SaaS_Measures" 
+to maintain clear visual hierarchy.
+
+------------------------------------------------------------------------------
+SECTION 1: RECURRING REVENUE & CONTRACT VALUATIONS
+------------------------------------------------------------------------------
+
+[Measure] Current MRR
+Description: Monthly Recurring Revenue (Current active subscription run-rate).
+Formula:
+Current MRR = SUM(fact_subscriptions[mrr_amount])
+
+[Measure] ARR (Annual Run Rate)
+Description: Annualized Run Rate extrapolation based on current month's active MRR.
+Formula:
+ARR (Annual Run Rate) = [Current MRR] * 12
+
+[Measure] Active Subscriber Logos
+Description: Unique corporate accounts paying a subscription that month.
+Formula:
+Active Subscriber Logos = DISTINCTCOUNT(fact_subscriptions[customer_id])
+
+[Measure] ARPU (Average Revenue Per User/Logo)
+Description: Average subscription value generated per customer account.
+Formula:
+ARPU = DIVIDE([Current MRR], [Active Subscriber Logos], 0)
+
+------------------------------------------------------------------------------
+SECTION 2: TIME INTELLIGENCE & REVENUE GROWTH (YoY, MoM)
+------------------------------------------------------------------------------
+
+[Measure] MRR Prior Month
+Description: Net subscription recurring revenue during the immediate previous month.
+Formula:
+MRR Prior Month = CALCULATE([Current MRR], DATEADD(dim_dates[date], -1, MONTH))
+
+[Measure] MoM MRR Growth %
+Description: Percentage velocity change in MRR Month-over-Month.
+Formula:
+MoM MRR Growth % = 
+DIVIDE(
+    [Current MRR] - [MRR Prior Month], 
+    [MRR Prior Month], 
+    0
+)
+
+------------------------------------------------------------------------------
+SECTION 3: SAAS UNIT ECONOMICS (LTV & CAC RATIOS)
+------------------------------------------------------------------------------
+
+[Measure] Average CAC
+Description: Average Customer Acquisition Cost across all acquisition channels.
+Formula:
+Average CAC = AVERAGE(dim_customers[cac])
+
+[Measure] Monthly Logo Churn Rate %
+Description: Percentage rate of cancellations against starting subscriber volume.
+Formula:
+Monthly Logo Churn Rate % = 
+DIVIDE(
+    SUM(v_saas_metrics[churned_logos]), 
+    SUM(v_saas_metrics[active_logos]), 
+    0
+)
+
+[Measure] Customer Lifetime Value (LTV)
+Description: Financial estimation of total customer lifetime revenue contribution.
+Formula:
+Customer Lifetime Value (LTV) = DIVIDE([ARPU], [Monthly Logo Churn Rate %], 0)
+
+[Measure] LTV to CAC Ratio
+Description: Evaluates marketing efficiency (VC target is >3.0x; higher is better).
+Formula:
+LTV to CAC Ratio = DIVIDE([Customer Lifetime Value (LTV)], [Average CAC], 0)
+
+------------------------------------------------------------------------------
+SECTION 4: PRODUCT FEATURE ENGAGEMENT TRACKING
+------------------------------------------------------------------------------
+
+[Measure] Average Monthly Logins
+Description: Average login count per subscriber account.
+Formula:
+Average Monthly Logins = AVERAGE(fact_usage_summary[login_count])
+
+[Measure] Total Feature Clicks
+Description: Aggregated volume of system-wide customer feature interactions.
+Formula:
+Total Feature Clicks = 
+SUM(fact_usage_summary[clicks_dashboard]) + 
+SUM(fact_usage_summary[clicks_reports]) + 
+SUM(fact_usage_summary[clicks_integrations]) + 
+SUM(fact_usage_summary[clicks_settings])
+
+[Measure] Integrations Adoption %
+Description: Percentage of overall feature engagement dedicated to high-value API/Syncs.
+Formula:
+Integrations Adoption % = 
+DIVIDE(
+    SUM(fact_usage_summary[clicks_integrations]), 
+    [Total Feature Clicks], 
+    0
+)
+
+[Measure] Reports Export Adoption %
+Description: Percentage of overall feature engagement dedicated to exports and analytics.
+Formula:
+Reports Export Adoption % = 
+DIVIDE(
+    SUM(fact_usage_summary[clicks_reports]), 
+    [Total Feature Clicks], 
+    0
+)
+
+------------------------------------------------------------------------------
+SECTION 5: ACCOUNT SUCCESS & ALERT CARD STATUS
+------------------------------------------------------------------------------
+
+[Measure] Target LTV to CAC Status
+Description: Dynamic warning status evaluating unit economic health.
+Formula:
+Target LTV to CAC Status = 
+VAR Ratio = [LTV to CAC Ratio]
+RETURN
+    IF(
+        ISBLANK(Ratio) || Ratio = 0, "⚪ N/A",
+        IF(Ratio >= 3.00, "🟢 Highly Profitable (>3.0x)",
+        IF(Ratio >= 1.50, "🟡 Margin Squeeze (1.5x-3.0x)",
+        "🔴 Customer Acquisition Burn (<1.5x)"))
+    )
+==============================================================================

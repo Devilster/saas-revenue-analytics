@@ -1,0 +1,4 @@
+plan_id,plan_name,monthly_price,seat_limit
+P_STARTER,Starter Plan,49.0,5
+P_PRO,Professional Plan,199.0,20
+P_ENTERPRISE,Enterprise Plan,999.0,100

@@ -1,0 +1,2501 @@
+customer_id,company_name,industry,signup_date,acquisition_channel,cac
+C20001,Zenith Ventures 71,Technology,2024-09-28,Outbound Sales,765.26
+C20002,Core Corp 92,Education,2025-03-05,SEO,41.97
+C20003,Quantum Systems 83,Technology,2023-12-03,Inbound Sales,325.99
+C20004,Stellar Logistics 39,Education,2023-09-11,Inbound Sales,294.32
+C20005,Vivid Corp 44,Technology,2024-04-10,SEO,47.87
+C20006,Acme Tech 33,Education,2024-07-31,Inbound Sales,311.19
+C20007,Core Industries 21,Retail,2024-04-28,Referral,15.79
+C20008,Nova Global 26,Logistics,2023-08-13,Inbound Sales,341.11
+C20009,Nova Ventures 11,Logistics,2023-09-26,SEO,40.05
+C20010,Helix Corp 93,Technology,2023-11-13,PPC,146.04
+C20011,Stellar Global 15,Education,2024-01-11,SEO,37.99
+C20012,Nova Corp 64,Retail,2023-07-12,Referral,33.06
+C20013,Quantum Tech 39,Technology,2023-06-17,Outbound Sales,904.14
+C20014,Apex Tech 12,Retail,2023-09-07,Inbound Sales,436.4
+C20015,Stellar Industries 41,Healthcare,2024-03-16,Referral,22.56
+C20016,Core Ventures 22,Education,2023-06-02,SEO,36.78
+C20017,Vivid Corp 58,Retail,2024-05-26,SEO,49.71
+C20018,Apex Systems 58,Retail,2023-09-30,PPC,146.05
+C20019,Nova Solutions 89,Education,2023-05-15,PPC,148.23
+C20020,Apex Solutions 68,Education,2023-03-26,Outbound Sales,790.91
+C20021,Zenith Corp 42,Education,2023-09-19,SEO,56.55
+C20022,Zenith Ventures 50,Technology,2023-08-15,PPC,122.9
+C20023,Vivid Industries 67,Retail,2023-11-18,SEO,40.87
+C20024,Acme Systems 88,Retail,2024-10-08,SEO,51.61
+C20025,Stellar Ventures 16,Technology,2024-03-05,Outbound Sales,638.68
+C20026,Nova Systems 87,Education,2024-02-14,SEO,39.92
+C20027,Core Solutions 82,Healthcare,2023-08-12,Referral,17.18
+C20028,Apex Logistics 63,Healthcare,2024-03-04,Referral,22.93
+C20029,Core Industries 54,Technology,2024-10-09,Outbound Sales,795.0
+C20030,Helix Ventures 46,Finance,2023-12-04,SEO,44.23
+C20031,Apex Global 73,Technology,2024-01-25,Inbound Sales,423.22
+C20032,Core Systems 44,Healthcare,2023-07-19,Referral,35.65
+C20033,Zenith Global 62,Technology,2023-12-23,Outbound Sales,553.72
+C20034,Vivid Logistics 44,Healthcare,2023-10-20,Outbound Sales,748.71
+C20035,Core Industries 16,Logistics,2023-10-12,SEO,40.02
+C20036,Apex Logistics 47,Retail,2023-11-23,Inbound Sales,366.91
+C20037,Vivid Global 31,Education,2024-09-09,Inbound Sales,305.68
+C20038,Summit Global 38,Education,2023-12-05,Referral,20.17
+C20039,Zenith Systems 33,Finance,2023-08-19,SEO,37.53
+C20040,Vivid Tech 27,Finance,2023-10-16,PPC,152.28
+C20041,Summit Industries 53,Education,2023-09-06,Inbound Sales,272.1
+C20042,Stellar Logistics 27,Technology,2024-01-14,Outbound Sales,701.67
+C20043,Vivid Logistics 30,Technology,2023-05-31,PPC,176.87
+C20044,Summit Systems 65,Education,2024-03-12,Referral,32.72
+C20045,Zenith Corp 99,Technology,2023-03-24,Inbound Sales,395.82
+C20046,Summit Logistics 82,Retail,2024-02-11,PPC,162.2
+C20047,Apex Tech 25,Logistics,2024-09-05,Inbound Sales,159.69
+C20048,Apex Global 66,Technology,2024-04-22,Outbound Sales,773.82
+C20049,Vivid Industries 25,Education,2024-06-09,SEO,32.37
+C20050,Helix Solutions 93,Technology,2023-03-30,SEO,51.23
+C20051,Acme Logistics 45,Retail,2023-01-13,PPC,115.77
+C20052,Vivid Ventures 20,Technology,2024-11-13,Outbound Sales,766.49
+C20053,Helix Systems 59,Retail,2023-11-11,PPC,130.52
+C20054,Nova Ventures 27,Logistics,2023-10-06,PPC,174.35
+C20055,Quantum Solutions 23,Finance,2023-07-31,PPC,114.1
+C20056,Acme Solutions 76,Retail,2023-09-20,SEO,21.78
+C20057,Nova Corp 49,Retail,2024-01-28,Referral,31.88
+C20058,Zenith Systems 80,Healthcare,2023-10-16,SEO,38.23
+C20059,Summit Systems 52,Technology,2024-01-16,Referral,19.97
+C20060,Stellar Global 47,Healthcare,2023-08-31,SEO,51.92
+C20061,Nova Systems 19,Technology,2024-03-24,Inbound Sales,298.79
+C20062,Helix Systems 31,Retail,2024-01-31,SEO,46.44
+C20063,Core Tech 72,Technology,2024-02-07,PPC,170.74
+C20064,Helix Corp 58,Technology,2024-05-18,SEO,38.87
+C20065,Apex Tech 98,Technology,2023-12-11,SEO,39.84
+C20066,Stellar Systems 38,Technology,2024-07-13,PPC,189.64
+C20067,Vivid Ventures 94,Logistics,2024-03-17,Referral,23.1
+C20068,Acme Global 87,Education,2023-03-13,Referral,21.55
+C20069,Apex Systems 45,Healthcare,2024-08-17,PPC,110.47
+C20070,Stellar Global 93,Technology,2024-01-02,PPC,112.73
+C20071,Quantum Global 98,Retail,2024-03-27,Outbound Sales,889.05
+C20072,Vivid Corp 57,Education,2023-03-22,PPC,228.32
+C20073,Acme Industries 40,Finance,2024-08-06,SEO,40.59
+C20074,Nova Tech 18,Retail,2023-10-22,Inbound Sales,371.21
+C20075,Summit Corp 48,Retail,2024-03-17,PPC,169.06
+C20076,Nova Tech 75,Technology,2023-10-18,PPC,84.82
+C20077,Stellar Ventures 34,Education,2023-04-18,PPC,177.57
+C20078,Core Tech 21,Technology,2023-06-20,Referral,26.55
+C20079,Stellar Global 21,Finance,2023-09-07,Referral,26.7
+C20080,Acme Industries 82,Logistics,2024-03-24,Referral,21.88
+C20081,Apex Solutions 79,Technology,2024-09-28,SEO,46.24
+C20082,Helix Industries 31,Education,2024-08-18,Inbound Sales,347.39
+C20083,Quantum Ventures 66,Technology,2023-06-11,SEO,31.55
+C20084,Stellar Global 11,Finance,2024-04-12,Referral,30.48
+C20085,Zenith Ventures 62,Finance,2023-07-27,PPC,150.92
+C20086,Apex Industries 32,Healthcare,2023-06-04,PPC,98.11
+C20087,Quantum Logistics 86,Technology,2023-08-03,Outbound Sales,779.73
+C20088,Zenith Logistics 59,Technology,2024-09-11,PPC,185.32
+C20089,Apex Global 49,Technology,2024-07-30,SEO,28.42
+C20090,Vivid Global 60,Technology,2024-07-13,SEO,28.43
+C20091,Acme Corp 26,Technology,2023-09-26,SEO,58.79
+C20092,Stellar Global 18,Technology,2024-07-06,PPC,202.62
+C20093,Nova Systems 33,Retail,2023-11-08,PPC,174.78
+C20094,Stellar Global 96,Retail,2024-01-13,SEO,52.99
+C20095,Acme Solutions 32,Finance,2024-09-29,Outbound Sales,508.09
+C20096,Apex Industries 71,Education,2023-09-07,Outbound Sales,786.21
+C20097,Helix Global 72,Retail,2023-06-08,Outbound Sales,577.27
+C20098,Apex Systems 88,Healthcare,2023-05-14,PPC,79.56
+C20099,Zenith Logistics 10,Technology,2024-05-03,SEO,29.33
+C20100,Apex Industries 17,Retail,2023-05-20,SEO,40.13
+C20101,Apex Corp 36,Technology,2023-08-06,SEO,20.32
+C20102,Apex Tech 16,Technology,2024-09-15,SEO,33.69
+C20103,Stellar Systems 96,Logistics,2023-07-16,SEO,47.3
+C20104,Zenith Logistics 49,Retail,2023-12-20,SEO,27.58
+C20105,Summit Solutions 70,Technology,2023-09-02,Inbound Sales,324.94
+C20106,Nova Solutions 72,Technology,2024-04-02,Referral,22.21
+C20107,Zenith Corp 66,Healthcare,2023-10-31,PPC,162.48
+C20108,Vivid Ventures 43,Retail,2024-05-16,SEO,35.72
+C20109,Zenith Solutions 24,Finance,2024-06-24,PPC,149.96
+C20110,Apex Industries 59,Technology,2024-04-17,SEO,45.48
+C20111,Vivid Tech 52,Retail,2023-12-12,SEO,47.03
+C20112,Stellar Ventures 29,Education,2023-12-25,Referral,27.28
+C20113,Stellar Systems 61,Technology,2024-05-22,Outbound Sales,762.48
+C20114,Core Industries 20,Technology,2023-09-19,SEO,54.95
+C20115,Quantum Logistics 82,Finance,2023-04-24,PPC,133.71
+C20116,Summit Ventures 21,Logistics,2023-10-25,Inbound Sales,379.76
+C20117,Vivid Ventures 11,Technology,2024-04-09,Outbound Sales,644.69
+C20118,Quantum Ventures 36,Education,2024-02-12,SEO,36.33
+C20119,Zenith Solutions 55,Technology,2023-05-10,SEO,46.58
+C20120,Quantum Global 88,Healthcare,2023-07-22,PPC,165.38
+C20121,Core Corp 70,Healthcare,2024-05-18,Inbound Sales,287.99
+C20122,Nova Corp 90,Logistics,2024-05-08,Outbound Sales,737.88
+C20123,Acme Systems 40,Technology,2023-04-18,SEO,45.5
+C20124,Stellar Ventures 19,Technology,2024-01-09,PPC,200.38
+C20125,Acme Logistics 13,Logistics,2024-01-15,SEO,43.32
+C20126,Vivid Solutions 45,Technology,2024-10-19,PPC,155.4
+C20127,Helix Industries 17,Technology,2023-07-09,Referral,17.42
+C20128,Nova Solutions 32,Logistics,2024-05-03,Referral,26.0
+C20129,Core Industries 92,Technology,2023-08-10,PPC,130.06
+C20130,Zenith Ventures 85,Finance,2023-07-03,PPC,121.73
+C20131,Nova Solutions 57,Technology,2023-03-21,PPC,175.62
+C20132,Nova Logistics 92,Logistics,2023-12-19,SEO,34.12
+C20133,Nova Industries 63,Technology,2025-02-10,PPC,144.79
+C20134,Nova Global 78,Education,2024-03-16,SEO,42.8
+C20135,Zenith Systems 91,Logistics,2025-05-21,SEO,58.35
+C20136,Summit Systems 58,Retail,2025-01-15,PPC,121.76
+C20137,Nova Industries 23,Education,2023-11-06,Outbound Sales,735.97
+C20138,Stellar Logistics 25,Finance,2023-12-14,Inbound Sales,400.72
+C20139,Vivid Tech 52,Technology,2023-04-05,SEO,47.8
+C20140,Zenith Corp 12,Technology,2023-12-12,SEO,36.16
+C20141,Quantum Industries 98,Finance,2024-04-16,Inbound Sales,450.43
+C20142,Vivid Industries 12,Retail,2023-05-03,PPC,158.75
+C20143,Summit Corp 67,Technology,2024-12-25,PPC,111.23
+C20144,Helix Ventures 87,Technology,2024-02-07,Outbound Sales,719.11
+C20145,Quantum Corp 75,Logistics,2024-01-14,PPC,184.56
+C20146,Core Industries 71,Finance,2023-08-13,SEO,42.73
+C20147,Apex Solutions 49,Technology,2024-06-16,PPC,106.88
+C20148,Stellar Corp 48,Technology,2024-10-15,SEO,40.16
+C20149,Stellar Industries 16,Logistics,2024-04-04,Referral,24.71
+C20150,Apex Logistics 48,Technology,2023-11-04,Outbound Sales,699.11
+C20151,Nova Corp 53,Retail,2024-09-21,SEO,28.54
+C20152,Nova Ventures 50,Healthcare,2024-12-08,Inbound Sales,238.77
+C20153,Quantum Ventures 59,Technology,2025-02-15,SEO,44.64
+C20154,Nova Solutions 53,Healthcare,2023-11-06,SEO,41.7
+C20155,Nova Corp 22,Technology,2024-05-04,SEO,40.66
+C20156,Stellar Systems 87,Retail,2024-05-23,Outbound Sales,585.19
+C20157,Stellar Solutions 34,Education,2023-12-19,Referral,22.5
+C20158,Zenith Tech 17,Technology,2024-11-14,Inbound Sales,418.76
+C20159,Helix Systems 82,Healthcare,2023-10-23,SEO,51.07
+C20160,Zenith Global 99,Healthcare,2023-08-09,PPC,146.33
+C20161,Nova Solutions 76,Finance,2023-11-11,PPC,126.66
+C20162,Stellar Tech 19,Education,2023-11-02,SEO,29.85
+C20163,Zenith Logistics 18,Finance,2024-01-29,PPC,137.4
+C20164,Acme Logistics 14,Technology,2023-11-18,Inbound Sales,360.32
+C20165,Apex Ventures 65,Logistics,2023-10-27,Referral,31.39
+C20166,Zenith Logistics 64,Technology,2024-08-19,PPC,196.07
+C20167,Vivid Industries 29,Retail,2024-04-15,SEO,44.51
+C20168,Acme Corp 76,Technology,2023-12-30,PPC,165.53
+C20169,Helix Tech 90,Logistics,2023-09-04,SEO,50.56
+C20170,Acme Systems 49,Education,2024-06-11,Referral,26.16
+C20171,Acme Global 78,Healthcare,2023-10-07,Outbound Sales,941.84
+C20172,Acme Industries 96,Education,2023-12-20,Inbound Sales,368.77
+C20173,Zenith Ventures 77,Retail,2024-07-16,Referral,23.67
+C20174,Summit Systems 32,Finance,2023-10-12,PPC,126.47
+C20175,Apex Ventures 37,Technology,2024-09-01,Inbound Sales,211.65
+C20176,Nova Logistics 12,Logistics,2023-11-19,SEO,40.12
+C20177,Stellar Logistics 47,Retail,2023-11-15,Inbound Sales,358.74
+C20178,Vivid Corp 51,Healthcare,2023-11-18,SEO,35.62
+C20179,Apex Systems 20,Healthcare,2024-12-27,Outbound Sales,836.24
+C20180,Quantum Systems 25,Retail,2023-12-01,Outbound Sales,643.98
+C20181,Nova Corp 17,Technology,2023-11-20,Outbound Sales,781.98
+C20182,Core Ventures 51,Education,2023-12-26,SEO,57.33
+C20183,Vivid Industries 26,Logistics,2024-01-23,Referral,20.06
+C20184,Acme Industries 35,Education,2024-08-14,SEO,53.41
+C20185,Nova Systems 46,Finance,2023-12-23,Referral,30.65
+C20186,Vivid Logistics 28,Technology,2023-02-19,PPC,79.37
+C20187,Helix Logistics 45,Technology,2023-12-07,SEO,54.35
+C20188,Zenith Logistics 52,Technology,2024-08-07,Outbound Sales,1028.78
+C20189,Stellar Logistics 59,Technology,2024-04-07,SEO,31.49
+C20190,Helix Systems 64,Retail,2024-02-17,Outbound Sales,728.37
+C20191,Helix Global 45,Technology,2023-03-27,SEO,39.24
+C20192,Core Corp 24,Finance,2023-08-02,Inbound Sales,250.19
+C20193,Core Global 47,Technology,2023-08-04,SEO,31.35
+C20194,Zenith Logistics 41,Technology,2024-06-27,Outbound Sales,797.2
+C20195,Acme Global 19,Logistics,2023-11-08,Referral,13.26
+C20196,Acme Ventures 27,Technology,2025-03-30,SEO,26.83
+C20197,Vivid Industries 48,Logistics,2024-07-14,Outbound Sales,852.08
+C20198,Core Corp 49,Retail,2024-05-27,PPC,112.93
+C20199,Nova Tech 98,Finance,2025-02-18,SEO,51.59
+C20200,Vivid Corp 76,Technology,2023-11-11,SEO,33.84
+C20201,Quantum Tech 75,Technology,2024-01-08,Inbound Sales,323.09
+C20202,Vivid Ventures 74,Technology,2023-03-26,Outbound Sales,775.27
+C20203,Apex Corp 75,Technology,2023-12-18,PPC,178.21
+C20204,Apex Ventures 29,Finance,2023-04-26,PPC,157.1
+C20205,Nova Systems 44,Logistics,2024-12-03,Outbound Sales,1020.05
+C20206,Zenith Industries 94,Education,2024-08-04,PPC,154.41
+C20207,Apex Corp 32,Education,2024-01-19,Outbound Sales,814.63
+C20208,Helix Industries 67,Finance,2023-10-23,Inbound Sales,255.23
+C20209,Quantum Logistics 49,Technology,2024-02-09,SEO,46.63
+C20210,Quantum Global 37,Technology,2025-01-19,Outbound Sales,660.83
+C20211,Quantum Ventures 62,Technology,2024-06-08,SEO,36.06
+C20212,Nova Industries 32,Logistics,2023-08-20,Referral,30.19
+C20213,Core Ventures 98,Logistics,2023-08-13,SEO,46.56
+C20214,Acme Tech 16,Healthcare,2023-08-14,SEO,40.77
+C20215,Helix Solutions 66,Retail,2023-06-10,Outbound Sales,762.9
+C20216,Acme Logistics 15,Finance,2024-02-20,PPC,118.61
+C20217,Vivid Logistics 30,Technology,2024-01-25,Inbound Sales,301.99
+C20218,Zenith Global 81,Retail,2023-10-24,Referral,17.91
+C20219,Apex Tech 28,Healthcare,2024-09-20,SEO,41.65
+C20220,Nova Global 13,Education,2023-07-04,SEO,41.96
+C20221,Zenith Corp 55,Healthcare,2024-03-02,SEO,32.87
+C20222,Quantum Tech 68,Retail,2023-09-16,Outbound Sales,631.12
+C20223,Summit Corp 85,Technology,2024-01-23,SEO,26.59
+C20224,Nova Tech 12,Finance,2023-04-10,PPC,140.28
+C20225,Vivid Industries 43,Retail,2024-08-03,PPC,133.98
+C20226,Stellar Ventures 22,Healthcare,2024-09-13,SEO,37.99
+C20227,Core Tech 32,Finance,2023-09-26,Inbound Sales,408.55
+C20228,Vivid Corp 70,Logistics,2024-03-09,PPC,130.24
+C20229,Vivid Tech 95,Healthcare,2023-07-30,Inbound Sales,298.75
+C20230,Stellar Global 38,Healthcare,2024-06-09,PPC,177.06
+C20231,Apex Solutions 84,Retail,2024-08-04,SEO,39.78
+C20232,Zenith Industries 23,Healthcare,2024-01-23,SEO,37.2
+C20233,Apex Tech 17,Finance,2024-11-20,Referral,26.98
+C20234,Nova Tech 82,Technology,2024-01-19,Inbound Sales,245.22
+C20235,Stellar Logistics 94,Healthcare,2023-12-21,Inbound Sales,205.46
+C20236,Helix Industries 54,Healthcare,2024-02-26,PPC,152.61
+C20237,Core Global 96,Healthcare,2023-11-08,PPC,97.36
+C20238,Core Solutions 50,Logistics,2025-01-15,Inbound Sales,295.77
+C20239,Zenith Tech 74,Technology,2023-09-24,Referral,11.86
+C20240,Core Ventures 99,Education,2023-10-04,Referral,29.56
+C20241,Nova Industries 14,Retail,2023-09-15,Inbound Sales,407.35
+C20242,Core Logistics 54,Logistics,2023-11-15,PPC,138.51
+C20243,Apex Global 40,Technology,2024-03-18,Inbound Sales,328.11
+C20244,Core Corp 75,Technology,2024-08-06,Inbound Sales,394.72
+C20245,Nova Corp 88,Technology,2023-11-28,PPC,100.22
+C20246,Stellar Systems 72,Technology,2024-03-13,Referral,29.14
+C20247,Quantum Corp 59,Healthcare,2024-02-20,Outbound Sales,680.27
+C20248,Summit Corp 66,Finance,2023-10-29,Referral,20.96
+C20249,Summit Tech 79,Finance,2024-11-28,Outbound Sales,1035.37
+C20250,Helix Industries 90,Healthcare,2024-07-31,PPC,105.05
+C20251,Zenith Systems 96,Technology,2024-09-10,SEO,36.29
+C20252,Stellar Logistics 52,Technology,2023-12-29,Referral,20.54
+C20253,Zenith Tech 95,Healthcare,2024-04-19,SEO,57.51
+C20254,Acme Global 72,Technology,2023-08-22,Outbound Sales,719.93
+C20255,Stellar Systems 42,Technology,2023-08-30,Outbound Sales,698.31
+C20256,Nova Logistics 45,Logistics,2024-07-11,SEO,38.23
+C20257,Summit Solutions 18,Healthcare,2023-04-19,SEO,27.86
+C20258,Acme Solutions 26,Finance,2024-03-11,SEO,37.01
+C20259,Acme Tech 44,Logistics,2024-02-16,Referral,36.84
+C20260,Helix Global 88,Healthcare,2023-07-01,Inbound Sales,331.79
+C20261,Apex Tech 36,Retail,2024-06-13,Referral,20.12
+C20262,Zenith Systems 39,Retail,2024-07-19,Inbound Sales,421.49
+C20263,Core Corp 29,Retail,2023-11-02,PPC,204.1
+C20264,Quantum Systems 73,Retail,2023-08-16,Referral,18.61
+C20265,Vivid Industries 44,Technology,2023-12-09,Outbound Sales,563.34
+C20266,Vivid Logistics 24,Technology,2024-07-09,Outbound Sales,976.81
+C20267,Quantum Tech 27,Technology,2024-04-21,Inbound Sales,301.62
+C20268,Nova Global 42,Finance,2024-04-27,Outbound Sales,778.9
+C20269,Apex Systems 99,Healthcare,2023-09-18,Inbound Sales,345.36
+C20270,Apex Solutions 99,Logistics,2023-07-18,PPC,175.99
+C20271,Nova Logistics 98,Finance,2023-03-17,PPC,189.33
+C20272,Vivid Logistics 32,Healthcare,2023-10-04,Referral,21.13
+C20273,Acme Corp 18,Finance,2024-07-02,Referral,29.63
+C20274,Stellar Systems 83,Technology,2024-05-10,PPC,129.27
+C20275,Stellar Global 69,Education,2024-04-17,PPC,171.12
+C20276,Quantum Logistics 68,Education,2024-08-04,SEO,47.32
+C20277,Helix Industries 53,Technology,2023-07-06,Referral,24.98
+C20278,Vivid Solutions 16,Logistics,2023-09-09,SEO,29.31
+C20279,Helix Tech 99,Technology,2023-08-11,Outbound Sales,672.91
+C20280,Summit Logistics 94,Technology,2023-01-21,Inbound Sales,321.1
+C20281,Apex Global 62,Technology,2023-06-20,SEO,53.29
+C20282,Nova Global 22,Technology,2024-05-19,SEO,39.17
+C20283,Acme Industries 49,Technology,2024-05-22,PPC,138.5
+C20284,Quantum Industries 65,Retail,2024-03-12,PPC,137.89
+C20285,Summit Global 14,Technology,2023-04-11,PPC,137.35
+C20286,Helix Global 91,Finance,2024-09-11,Inbound Sales,503.61
+C20287,Zenith Ventures 12,Finance,2024-07-04,SEO,38.87
+C20288,Nova Ventures 41,Education,2024-05-11,Referral,14.34
+C20289,Helix Global 66,Healthcare,2023-03-31,PPC,136.83
+C20290,Vivid Tech 15,Education,2024-01-07,SEO,41.22
+C20291,Nova Tech 82,Healthcare,2023-08-02,Outbound Sales,869.81
+C20292,Vivid Solutions 89,Education,2023-06-10,Referral,21.13
+C20293,Apex Logistics 16,Retail,2023-10-26,Inbound Sales,354.57
+C20294,Helix Industries 16,Technology,2023-11-18,Referral,34.02
+C20295,Core Tech 32,Retail,2023-12-30,Referral,31.07
+C20296,Apex Ventures 12,Technology,2024-03-16,PPC,143.57
+C20297,Zenith Ventures 98,Healthcare,2023-11-29,SEO,42.27
+C20298,Acme Global 46,Technology,2023-08-03,Referral,28.32
+C20299,Vivid Industries 41,Technology,2024-05-10,SEO,31.62
+C20300,Quantum Tech 85,Finance,2023-05-24,PPC,151.08
+C20301,Quantum Solutions 30,Retail,2024-07-01,PPC,176.02
+C20302,Acme Ventures 57,Finance,2023-07-18,SEO,39.64
+C20303,Quantum Tech 36,Retail,2023-11-05,SEO,33.88
+C20304,Vivid Industries 22,Technology,2024-11-30,SEO,33.44
+C20305,Vivid Ventures 81,Healthcare,2023-04-28,Inbound Sales,440.91
+C20306,Nova Tech 90,Technology,2023-04-30,SEO,44.37
+C20307,Apex Systems 80,Healthcare,2023-08-06,Inbound Sales,331.11
+C20308,Zenith Solutions 36,Technology,2023-11-29,Inbound Sales,305.72
+C20309,Apex Industries 33,Finance,2023-10-29,SEO,39.73
+C20310,Zenith Ventures 34,Education,2023-12-22,SEO,25.58
+C20311,Stellar Solutions 24,Technology,2024-01-11,PPC,140.81
+C20312,Quantum Systems 61,Education,2024-02-04,Inbound Sales,428.53
+C20313,Acme Logistics 86,Technology,2024-03-15,SEO,27.29
+C20314,Zenith Industries 43,Finance,2024-06-17,PPC,141.26
+C20315,Apex Tech 90,Finance,2023-07-19,PPC,170.14
+C20316,Summit Ventures 19,Healthcare,2023-07-13,SEO,35.73
+C20317,Zenith Systems 46,Technology,2024-04-12,PPC,128.98
+C20318,Zenith Industries 30,Finance,2024-09-02,Outbound Sales,778.1
+C20319,Zenith Corp 82,Healthcare,2024-12-12,PPC,189.03
+C20320,Core Industries 94,Technology,2024-03-17,SEO,44.66
+C20321,Vivid Solutions 83,Finance,2023-10-12,Inbound Sales,337.06
+C20322,Nova Industries 16,Retail,2023-09-17,SEO,41.68
+C20323,Core Tech 66,Retail,2024-06-24,PPC,150.12
+C20324,Core Logistics 65,Finance,2023-11-15,SEO,27.65
+C20325,Summit Solutions 83,Retail,2023-11-18,SEO,54.42
+C20326,Apex Global 42,Education,2024-03-25,PPC,124.72
+C20327,Summit Solutions 89,Technology,2024-07-01,Inbound Sales,363.01
+C20328,Quantum Solutions 63,Healthcare,2024-02-21,PPC,144.34
+C20329,Summit Solutions 67,Technology,2023-06-29,PPC,99.31
+C20330,Stellar Tech 45,Retail,2023-04-09,SEO,28.14
+C20331,Vivid Industries 68,Logistics,2023-11-20,SEO,46.85
+C20332,Stellar Global 86,Retail,2024-03-22,PPC,146.28
+C20333,Acme Tech 57,Technology,2024-02-02,Referral,31.09
+C20334,Quantum Ventures 84,Technology,2024-05-30,PPC,159.77
+C20335,Stellar Corp 26,Logistics,2024-07-27,Inbound Sales,368.1
+C20336,Zenith Corp 11,Finance,2024-06-15,Outbound Sales,799.31
+C20337,Summit Corp 90,Logistics,2024-06-03,PPC,199.95
+C20338,Helix Industries 20,Healthcare,2024-01-18,PPC,157.63
+C20339,Summit Solutions 80,Finance,2023-12-21,PPC,130.8
+C20340,Zenith Solutions 19,Logistics,2023-08-02,PPC,91.74
+C20341,Core Tech 85,Education,2023-12-25,SEO,50.01
+C20342,Core Corp 21,Education,2023-03-09,SEO,52.91
+C20343,Vivid Ventures 25,Education,2024-01-08,Referral,17.76
+C20344,Acme Systems 94,Technology,2023-03-18,Inbound Sales,402.41
+C20345,Acme Ventures 23,Technology,2024-04-06,Inbound Sales,248.93
+C20346,Nova Industries 12,Technology,2023-02-15,Outbound Sales,760.12
+C20347,Acme Systems 66,Retail,2023-10-04,Inbound Sales,295.36
+C20348,Nova Tech 49,Technology,2023-08-23,PPC,137.04
+C20349,Core Corp 61,Finance,2023-02-04,SEO,36.69
+C20350,Apex Logistics 28,Technology,2025-02-25,Outbound Sales,679.57
+C20351,Stellar Solutions 63,Logistics,2023-02-08,Inbound Sales,326.66
+C20352,Apex Systems 78,Education,2023-10-25,Referral,15.06
+C20353,Apex Systems 15,Healthcare,2024-06-21,PPC,184.2
+C20354,Core Corp 54,Education,2024-01-14,Outbound Sales,486.65
+C20355,Stellar Solutions 83,Healthcare,2023-02-03,PPC,131.16
+C20356,Quantum Solutions 77,Technology,2024-04-23,SEO,33.93
+C20357,Quantum Industries 33,Healthcare,2023-07-22,PPC,177.03
+C20358,Apex Industries 17,Technology,2024-07-23,PPC,150.01
+C20359,Apex Solutions 28,Logistics,2024-07-10,PPC,177.13
+C20360,Core Solutions 34,Retail,2024-02-03,Referral,18.23
+C20361,Zenith Logistics 45,Education,2024-10-16,SEO,26.49
+C20362,Helix Tech 82,Healthcare,2023-10-10,Referral,20.65
+C20363,Nova Solutions 37,Healthcare,2023-08-15,Outbound Sales,478.59
+C20364,Helix Systems 39,Logistics,2023-05-13,Inbound Sales,386.21
+C20365,Stellar Logistics 78,Retail,2024-07-11,Outbound Sales,816.47
+C20366,Helix Global 90,Technology,2024-06-02,SEO,37.07
+C20367,Stellar Ventures 53,Retail,2024-04-17,PPC,147.95
+C20368,Zenith Industries 74,Logistics,2024-07-26,Outbound Sales,667.38
+C20369,Core Industries 33,Retail,2024-01-31,SEO,38.78
+C20370,Zenith Global 79,Technology,2024-02-08,SEO,39.0
+C20371,Core Logistics 45,Logistics,2024-02-04,SEO,34.6
+C20372,Nova Tech 41,Technology,2023-03-16,PPC,165.33
+C20373,Helix Tech 40,Retail,2023-11-05,Referral,21.93
+C20374,Nova Systems 92,Education,2023-01-24,PPC,114.19
+C20375,Vivid Corp 33,Logistics,2024-07-25,SEO,36.78
+C20376,Apex Solutions 24,Finance,2023-09-29,Outbound Sales,611.29
+C20377,Nova Solutions 40,Technology,2024-07-20,SEO,39.69
+C20378,Vivid Solutions 56,Technology,2023-09-07,Inbound Sales,399.17
+C20379,Apex Logistics 98,Retail,2023-07-26,PPC,108.36
+C20380,Nova Global 50,Retail,2024-03-07,PPC,238.13
+C20381,Zenith Corp 50,Logistics,2023-05-05,Outbound Sales,649.04
+C20382,Zenith Systems 70,Logistics,2024-09-07,Outbound Sales,715.02
+C20383,Core Ventures 61,Finance,2023-10-03,PPC,173.63
+C20384,Core Solutions 16,Logistics,2023-11-03,SEO,43.52
+C20385,Zenith Systems 96,Finance,2024-04-01,PPC,138.29
+C20386,Zenith Logistics 98,Retail,2023-08-25,PPC,176.43
+C20387,Core Logistics 56,Technology,2023-08-28,PPC,76.2
+C20388,Core Logistics 30,Healthcare,2023-08-21,Outbound Sales,495.72
+C20389,Nova Tech 87,Logistics,2023-07-26,Referral,27.16
+C20390,Zenith Global 53,Finance,2023-12-22,SEO,46.63
+C20391,Nova Systems 64,Healthcare,2023-02-16,SEO,36.69
+C20392,Acme Ventures 39,Finance,2024-12-22,PPC,123.58
+C20393,Apex Solutions 13,Finance,2023-12-14,Outbound Sales,818.3
+C20394,Zenith Ventures 63,Logistics,2023-05-24,Referral,20.29
+C20395,Zenith Industries 91,Logistics,2024-03-25,Outbound Sales,807.24
+C20396,Nova Corp 97,Finance,2023-11-16,SEO,43.71
+C20397,Stellar Corp 11,Technology,2023-08-01,PPC,117.29
+C20398,Core Solutions 66,Education,2024-03-02,Referral,30.2
+C20399,Nova Logistics 72,Retail,2023-07-16,Outbound Sales,819.55
+C20400,Helix Industries 54,Technology,2023-07-17,Inbound Sales,297.46
+C20401,Nova Industries 82,Technology,2023-08-01,SEO,27.13
+C20402,Vivid Tech 55,Education,2023-04-12,SEO,27.99
+C20403,Quantum Corp 76,Logistics,2023-06-28,Outbound Sales,742.44
+C20404,Vivid Corp 42,Education,2024-02-12,PPC,129.75
+C20405,Nova Tech 54,Healthcare,2024-06-25,PPC,216.85
+C20406,Apex Solutions 76,Healthcare,2024-03-06,Outbound Sales,813.79
+C20407,Helix Corp 80,Logistics,2023-11-24,SEO,35.6
+C20408,Quantum Systems 63,Finance,2023-03-13,SEO,45.9
+C20409,Nova Systems 89,Finance,2024-11-05,SEO,43.36
+C20410,Zenith Corp 35,Technology,2024-09-09,SEO,43.89
+C20411,Zenith Corp 55,Technology,2023-08-02,PPC,164.17
+C20412,Apex Solutions 19,Technology,2023-11-03,PPC,143.87
+C20413,Summit Global 70,Technology,2024-04-19,Outbound Sales,728.64
+C20414,Helix Global 62,Retail,2023-10-17,PPC,186.77
+C20415,Apex Systems 69,Technology,2024-09-04,SEO,47.68
+C20416,Nova Global 21,Logistics,2024-10-27,SEO,43.96
+C20417,Summit Ventures 89,Education,2023-06-30,SEO,35.32
+C20418,Apex Systems 15,Logistics,2023-08-01,SEO,56.55
+C20419,Vivid Tech 45,Logistics,2024-06-19,SEO,37.44
+C20420,Zenith Logistics 61,Education,2024-05-13,PPC,170.09
+C20421,Nova Corp 59,Finance,2024-03-01,Referral,28.5
+C20422,Acme Ventures 78,Finance,2023-04-29,Inbound Sales,338.42
+C20423,Quantum Ventures 74,Logistics,2024-01-31,PPC,158.89
+C20424,Helix Industries 92,Education,2023-09-26,Outbound Sales,732.42
+C20425,Stellar Tech 37,Healthcare,2023-12-07,Inbound Sales,395.89
+C20426,Apex Global 71,Finance,2023-12-30,PPC,200.39
+C20427,Quantum Tech 62,Healthcare,2023-12-03,SEO,54.59
+C20428,Acme Systems 45,Healthcare,2024-02-16,PPC,118.65
+C20429,Core Tech 52,Logistics,2024-11-03,SEO,29.87
+C20430,Stellar Corp 34,Logistics,2024-01-28,SEO,56.34
+C20431,Stellar Global 14,Finance,2023-10-23,SEO,47.54
+C20432,Quantum Tech 55,Healthcare,2024-09-16,SEO,35.4
+C20433,Nova Systems 40,Technology,2024-04-12,SEO,55.64
+C20434,Apex Solutions 82,Logistics,2023-09-21,Outbound Sales,563.66
+C20435,Core Solutions 43,Retail,2024-09-21,SEO,33.48
+C20436,Apex Systems 93,Education,2023-11-27,SEO,46.68
+C20437,Helix Ventures 88,Education,2024-06-22,Referral,27.29
+C20438,Vivid Industries 65,Education,2023-08-18,Referral,21.54
+C20439,Helix Systems 63,Healthcare,2023-10-17,Inbound Sales,370.87
+C20440,Quantum Corp 63,Logistics,2023-06-07,PPC,118.48
+C20441,Summit Corp 60,Technology,2023-06-15,Referral,34.14
+C20442,Apex Global 61,Education,2023-05-31,Outbound Sales,655.48
+C20443,Quantum Logistics 16,Finance,2024-01-21,SEO,42.67
+C20444,Core Global 16,Retail,2024-09-19,Outbound Sales,760.28
+C20445,Vivid Corp 69,Education,2024-09-27,PPC,152.03
+C20446,Helix Systems 17,Finance,2023-06-24,Inbound Sales,366.31
+C20447,Quantum Systems 57,Retail,2023-11-14,Referral,27.56
+C20448,Nova Solutions 63,Retail,2023-12-21,Outbound Sales,615.75
+C20449,Helix Industries 32,Finance,2024-09-22,SEO,37.08
+C20450,Nova Industries 34,Technology,2023-11-07,PPC,161.94
+C20451,Zenith Corp 95,Retail,2023-09-12,PPC,106.21
+C20452,Zenith Global 33,Education,2023-08-09,Outbound Sales,737.19
+C20453,Helix Tech 18,Technology,2024-09-10,PPC,185.83
+C20454,Quantum Ventures 73,Logistics,2023-08-18,Inbound Sales,214.47
+C20455,Core Ventures 66,Technology,2024-02-08,Referral,24.95
+C20456,Nova Logistics 91,Retail,2024-04-20,PPC,145.99
+C20457,Helix Solutions 82,Retail,2023-07-18,Inbound Sales,446.69
+C20458,Quantum Solutions 65,Education,2024-09-06,SEO,48.0
+C20459,Nova Logistics 18,Logistics,2024-05-05,PPC,186.54
+C20460,Apex Systems 29,Healthcare,2024-04-27,PPC,92.99
+C20461,Summit Corp 85,Education,2024-07-27,PPC,175.91
+C20462,Vivid Solutions 18,Healthcare,2023-11-13,SEO,49.69
+C20463,Helix Global 99,Logistics,2024-11-03,Inbound Sales,265.57
+C20464,Helix Corp 20,Logistics,2023-07-24,Outbound Sales,813.18
+C20465,Nova Tech 82,Finance,2024-04-06,Referral,25.25
+C20466,Nova Logistics 63,Technology,2024-05-24,SEO,49.54
+C20467,Nova Ventures 95,Retail,2023-06-17,Referral,30.76
+C20468,Apex Ventures 92,Education,2024-04-07,PPC,193.78
+C20469,Core Logistics 86,Retail,2024-07-06,Referral,21.98
+C20470,Quantum Global 52,Logistics,2024-05-24,SEO,36.92
+C20471,Zenith Logistics 62,Technology,2023-06-07,SEO,37.16
+C20472,Apex Corp 92,Education,2023-04-21,PPC,187.21
+C20473,Stellar Logistics 30,Technology,2023-01-23,SEO,23.08
+C20474,Zenith Ventures 46,Technology,2023-03-04,Referral,30.72
+C20475,Nova Industries 32,Technology,2023-12-31,Outbound Sales,746.68
+C20476,Helix Global 50,Technology,2024-12-31,SEO,46.24
+C20477,Apex Ventures 77,Finance,2024-08-12,Inbound Sales,344.5
+C20478,Zenith Tech 73,Retail,2024-03-29,SEO,34.98
+C20479,Nova Systems 78,Finance,2023-08-09,Outbound Sales,863.28
+C20480,Helix Global 96,Finance,2024-04-25,SEO,31.45
+C20481,Stellar Global 75,Education,2023-10-01,Referral,28.91
+C20482,Helix Logistics 13,Retail,2024-03-21,PPC,106.02
+C20483,Summit Solutions 91,Finance,2024-05-03,Inbound Sales,369.33
+C20484,Apex Industries 39,Education,2023-08-15,Outbound Sales,654.89
+C20485,Apex Industries 64,Logistics,2023-08-24,SEO,43.81
+C20486,Core Industries 79,Finance,2023-09-15,Outbound Sales,658.77
+C20487,Vivid Logistics 93,Retail,2024-07-26,PPC,94.12
+C20488,Summit Tech 31,Finance,2024-01-06,Inbound Sales,239.24
+C20489,Apex Ventures 24,Retail,2024-05-19,SEO,27.94
+C20490,Core Systems 31,Finance,2023-10-23,PPC,169.94
+C20491,Quantum Industries 45,Technology,2023-10-25,PPC,188.98
+C20492,Vivid Solutions 36,Healthcare,2023-05-19,PPC,167.06
+C20493,Stellar Global 11,Healthcare,2024-08-31,PPC,130.55
+C20494,Core Global 22,Technology,2024-06-29,SEO,30.25
+C20495,Acme Tech 95,Finance,2024-02-11,PPC,165.83
+C20496,Helix Logistics 42,Finance,2023-04-19,SEO,37.86
+C20497,Apex Corp 42,Retail,2023-11-22,Inbound Sales,341.31
+C20498,Core Ventures 83,Finance,2024-11-01,Referral,25.75
+C20499,Stellar Corp 27,Healthcare,2023-08-01,Inbound Sales,325.99
+C20500,Summit Logistics 80,Technology,2024-01-06,Referral,27.59
+C20501,Zenith Logistics 54,Retail,2023-12-24,Inbound Sales,317.98
+C20502,Stellar Industries 53,Finance,2023-09-19,SEO,36.13
+C20503,Core Industries 42,Retail,2023-08-25,Outbound Sales,782.0
+C20504,Stellar Solutions 53,Healthcare,2024-08-15,Referral,21.59
+C20505,Apex Global 60,Healthcare,2024-05-09,Inbound Sales,453.1
+C20506,Nova Logistics 98,Finance,2024-04-03,Inbound Sales,415.43
+C20507,Zenith Solutions 41,Technology,2024-04-23,SEO,44.1
+C20508,Quantum Logistics 49,Healthcare,2024-03-06,PPC,114.3
+C20509,Helix Industries 12,Education,2024-02-15,SEO,27.42
+C20510,Summit Systems 60,Education,2023-10-07,PPC,161.77
+C20511,Stellar Logistics 19,Logistics,2023-08-26,Referral,19.7
+C20512,Nova Solutions 10,Retail,2024-08-25,PPC,183.09
+C20513,Summit Corp 44,Retail,2024-09-01,Referral,22.64
+C20514,Acme Systems 33,Retail,2023-12-16,Inbound Sales,366.65
+C20515,Nova Ventures 23,Technology,2024-02-16,SEO,30.52
+C20516,Zenith Industries 47,Technology,2023-05-29,Outbound Sales,850.42
+C20517,Helix Ventures 93,Logistics,2023-11-03,Inbound Sales,365.07
+C20518,Zenith Solutions 29,Technology,2023-06-12,SEO,46.38
+C20519,Summit Corp 90,Finance,2023-06-22,PPC,151.9
+C20520,Vivid Solutions 95,Logistics,2023-11-25,PPC,99.93
+C20521,Core Logistics 70,Technology,2023-09-22,SEO,40.88
+C20522,Stellar Tech 97,Education,2023-05-21,PPC,133.9
+C20523,Apex Tech 96,Education,2023-03-25,Inbound Sales,291.33
+C20524,Apex Global 59,Technology,2024-06-08,Outbound Sales,770.45
+C20525,Acme Global 75,Technology,2024-05-15,Outbound Sales,791.17
+C20526,Apex Global 34,Technology,2023-08-21,Outbound Sales,770.63
+C20527,Helix Corp 75,Finance,2024-09-07,SEO,62.33
+C20528,Zenith Corp 25,Education,2023-08-11,Referral,24.33
+C20529,Helix Systems 41,Retail,2023-11-03,SEO,50.3
+C20530,Summit Global 73,Finance,2023-05-08,Referral,16.67
+C20531,Quantum Global 34,Healthcare,2024-08-02,Referral,29.92
+C20532,Apex Systems 59,Education,2024-07-04,PPC,115.65
+C20533,Core Ventures 67,Technology,2024-03-14,SEO,43.19
+C20534,Helix Logistics 33,Finance,2023-06-09,PPC,124.81
+C20535,Acme Ventures 72,Retail,2023-08-09,SEO,37.57
+C20536,Stellar Systems 17,Logistics,2023-09-20,PPC,176.02
+C20537,Quantum Solutions 41,Technology,2023-09-25,Outbound Sales,879.26
+C20538,Acme Corp 29,Retail,2024-01-22,Referral,33.54
+C20539,Summit Solutions 75,Logistics,2023-12-20,SEO,40.44
+C20540,Acme Corp 93,Healthcare,2023-09-10,Referral,23.12
+C20541,Core Solutions 67,Technology,2023-09-22,PPC,164.29
+C20542,Quantum Ventures 24,Education,2024-12-15,Referral,30.77
+C20543,Vivid Global 20,Education,2024-01-27,PPC,199.76
+C20544,Nova Logistics 35,Education,2023-11-24,SEO,36.64
+C20545,Acme Logistics 25,Retail,2023-12-27,SEO,45.7
+C20546,Vivid Logistics 24,Technology,2024-07-22,Outbound Sales,889.52
+C20547,Helix Industries 14,Healthcare,2024-08-31,Outbound Sales,783.61
+C20548,Helix Global 88,Technology,2024-07-26,Inbound Sales,361.19
+C20549,Nova Corp 31,Healthcare,2023-11-10,Referral,25.14
+C20550,Vivid Solutions 44,Retail,2024-05-14,SEO,27.81
+C20551,Core Ventures 42,Healthcare,2023-08-12,SEO,42.13
+C20552,Core Industries 40,Retail,2023-06-04,PPC,166.73
+C20553,Summit Industries 87,Education,2024-08-20,SEO,40.85
+C20554,Stellar Logistics 72,Technology,2023-08-26,Referral,28.3
+C20555,Summit Tech 38,Retail,2024-02-20,SEO,49.38
+C20556,Nova Solutions 15,Technology,2024-08-04,Outbound Sales,1009.01
+C20557,Core Industries 35,Technology,2023-09-06,SEO,56.06
+C20558,Stellar Corp 10,Healthcare,2023-12-07,Referral,18.68
+C20559,Apex Corp 12,Logistics,2024-09-15,Referral,24.66
+C20560,Nova Solutions 97,Technology,2023-10-04,Referral,18.6
+C20561,Apex Ventures 29,Technology,2024-04-11,Outbound Sales,907.02
+C20562,Stellar Tech 35,Logistics,2023-11-18,SEO,42.4
+C20563,Helix Logistics 33,Technology,2023-12-28,PPC,158.56
+C20564,Acme Industries 61,Technology,2023-04-23,PPC,156.48
+C20565,Vivid Ventures 79,Logistics,2025-02-03,Outbound Sales,681.96
+C20566,Acme Logistics 12,Technology,2023-07-04,Inbound Sales,298.38
+C20567,Summit Logistics 53,Technology,2023-05-16,PPC,137.38
+C20568,Summit Global 53,Finance,2023-04-11,SEO,45.55
+C20569,Zenith Corp 99,Finance,2023-10-20,PPC,164.96
+C20570,Quantum Corp 41,Technology,2023-12-13,Inbound Sales,412.85
+C20571,Helix Tech 44,Logistics,2024-01-09,Referral,29.04
+C20572,Vivid Solutions 92,Healthcare,2023-07-04,SEO,41.33
+C20573,Apex Systems 24,Technology,2024-07-11,SEO,32.83
+C20574,Quantum Logistics 97,Healthcare,2023-09-05,PPC,186.5
+C20575,Acme Industries 16,Technology,2023-04-18,PPC,171.39
+C20576,Summit Logistics 69,Finance,2023-08-02,SEO,43.91
+C20577,Zenith Ventures 60,Retail,2024-07-29,PPC,144.31
+C20578,Helix Corp 12,Finance,2024-02-03,Inbound Sales,283.31
+C20579,Vivid Global 11,Technology,2023-07-23,SEO,40.48
+C20580,Acme Systems 92,Technology,2023-09-22,PPC,187.91
+C20581,Apex Ventures 62,Finance,2024-04-21,PPC,151.22
+C20582,Helix Ventures 39,Technology,2024-02-17,Inbound Sales,443.91
+C20583,Nova Systems 70,Technology,2023-11-25,PPC,162.51
+C20584,Apex Solutions 95,Technology,2024-01-30,PPC,174.15
+C20585,Zenith Solutions 77,Logistics,2024-05-21,SEO,52.26
+C20586,Nova Ventures 10,Healthcare,2023-08-18,Referral,20.87
+C20587,Stellar Ventures 41,Technology,2024-09-01,SEO,44.94
+C20588,Apex Solutions 39,Finance,2023-10-16,Inbound Sales,426.3
+C20589,Zenith Industries 90,Healthcare,2024-02-21,PPC,182.81
+C20590,Acme Ventures 72,Retail,2024-01-05,PPC,160.52
+C20591,Stellar Tech 22,Retail,2024-04-18,SEO,42.66
+C20592,Nova Tech 87,Finance,2023-09-24,Outbound Sales,597.6
+C20593,Core Tech 53,Finance,2023-06-23,PPC,128.55
+C20594,Core Corp 90,Finance,2023-11-12,PPC,151.46
+C20595,Core Logistics 32,Logistics,2024-03-08,Inbound Sales,452.87
+C20596,Helix Tech 49,Retail,2024-03-14,Referral,21.88
+C20597,Apex Global 33,Logistics,2023-09-12,PPC,158.59
+C20598,Quantum Global 48,Technology,2023-03-17,PPC,186.33
+C20599,Core Industries 68,Technology,2023-10-27,PPC,136.68
+C20600,Quantum Tech 18,Technology,2024-01-03,Outbound Sales,972.51
+C20601,Helix Global 30,Technology,2024-09-02,Referral,26.06
+C20602,Stellar Ventures 53,Education,2023-07-05,SEO,26.93
+C20603,Apex Global 71,Logistics,2023-07-16,SEO,39.83
+C20604,Acme Logistics 36,Finance,2023-10-04,Outbound Sales,822.7
+C20605,Summit Tech 68,Retail,2024-03-22,SEO,30.7
+C20606,Summit Ventures 50,Healthcare,2023-10-14,PPC,164.04
+C20607,Vivid Logistics 63,Finance,2023-09-18,SEO,38.07
+C20608,Apex Ventures 79,Technology,2023-07-01,Outbound Sales,895.44
+C20609,Zenith Global 50,Technology,2024-01-08,Outbound Sales,991.06
+C20610,Stellar Global 75,Logistics,2023-02-10,Outbound Sales,676.11
+C20611,Vivid Ventures 45,Logistics,2023-12-18,SEO,40.19
+C20612,Vivid Logistics 87,Healthcare,2024-11-04,SEO,45.16
+C20613,Nova Tech 14,Finance,2023-12-31,SEO,40.72
+C20614,Stellar Systems 78,Finance,2024-05-16,Inbound Sales,416.66
+C20615,Acme Systems 14,Retail,2023-09-21,PPC,185.69
+C20616,Quantum Systems 95,Logistics,2023-06-14,PPC,114.45
+C20617,Zenith Solutions 53,Technology,2023-08-04,PPC,187.58
+C20618,Acme Ventures 14,Retail,2023-11-14,PPC,191.57
+C20619,Stellar Industries 28,Healthcare,2023-08-24,PPC,163.68
+C20620,Acme Global 10,Technology,2024-10-31,SEO,34.13
+C20621,Helix Ventures 32,Education,2024-07-18,PPC,155.97
+C20622,Nova Global 17,Finance,2024-09-19,Referral,34.47
+C20623,Quantum Global 71,Retail,2023-07-14,SEO,39.92
+C20624,Zenith Tech 11,Education,2024-02-18,Inbound Sales,297.19
+C20625,Helix Systems 99,Retail,2023-08-25,PPC,169.84
+C20626,Core Global 49,Healthcare,2024-03-09,Outbound Sales,729.94
+C20627,Apex Corp 94,Education,2023-09-14,Outbound Sales,792.78
+C20628,Stellar Corp 27,Healthcare,2023-06-28,Inbound Sales,356.18
+C20629,Zenith Ventures 64,Retail,2024-02-03,Inbound Sales,327.23
+C20630,Vivid Systems 83,Finance,2024-01-28,Outbound Sales,798.73
+C20631,Summit Logistics 98,Technology,2024-01-19,Inbound Sales,411.95
+C20632,Stellar Solutions 97,Finance,2024-02-18,SEO,38.9
+C20633,Core Tech 75,Education,2023-12-15,SEO,53.85
+C20634,Summit Solutions 39,Retail,2024-01-21,SEO,49.04
+C20635,Quantum Global 29,Technology,2024-08-27,PPC,134.52
+C20636,Vivid Logistics 99,Healthcare,2023-12-26,PPC,154.65
+C20637,Helix Systems 20,Retail,2024-04-28,Referral,23.59
+C20638,Acme Tech 18,Education,2023-03-23,Referral,29.19
+C20639,Core Tech 13,Finance,2023-09-12,Outbound Sales,597.61
+C20640,Stellar Industries 19,Technology,2023-03-11,Inbound Sales,369.67
+C20641,Summit Corp 86,Technology,2024-01-29,SEO,36.22
+C20642,Helix Solutions 29,Retail,2024-04-18,Referral,24.32
+C20643,Summit Systems 72,Healthcare,2023-09-05,SEO,41.6
+C20644,Stellar Systems 82,Education,2023-11-12,Inbound Sales,394.15
+C20645,Helix Global 53,Healthcare,2023-07-29,Outbound Sales,888.65
+C20646,Quantum Ventures 21,Healthcare,2023-10-22,PPC,140.19
+C20647,Core Corp 62,Logistics,2024-07-26,SEO,42.74
+C20648,Quantum Global 42,Retail,2024-10-31,Referral,24.05
+C20649,Acme Corp 34,Technology,2024-01-20,SEO,38.7
+C20650,Apex Global 41,Retail,2024-09-30,SEO,35.42
+C20651,Apex Ventures 87,Technology,2024-09-12,Referral,19.96
+C20652,Helix Global 91,Finance,2023-06-25,PPC,165.95
+C20653,Helix Corp 22,Technology,2024-01-12,PPC,168.66
+C20654,Stellar Solutions 12,Finance,2024-04-27,SEO,37.22
+C20655,Zenith Tech 65,Education,2024-03-26,PPC,159.39
+C20656,Helix Tech 19,Logistics,2023-05-03,Outbound Sales,641.61
+C20657,Summit Systems 53,Finance,2023-12-21,Referral,25.69
+C20658,Acme Global 86,Healthcare,2023-05-21,PPC,166.17
+C20659,Acme Ventures 68,Finance,2023-08-12,PPC,131.5
+C20660,Nova Tech 77,Healthcare,2024-10-02,PPC,128.66
+C20661,Helix Tech 51,Education,2023-08-15,Inbound Sales,363.54
+C20662,Helix Industries 60,Healthcare,2024-07-01,Inbound Sales,313.06
+C20663,Apex Solutions 30,Healthcare,2023-06-01,PPC,144.23
+C20664,Core Global 78,Technology,2023-10-20,PPC,119.31
+C20665,Nova Global 40,Technology,2023-03-02,Inbound Sales,366.85
+C20666,Vivid Ventures 56,Technology,2024-07-28,Referral,21.46
+C20667,Summit Corp 92,Retail,2024-11-23,Outbound Sales,683.67
+C20668,Core Corp 34,Logistics,2024-10-25,Referral,32.9
+C20669,Acme Systems 97,Technology,2023-07-16,SEO,40.13
+C20670,Helix Logistics 52,Education,2024-06-26,Outbound Sales,852.85
+C20671,Core Ventures 21,Technology,2024-06-18,Inbound Sales,366.58
+C20672,Quantum Tech 69,Technology,2025-01-10,SEO,25.87
+C20673,Vivid Tech 31,Healthcare,2023-10-07,PPC,176.84
+C20674,Nova Industries 70,Healthcare,2024-03-11,Inbound Sales,302.74
+C20675,Nova Industries 60,Technology,2023-10-27,PPC,121.3
+C20676,Stellar Global 58,Education,2023-11-11,Referral,27.22
+C20677,Zenith Global 66,Retail,2023-12-06,SEO,37.98
+C20678,Nova Solutions 48,Technology,2023-02-21,PPC,153.37
+C20679,Vivid Global 79,Retail,2023-12-29,PPC,162.89
+C20680,Zenith Solutions 13,Healthcare,2023-12-28,Referral,23.57
+C20681,Stellar Global 89,Technology,2024-02-06,Outbound Sales,778.81
+C20682,Zenith Corp 85,Logistics,2023-07-22,Referral,21.16
+C20683,Stellar Ventures 69,Healthcare,2024-09-26,SEO,23.26
+C20684,Stellar Corp 35,Logistics,2023-12-15,PPC,136.25
+C20685,Quantum Global 28,Technology,2024-04-08,PPC,134.56
+C20686,Nova Global 87,Technology,2024-03-28,SEO,48.73
+C20687,Helix Logistics 52,Logistics,2024-03-20,Inbound Sales,397.55
+C20688,Summit Solutions 87,Retail,2024-08-20,PPC,138.76
+C20689,Apex Logistics 20,Education,2024-06-27,SEO,41.63
+C20690,Summit Solutions 56,Technology,2024-01-17,SEO,36.65
+C20691,Core Systems 62,Logistics,2024-06-19,PPC,124.14
+C20692,Summit Industries 36,Education,2024-03-23,SEO,38.43
+C20693,Acme Ventures 45,Technology,2023-05-19,Referral,24.82
+C20694,Helix Corp 14,Retail,2023-10-20,Inbound Sales,264.24
+C20695,Vivid Global 33,Technology,2023-05-19,Inbound Sales,400.95
+C20696,Quantum Ventures 83,Healthcare,2023-12-05,PPC,104.12
+C20697,Core Tech 74,Retail,2024-12-06,SEO,47.98
+C20698,Core Tech 47,Education,2023-04-16,Inbound Sales,461.8
+C20699,Quantum Corp 72,Technology,2023-07-23,PPC,150.98
+C20700,Zenith Industries 23,Finance,2024-04-02,PPC,152.94
+C20701,Nova Corp 88,Healthcare,2023-02-01,Outbound Sales,862.48
+C20702,Core Industries 91,Technology,2023-10-15,Referral,20.18
+C20703,Vivid Industries 40,Technology,2023-09-15,Referral,25.44
+C20704,Helix Global 52,Healthcare,2023-11-14,Inbound Sales,385.81
+C20705,Summit Logistics 52,Retail,2023-09-17,Referral,22.32
+C20706,Core Ventures 13,Finance,2024-09-16,PPC,134.11
+C20707,Core Systems 96,Healthcare,2023-04-30,PPC,85.88
+C20708,Zenith Industries 56,Finance,2023-12-31,SEO,46.34
+C20709,Helix Systems 15,Logistics,2024-07-15,PPC,171.97
+C20710,Summit Solutions 91,Education,2024-04-14,Outbound Sales,571.82
+C20711,Nova Solutions 74,Finance,2024-12-25,Inbound Sales,281.86
+C20712,Core Ventures 58,Finance,2024-08-28,SEO,34.23
+C20713,Acme Global 75,Logistics,2024-09-01,Referral,23.94
+C20714,Acme Corp 13,Finance,2024-03-05,PPC,129.27
+C20715,Nova Logistics 58,Healthcare,2024-05-19,PPC,89.22
+C20716,Helix Ventures 13,Technology,2024-03-19,SEO,42.1
+C20717,Zenith Solutions 67,Technology,2023-12-31,Referral,21.47
+C20718,Summit Corp 27,Logistics,2024-04-29,SEO,33.05
+C20719,Zenith Logistics 87,Logistics,2023-07-04,Outbound Sales,847.85
+C20720,Nova Ventures 17,Retail,2023-08-20,SEO,45.26
+C20721,Nova Solutions 76,Technology,2024-02-06,SEO,30.37
+C20722,Acme Industries 95,Logistics,2024-06-02,SEO,35.44
+C20723,Summit Systems 32,Education,2024-08-10,SEO,41.42
+C20724,Core Ventures 64,Logistics,2023-09-12,Inbound Sales,420.16
+C20725,Core Ventures 14,Retail,2023-07-25,Referral,25.23
+C20726,Zenith Systems 65,Education,2023-08-23,SEO,41.83
+C20727,Stellar Logistics 32,Education,2024-08-11,SEO,43.95
+C20728,Quantum Ventures 22,Healthcare,2023-05-02,PPC,215.48
+C20729,Nova Logistics 31,Retail,2023-12-08,Inbound Sales,288.6
+C20730,Apex Global 41,Retail,2024-06-29,SEO,38.68
+C20731,Acme Ventures 35,Technology,2023-02-12,Inbound Sales,348.16
+C20732,Acme Logistics 65,Technology,2023-05-01,Referral,29.58
+C20733,Apex Corp 19,Logistics,2024-07-14,SEO,46.14
+C20734,Nova Corp 41,Finance,2023-05-14,Outbound Sales,1081.95
+C20735,Stellar Solutions 28,Technology,2024-07-19,Outbound Sales,949.74
+C20736,Vivid Systems 80,Technology,2024-03-18,PPC,133.17
+C20737,Summit Systems 86,Logistics,2024-01-18,SEO,33.26
+C20738,Helix Corp 22,Retail,2023-06-15,PPC,174.46
+C20739,Summit Systems 37,Technology,2023-09-08,PPC,165.29
+C20740,Zenith Corp 64,Technology,2024-05-13,Outbound Sales,555.12
+C20741,Core Logistics 71,Retail,2023-11-17,Outbound Sales,636.69
+C20742,Vivid Corp 35,Finance,2024-12-11,PPC,179.83
+C20743,Helix Ventures 45,Finance,2024-03-20,PPC,112.2
+C20744,Helix Ventures 58,Retail,2023-11-22,Referral,22.23
+C20745,Core Ventures 75,Technology,2025-01-30,PPC,216.52
+C20746,Zenith Ventures 77,Technology,2023-10-06,SEO,52.34
+C20747,Summit Tech 72,Technology,2024-04-11,SEO,37.59
+C20748,Acme Ventures 89,Technology,2024-01-28,PPC,124.56
+C20749,Vivid Tech 25,Retail,2023-12-12,SEO,43.05
+C20750,Zenith Global 51,Finance,2023-07-03,PPC,158.76
+C20751,Summit Global 11,Retail,2024-01-07,Referral,14.21
+C20752,Quantum Solutions 76,Finance,2023-05-05,Referral,31.18
+C20753,Vivid Logistics 85,Technology,2024-06-04,Referral,19.77
+C20754,Helix Tech 94,Education,2023-07-08,Referral,22.68
+C20755,Helix Corp 86,Retail,2025-01-31,SEO,40.47
+C20756,Core Industries 21,Healthcare,2023-08-23,SEO,61.23
+C20757,Vivid Corp 33,Education,2024-07-04,PPC,172.66
+C20758,Stellar Ventures 85,Technology,2024-02-14,PPC,131.84
+C20759,Summit Ventures 25,Finance,2024-03-01,SEO,47.57
+C20760,Core Tech 45,Technology,2024-01-22,SEO,32.66
+C20761,Stellar Global 95,Logistics,2024-02-21,Inbound Sales,319.33
+C20762,Vivid Corp 83,Logistics,2024-04-09,Referral,32.95
+C20763,Apex Global 68,Technology,2023-12-09,Outbound Sales,860.51
+C20764,Stellar Solutions 91,Healthcare,2023-12-03,PPC,155.7
+C20765,Nova Industries 40,Healthcare,2024-04-04,Referral,16.55
+C20766,Stellar Ventures 75,Healthcare,2023-10-12,SEO,41.29
+C20767,Vivid Industries 40,Education,2024-01-06,Inbound Sales,403.65
+C20768,Stellar Ventures 57,Technology,2024-08-27,SEO,40.55
+C20769,Summit Tech 76,Technology,2024-01-02,SEO,37.51
+C20770,Acme Industries 79,Education,2023-12-11,SEO,39.6
+C20771,Zenith Tech 28,Logistics,2023-08-08,PPC,123.17
+C20772,Vivid Systems 93,Retail,2024-06-05,SEO,32.57
+C20773,Helix Industries 29,Logistics,2023-12-04,Outbound Sales,929.69
+C20774,Zenith Industries 90,Retail,2024-05-21,PPC,143.25
+C20775,Summit Industries 61,Healthcare,2023-08-24,Outbound Sales,701.91
+C20776,Stellar Ventures 45,Retail,2024-02-17,Inbound Sales,317.45
+C20777,Nova Global 41,Logistics,2024-08-16,SEO,40.12
+C20778,Quantum Global 49,Education,2023-09-20,PPC,156.07
+C20779,Apex Systems 36,Technology,2023-12-07,Inbound Sales,305.59
+C20780,Core Industries 27,Retail,2023-04-26,PPC,162.8
+C20781,Core Global 42,Finance,2023-12-01,SEO,50.3
+C20782,Quantum Tech 49,Retail,2024-07-12,SEO,48.6
+C20783,Nova Corp 51,Healthcare,2024-07-04,Referral,13.99
+C20784,Summit Global 28,Technology,2024-02-16,PPC,155.9
+C20785,Zenith Ventures 17,Education,2024-06-19,Referral,20.08
+C20786,Zenith Ventures 25,Technology,2024-01-11,SEO,42.64
+C20787,Quantum Systems 16,Finance,2023-09-08,SEO,23.6
+C20788,Stellar Global 61,Logistics,2023-07-19,SEO,51.03
+C20789,Stellar Global 68,Logistics,2023-11-16,SEO,28.11
+C20790,Core Corp 91,Technology,2023-04-26,SEO,46.43
+C20791,Helix Logistics 54,Technology,2024-09-21,PPC,121.44
+C20792,Apex Corp 91,Retail,2023-09-18,Outbound Sales,520.95
+C20793,Stellar Solutions 92,Technology,2024-11-09,SEO,45.0
+C20794,Vivid Global 77,Retail,2024-05-28,Referral,24.33
+C20795,Core Tech 52,Technology,2023-09-08,SEO,38.5
+C20796,Stellar Systems 61,Technology,2024-01-13,PPC,186.04
+C20797,Nova Corp 84,Education,2023-11-14,SEO,40.6
+C20798,Helix Solutions 92,Technology,2023-11-02,Inbound Sales,353.48
+C20799,Zenith Logistics 87,Technology,2023-12-28,Inbound Sales,324.86
+C20800,Zenith Systems 20,Technology,2024-08-10,PPC,149.83
+C20801,Apex Logistics 85,Technology,2023-10-14,Inbound Sales,357.68
+C20802,Core Global 10,Healthcare,2023-11-28,Referral,18.3
+C20803,Summit Systems 18,Education,2024-03-10,SEO,41.03
+C20804,Zenith Tech 40,Finance,2023-07-30,Inbound Sales,342.62
+C20805,Stellar Solutions 76,Technology,2023-10-19,Referral,21.87
+C20806,Zenith Ventures 82,Healthcare,2024-04-04,Inbound Sales,371.51
+C20807,Stellar Industries 67,Logistics,2024-08-29,Inbound Sales,351.99
+C20808,Helix Logistics 98,Retail,2024-01-09,SEO,53.25
+C20809,Apex Tech 37,Retail,2023-09-16,Referral,17.59
+C20810,Helix Systems 33,Logistics,2024-06-22,Referral,34.54
+C20811,Acme Industries 84,Retail,2024-08-30,Inbound Sales,397.23
+C20812,Helix Corp 64,Technology,2024-06-03,SEO,41.29
+C20813,Apex Industries 75,Technology,2024-06-17,Referral,25.06
+C20814,Zenith Corp 51,Education,2024-04-13,PPC,156.48
+C20815,Acme Global 61,Finance,2023-12-10,PPC,154.14
+C20816,Nova Systems 19,Finance,2024-08-27,PPC,153.05
+C20817,Core Ventures 75,Retail,2023-09-28,Referral,22.73
+C20818,Summit Systems 14,Technology,2024-04-18,PPC,192.48
+C20819,Zenith Systems 11,Healthcare,2023-06-10,SEO,51.42
+C20820,Acme Logistics 92,Technology,2023-09-09,Referral,25.58
+C20821,Helix Industries 23,Education,2023-06-01,SEO,37.87
+C20822,Quantum Industries 24,Logistics,2024-01-09,PPC,118.69
+C20823,Core Tech 65,Technology,2023-07-27,Outbound Sales,930.9
+C20824,Zenith Industries 34,Retail,2023-10-26,SEO,38.1
+C20825,Acme Solutions 83,Technology,2023-05-10,SEO,47.39
+C20826,Nova Global 46,Logistics,2024-05-19,PPC,124.75
+C20827,Summit Tech 34,Education,2023-07-08,PPC,123.22
+C20828,Vivid Industries 15,Technology,2023-09-14,SEO,46.62
+C20829,Vivid Systems 30,Technology,2023-05-23,Outbound Sales,999.91
+C20830,Summit Industries 57,Retail,2024-04-11,PPC,131.03
+C20831,Nova Corp 89,Technology,2024-02-05,PPC,130.24
+C20832,Quantum Ventures 39,Technology,2024-09-29,PPC,134.82
+C20833,Apex Global 21,Retail,2024-10-17,PPC,133.77
+C20834,Vivid Solutions 99,Retail,2024-01-28,PPC,154.26
+C20835,Apex Global 96,Finance,2023-08-26,SEO,27.98
+C20836,Nova Industries 44,Technology,2024-08-04,Inbound Sales,335.19
+C20837,Nova Global 66,Education,2023-06-22,Outbound Sales,803.22
+C20838,Nova Corp 69,Technology,2023-11-05,Referral,31.86
+C20839,Zenith Ventures 70,Healthcare,2024-08-26,PPC,206.28
+C20840,Zenith Logistics 15,Technology,2024-07-03,PPC,154.55
+C20841,Nova Tech 77,Healthcare,2024-11-26,PPC,135.47
+C20842,Vivid Systems 68,Finance,2023-12-09,SEO,47.44
+C20843,Apex Systems 41,Technology,2024-09-09,PPC,122.6
+C20844,Nova Corp 78,Technology,2024-07-30,SEO,39.92
+C20845,Core Global 60,Education,2024-01-21,PPC,132.01
+C20846,Quantum Logistics 49,Retail,2023-02-18,PPC,75.54
+C20847,Helix Ventures 83,Technology,2023-04-07,Referral,29.77
+C20848,Vivid Systems 39,Healthcare,2023-02-03,SEO,33.23
+C20849,Nova Tech 95,Finance,2024-01-14,Outbound Sales,698.46
+C20850,Quantum Corp 26,Technology,2024-01-18,Referral,21.07
+C20851,Helix Ventures 99,Retail,2024-01-10,PPC,137.3
+C20852,Core Solutions 74,Logistics,2024-08-04,Referral,24.06
+C20853,Core Ventures 51,Healthcare,2023-11-05,SEO,43.0
+C20854,Zenith Corp 25,Finance,2023-07-26,Inbound Sales,382.33
+C20855,Nova Solutions 67,Retail,2024-04-13,Inbound Sales,318.52
+C20856,Helix Global 60,Healthcare,2023-06-23,PPC,115.3
+C20857,Helix Ventures 43,Logistics,2024-01-22,Inbound Sales,311.99
+C20858,Apex Tech 89,Retail,2024-02-28,PPC,149.51
+C20859,Apex Corp 55,Education,2024-03-19,SEO,37.93
+C20860,Vivid Industries 14,Technology,2023-09-18,PPC,180.44
+C20861,Nova Ventures 65,Education,2024-05-21,SEO,30.14
+C20862,Vivid Ventures 62,Technology,2024-05-15,PPC,206.34
+C20863,Acme Corp 27,Healthcare,2024-02-15,SEO,32.94
+C20864,Zenith Tech 59,Technology,2024-10-03,Referral,24.09
+C20865,Nova Ventures 34,Logistics,2024-05-23,PPC,151.88
+C20866,Apex Solutions 34,Education,2024-05-14,Outbound Sales,639.21
+C20867,Summit Corp 93,Healthcare,2023-11-16,Referral,26.07
+C20868,Summit Corp 66,Logistics,2024-03-06,SEO,41.61
+C20869,Apex Solutions 57,Education,2024-02-27,PPC,83.2
+C20870,Vivid Global 54,Education,2024-05-18,Referral,22.18
+C20871,Stellar Tech 31,Technology,2023-09-19,Inbound Sales,369.0
+C20872,Zenith Systems 59,Finance,2024-09-27,Referral,22.97
+C20873,Nova Solutions 34,Education,2023-12-12,Referral,22.73
+C20874,Quantum Corp 57,Technology,2023-10-01,Outbound Sales,601.81
+C20875,Quantum Industries 35,Retail,2024-02-03,SEO,42.66
+C20876,Nova Solutions 86,Education,2024-08-31,SEO,39.13
+C20877,Summit Tech 41,Technology,2023-11-17,Inbound Sales,389.5
+C20878,Nova Corp 18,Logistics,2023-11-09,PPC,147.97
+C20879,Stellar Solutions 46,Education,2024-09-18,SEO,38.56
+C20880,Helix Tech 18,Retail,2023-10-01,Referral,34.4
+C20881,Summit Ventures 43,Retail,2023-04-13,SEO,39.41
+C20882,Quantum Ventures 87,Technology,2024-02-01,PPC,208.03
+C20883,Summit Logistics 67,Finance,2023-12-02,Referral,24.93
+C20884,Acme Global 33,Retail,2024-04-06,PPC,145.44
+C20885,Core Solutions 20,Education,2024-09-09,SEO,41.21
+C20886,Core Logistics 77,Healthcare,2024-09-09,SEO,44.66
+C20887,Core Systems 55,Healthcare,2024-02-10,SEO,41.33
+C20888,Nova Industries 38,Logistics,2023-11-24,Outbound Sales,643.81
+C20889,Vivid Corp 60,Technology,2023-03-26,PPC,151.46
+C20890,Acme Industries 10,Healthcare,2023-03-29,Inbound Sales,320.69
+C20891,Nova Industries 54,Technology,2023-04-15,PPC,134.02
+C20892,Helix Global 63,Finance,2024-01-10,SEO,47.64
+C20893,Apex Corp 23,Technology,2024-03-09,Inbound Sales,457.64
+C20894,Zenith Ventures 87,Education,2024-08-17,PPC,128.85
+C20895,Apex Corp 72,Technology,2023-10-26,Outbound Sales,847.67
+C20896,Vivid Solutions 48,Technology,2023-04-29,Outbound Sales,899.42
+C20897,Stellar Systems 85,Technology,2023-10-21,SEO,39.09
+C20898,Acme Global 25,Technology,2024-10-22,SEO,41.24
+C20899,Summit Global 34,Retail,2023-11-19,Outbound Sales,619.49
+C20900,Quantum Logistics 99,Retail,2023-07-31,Inbound Sales,300.48
+C20901,Summit Tech 77,Finance,2023-06-03,Referral,21.38
+C20902,Core Ventures 21,Logistics,2023-07-31,Referral,22.02
+C20903,Stellar Tech 31,Education,2023-09-27,SEO,44.85
+C20904,Summit Corp 39,Technology,2024-05-30,PPC,149.76
+C20905,Quantum Industries 79,Technology,2024-03-01,Referral,19.88
+C20906,Core Industries 59,Healthcare,2024-05-09,PPC,212.44
+C20907,Stellar Tech 83,Technology,2023-07-25,Referral,23.22
+C20908,Core Ventures 38,Retail,2023-08-18,Outbound Sales,651.86
+C20909,Apex Global 58,Technology,2023-10-27,Referral,19.15
+C20910,Core Systems 71,Technology,2024-02-22,Outbound Sales,541.44
+C20911,Summit Industries 13,Education,2024-03-16,SEO,49.17
+C20912,Core Systems 75,Logistics,2024-09-11,SEO,21.47
+C20913,Stellar Corp 64,Healthcare,2023-06-28,Referral,28.78
+C20914,Vivid Global 13,Education,2023-12-16,Inbound Sales,356.89
+C20915,Helix Solutions 73,Technology,2024-08-07,Inbound Sales,335.32
+C20916,Nova Ventures 43,Retail,2024-02-01,PPC,202.68
+C20917,Apex Tech 64,Healthcare,2023-02-28,PPC,181.61
+C20918,Apex Industries 95,Education,2024-05-25,PPC,158.1
+C20919,Vivid Tech 89,Education,2024-02-12,PPC,147.53
+C20920,Summit Corp 24,Technology,2024-03-12,SEO,40.2
+C20921,Acme Industries 62,Technology,2024-11-30,Inbound Sales,445.76
+C20922,Helix Corp 87,Technology,2024-05-08,Inbound Sales,520.51
+C20923,Acme Tech 43,Technology,2024-04-29,PPC,137.66
+C20924,Vivid Industries 78,Healthcare,2023-08-29,Inbound Sales,260.89
+C20925,Summit Solutions 79,Logistics,2023-12-12,Referral,26.53
+C20926,Apex Industries 17,Education,2024-02-04,PPC,163.65
+C20927,Nova Corp 66,Education,2024-01-12,Inbound Sales,438.34
+C20928,Stellar Global 66,Technology,2024-05-27,SEO,34.79
+C20929,Vivid Logistics 93,Technology,2023-10-11,SEO,45.73
+C20930,Vivid Logistics 79,Healthcare,2023-10-26,PPC,146.9
+C20931,Apex Systems 50,Education,2023-07-11,Inbound Sales,373.57
+C20932,Helix Systems 69,Logistics,2024-04-15,Referral,26.26
+C20933,Acme Tech 67,Finance,2024-02-08,PPC,155.18
+C20934,Zenith Industries 16,Healthcare,2024-11-03,Inbound Sales,373.44
+C20935,Stellar Industries 61,Logistics,2023-09-11,SEO,38.96
+C20936,Quantum Corp 17,Finance,2023-10-10,Referral,31.6
+C20937,Nova Tech 85,Finance,2023-03-29,Referral,28.82
+C20938,Summit Ventures 71,Technology,2024-02-26,Outbound Sales,732.12
+C20939,Zenith Logistics 37,Technology,2025-01-27,PPC,126.84
+C20940,Helix Industries 42,Technology,2024-08-05,Outbound Sales,904.98
+C20941,Acme Corp 64,Technology,2023-10-09,PPC,116.39
+C20942,Quantum Ventures 16,Healthcare,2023-12-20,PPC,127.01
+C20943,Helix Ventures 78,Finance,2023-02-22,Referral,26.82
+C20944,Summit Global 80,Logistics,2024-04-02,Inbound Sales,406.42
+C20945,Summit Systems 93,Technology,2023-10-29,SEO,31.4
+C20946,Summit Systems 59,Healthcare,2023-12-18,SEO,43.58
+C20947,Nova Solutions 80,Technology,2024-02-29,Inbound Sales,315.6
+C20948,Helix Logistics 74,Logistics,2024-03-20,Referral,27.26
+C20949,Acme Corp 52,Logistics,2023-04-20,SEO,47.76
+C20950,Core Industries 25,Technology,2024-07-14,PPC,179.36
+C20951,Zenith Global 15,Technology,2023-12-12,Inbound Sales,401.65
+C20952,Core Logistics 30,Education,2023-04-26,SEO,37.16
+C20953,Nova Tech 31,Technology,2023-07-08,PPC,163.07
+C20954,Helix Tech 19,Technology,2024-12-01,PPC,159.46
+C20955,Core Logistics 15,Technology,2023-12-15,Inbound Sales,349.1
+C20956,Acme Global 72,Retail,2023-10-17,Referral,23.05
+C20957,Zenith Tech 54,Logistics,2024-10-04,PPC,146.75
+C20958,Vivid Corp 56,Technology,2024-06-08,Outbound Sales,637.28
+C20959,Vivid Global 22,Retail,2023-08-05,PPC,136.72
+C20960,Apex Tech 74,Retail,2023-12-03,PPC,107.05
+C20961,Helix Industries 29,Retail,2024-02-01,SEO,40.75
+C20962,Acme Solutions 45,Technology,2024-03-10,SEO,37.89
+C20963,Core Tech 71,Retail,2024-03-06,PPC,181.65
+C20964,Stellar Ventures 74,Finance,2023-09-13,Referral,23.46
+C20965,Apex Ventures 67,Logistics,2024-04-21,PPC,173.41
+C20966,Quantum Tech 89,Retail,2024-11-25,Inbound Sales,230.95
+C20967,Zenith Logistics 71,Retail,2023-06-12,Outbound Sales,719.4
+C20968,Stellar Ventures 44,Finance,2023-06-10,SEO,31.16
+C20969,Apex Corp 59,Technology,2024-12-20,PPC,154.78
+C20970,Summit Ventures 70,Technology,2024-12-22,SEO,39.73
+C20971,Quantum Systems 21,Technology,2024-04-08,PPC,157.37
+C20972,Quantum Tech 17,Healthcare,2024-05-15,Inbound Sales,396.14
+C20973,Zenith Tech 17,Logistics,2024-04-24,PPC,135.36
+C20974,Summit Industries 50,Education,2023-09-11,Referral,28.41
+C20975,Apex Systems 91,Finance,2023-09-29,PPC,160.76
+C20976,Quantum Corp 50,Logistics,2023-08-02,SEO,34.55
+C20977,Quantum Industries 72,Healthcare,2023-06-13,Outbound Sales,836.91
+C20978,Quantum Systems 74,Healthcare,2023-04-02,Inbound Sales,452.88
+C20979,Summit Logistics 67,Finance,2024-05-27,Outbound Sales,673.49
+C20980,Zenith Global 26,Education,2024-04-05,Referral,24.46
+C20981,Quantum Tech 33,Finance,2024-03-04,PPC,155.13
+C20982,Nova Solutions 89,Finance,2024-01-10,PPC,114.28
+C20983,Stellar Solutions 62,Healthcare,2023-06-06,Outbound Sales,862.29
+C20984,Summit Global 87,Finance,2023-12-11,Referral,18.55
+C20985,Summit Global 99,Retail,2024-04-12,Outbound Sales,906.41
+C20986,Acme Corp 91,Technology,2023-04-28,Inbound Sales,389.3
+C20987,Apex Global 30,Healthcare,2024-01-10,Outbound Sales,812.99
+C20988,Apex Industries 45,Education,2023-08-13,PPC,172.85
+C20989,Vivid Industries 15,Finance,2024-04-06,SEO,41.73
+C20990,Vivid Corp 48,Healthcare,2023-09-17,PPC,149.76
+C20991,Apex Systems 64,Technology,2023-09-05,PPC,193.42
+C20992,Apex Industries 40,Technology,2023-03-05,SEO,53.45
+C20993,Core Tech 53,Healthcare,2023-07-08,Outbound Sales,695.91
+C20994,Quantum Global 10,Technology,2025-01-23,PPC,108.52
+C20995,Helix Systems 88,Finance,2024-01-30,PPC,201.05
+C20996,Zenith Tech 14,Retail,2024-05-07,Inbound Sales,381.41
+C20997,Nova Ventures 29,Retail,2023-12-11,Outbound Sales,850.41
+C20998,Core Tech 71,Logistics,2024-04-18,Inbound Sales,377.37
+C20999,Zenith Logistics 59,Healthcare,2023-07-20,Inbound Sales,353.98
+C21000,Zenith Industries 10,Healthcare,2023-10-19,PPC,93.92
+C21001,Vivid Corp 97,Healthcare,2024-05-04,SEO,37.22
+C21002,Quantum Solutions 73,Technology,2023-12-10,PPC,119.73
+C21003,Stellar Corp 35,Healthcare,2024-03-15,SEO,43.26
+C21004,Summit Systems 51,Technology,2024-03-30,PPC,143.44
+C21005,Nova Tech 81,Technology,2023-12-14,PPC,218.63
+C21006,Quantum Solutions 70,Healthcare,2023-11-18,Referral,31.91
+C21007,Helix Systems 36,Logistics,2023-10-19,Outbound Sales,911.16
+C21008,Summit Systems 84,Education,2023-09-15,Referral,22.05
+C21009,Quantum Ventures 75,Retail,2024-02-01,SEO,60.69
+C21010,Quantum Ventures 46,Healthcare,2024-06-29,SEO,31.97
+C21011,Core Logistics 98,Technology,2024-02-17,PPC,114.52
+C21012,Zenith Systems 91,Education,2023-04-09,Inbound Sales,263.8
+C21013,Stellar Systems 34,Healthcare,2023-11-23,SEO,49.11
+C21014,Core Corp 31,Logistics,2023-05-28,Referral,25.02
+C21015,Acme Tech 38,Logistics,2024-05-30,Outbound Sales,914.22
+C21016,Acme Corp 55,Healthcare,2023-06-16,Inbound Sales,336.14
+C21017,Summit Tech 84,Logistics,2024-04-09,SEO,38.0
+C21018,Stellar Ventures 47,Healthcare,2023-10-05,SEO,32.92
+C21019,Apex Global 70,Healthcare,2024-08-03,SEO,47.39
+C21020,Quantum Systems 20,Technology,2024-01-22,Inbound Sales,302.16
+C21021,Nova Systems 53,Retail,2023-11-20,Referral,29.63
+C21022,Vivid Systems 62,Healthcare,2023-04-18,PPC,171.23
+C21023,Nova Corp 51,Education,2024-08-03,Outbound Sales,812.06
+C21024,Vivid Tech 88,Technology,2023-10-10,Inbound Sales,306.06
+C21025,Zenith Ventures 47,Education,2024-06-15,SEO,25.19
+C21026,Stellar Corp 70,Healthcare,2023-10-11,Inbound Sales,346.08
+C21027,Zenith Tech 56,Technology,2024-09-14,Referral,23.05
+C21028,Zenith Ventures 61,Technology,2024-07-07,Outbound Sales,743.49
+C21029,Helix Ventures 44,Finance,2024-10-07,Inbound Sales,330.72
+C21030,Core Logistics 44,Retail,2023-12-18,PPC,137.68
+C21031,Acme Solutions 12,Technology,2023-07-25,Inbound Sales,381.67
+C21032,Nova Tech 94,Logistics,2024-01-21,PPC,163.85
+C21033,Zenith Global 29,Logistics,2024-01-03,Inbound Sales,307.4
+C21034,Apex Global 37,Education,2024-01-10,SEO,38.35
+C21035,Apex Industries 10,Technology,2024-12-05,PPC,114.02
+C21036,Stellar Solutions 78,Finance,2023-08-28,PPC,137.01
+C21037,Quantum Solutions 37,Logistics,2024-05-17,SEO,58.66
+C21038,Zenith Systems 83,Logistics,2024-09-02,SEO,62.75
+C21039,Stellar Logistics 32,Retail,2023-06-20,Inbound Sales,350.56
+C21040,Summit Systems 75,Technology,2023-09-25,Outbound Sales,575.07
+C21041,Zenith Logistics 77,Finance,2023-10-28,PPC,150.15
+C21042,Apex Systems 29,Logistics,2023-07-10,Inbound Sales,279.29
+C21043,Helix Industries 77,Education,2023-10-12,PPC,202.47
+C21044,Core Ventures 28,Technology,2023-09-15,SEO,35.97
+C21045,Core Corp 58,Technology,2024-10-05,SEO,37.75
+C21046,Apex Solutions 38,Education,2024-09-30,Outbound Sales,1001.71
+C21047,Helix Solutions 28,Education,2024-04-07,PPC,147.62
+C21048,Stellar Logistics 30,Technology,2023-08-28,Outbound Sales,808.11
+C21049,Nova Industries 53,Technology,2023-10-30,PPC,125.51
+C21050,Nova Logistics 53,Education,2023-07-07,SEO,44.16
+C21051,Stellar Industries 45,Healthcare,2023-02-01,Outbound Sales,818.92
+C21052,Nova Corp 80,Finance,2024-01-21,SEO,45.38
+C21053,Helix Logistics 99,Logistics,2023-10-22,PPC,136.52
+C21054,Apex Corp 26,Finance,2023-08-20,PPC,208.1
+C21055,Vivid Solutions 90,Education,2024-02-18,PPC,171.54
+C21056,Stellar Solutions 88,Technology,2024-09-05,SEO,26.17
+C21057,Vivid Ventures 91,Education,2024-03-29,SEO,58.36
+C21058,Stellar Tech 23,Retail,2023-07-09,Outbound Sales,779.38
+C21059,Quantum Industries 66,Healthcare,2024-02-07,Outbound Sales,982.38
+C21060,Nova Tech 91,Education,2023-10-09,SEO,43.53
+C21061,Stellar Tech 67,Education,2023-07-04,Outbound Sales,777.83
+C21062,Zenith Systems 71,Healthcare,2023-08-26,Inbound Sales,266.37
+C21063,Zenith Systems 38,Technology,2024-01-04,PPC,144.27
+C21064,Summit Global 35,Finance,2023-07-17,Referral,21.95
+C21065,Nova Corp 81,Technology,2023-05-22,PPC,128.13
+C21066,Helix Tech 86,Technology,2024-06-22,SEO,21.24
+C21067,Quantum Solutions 60,Retail,2024-06-14,Outbound Sales,907.12
+C21068,Stellar Ventures 96,Retail,2024-05-27,PPC,136.03
+C21069,Zenith Solutions 87,Education,2023-12-05,Referral,25.65
+C21070,Core Solutions 29,Technology,2023-12-21,PPC,143.01
+C21071,Vivid Global 68,Finance,2024-03-01,SEO,39.26
+C21072,Helix Industries 87,Logistics,2024-03-20,Referral,11.63
+C21073,Acme Systems 66,Technology,2024-03-19,Outbound Sales,947.27
+C21074,Apex Ventures 91,Finance,2023-09-10,PPC,142.65
+C21075,Acme Solutions 42,Technology,2023-09-22,Outbound Sales,565.68
+C21076,Acme Tech 98,Healthcare,2023-07-31,Inbound Sales,263.26
+C21077,Acme Solutions 28,Healthcare,2024-11-20,Outbound Sales,827.12
+C21078,Vivid Ventures 43,Technology,2023-10-29,Referral,25.96
+C21079,Zenith Ventures 14,Technology,2023-12-30,PPC,161.07
+C21080,Summit Corp 65,Technology,2023-12-19,Outbound Sales,665.33
+C21081,Quantum Logistics 78,Retail,2023-06-18,SEO,28.57
+C21082,Summit Ventures 25,Healthcare,2023-08-03,Referral,28.33
+C21083,Acme Logistics 14,Education,2024-06-15,PPC,135.47
+C21084,Apex Tech 39,Retail,2024-06-18,PPC,160.22
+C21085,Acme Global 50,Technology,2024-07-27,Outbound Sales,680.19
+C21086,Core Logistics 33,Education,2023-11-26,Referral,21.87
+C21087,Core Tech 97,Technology,2023-02-25,PPC,182.98
+C21088,Quantum Ventures 46,Logistics,2023-10-04,PPC,104.67
+C21089,Zenith Systems 81,Finance,2023-12-22,SEO,34.96
+C21090,Core Logistics 10,Technology,2023-05-29,Outbound Sales,718.51
+C21091,Helix Systems 25,Technology,2024-03-29,PPC,139.04
+C21092,Core Ventures 24,Finance,2023-09-06,PPC,234.15
+C21093,Nova Systems 12,Healthcare,2023-09-22,Outbound Sales,599.39
+C21094,Stellar Corp 26,Education,2023-04-06,Outbound Sales,828.51
+C21095,Stellar Ventures 96,Finance,2024-02-12,Outbound Sales,668.85
+C21096,Acme Tech 18,Logistics,2023-12-08,SEO,34.64
+C21097,Nova Ventures 82,Finance,2023-06-28,PPC,178.72
+C21098,Apex Tech 19,Technology,2023-05-19,Outbound Sales,786.59
+C21099,Nova Industries 31,Education,2024-02-27,SEO,26.21
+C21100,Acme Systems 73,Technology,2024-04-06,Outbound Sales,741.14
+C21101,Nova Tech 83,Healthcare,2024-03-16,Outbound Sales,630.32
+C21102,Summit Tech 15,Technology,2023-03-11,Referral,28.24
+C21103,Vivid Global 75,Logistics,2023-08-08,Inbound Sales,354.49
+C21104,Apex Systems 93,Technology,2024-09-14,PPC,179.79
+C21105,Summit Industries 28,Retail,2023-07-02,Referral,26.16
+C21106,Vivid Ventures 73,Retail,2024-08-24,SEO,27.71
+C21107,Acme Logistics 95,Finance,2023-05-18,PPC,186.78
+C21108,Apex Solutions 57,Finance,2023-05-08,SEO,33.55
+C21109,Core Global 39,Finance,2023-11-18,Referral,16.58
+C21110,Helix Systems 53,Education,2024-01-18,PPC,175.93
+C21111,Nova Ventures 74,Education,2024-08-24,Outbound Sales,735.5
+C21112,Zenith Corp 16,Education,2024-10-18,Outbound Sales,694.27
+C21113,Vivid Logistics 50,Healthcare,2025-03-29,SEO,35.1
+C21114,Stellar Solutions 39,Finance,2024-08-22,SEO,40.98
+C21115,Nova Solutions 29,Technology,2024-07-10,Outbound Sales,749.3
+C21116,Nova Tech 24,Retail,2024-04-02,PPC,191.1
+C21117,Summit Logistics 47,Technology,2024-05-25,Referral,20.04
+C21118,Nova Global 48,Logistics,2024-01-01,PPC,135.62
+C21119,Vivid Global 56,Retail,2024-01-24,Outbound Sales,716.4
+C21120,Nova Systems 96,Education,2024-02-12,Inbound Sales,410.9
+C21121,Core Logistics 74,Retail,2023-07-29,Inbound Sales,383.72
+C21122,Summit Solutions 68,Technology,2024-07-10,Referral,32.54
+C21123,Core Systems 96,Technology,2024-10-17,SEO,33.74
+C21124,Core Logistics 64,Technology,2024-11-14,Outbound Sales,802.31
+C21125,Nova Tech 89,Finance,2025-01-02,SEO,37.12
+C21126,Core Corp 79,Technology,2024-12-11,SEO,47.88
+C21127,Acme Systems 17,Education,2023-06-17,Outbound Sales,820.16
+C21128,Acme Logistics 82,Healthcare,2023-12-23,PPC,164.74
+C21129,Vivid Ventures 51,Logistics,2024-06-06,SEO,40.02
+C21130,Vivid Logistics 49,Education,2023-07-18,PPC,154.71
+C21131,Vivid Tech 82,Retail,2023-11-06,PPC,127.21
+C21132,Stellar Solutions 21,Technology,2023-02-24,SEO,26.24
+C21133,Stellar Logistics 18,Logistics,2024-05-14,PPC,122.75
+C21134,Core Solutions 29,Technology,2023-05-28,SEO,39.39
+C21135,Stellar Corp 49,Healthcare,2024-09-10,Referral,24.94
+C21136,Vivid Systems 56,Technology,2024-04-26,PPC,154.11
+C21137,Zenith Industries 48,Education,2023-08-06,SEO,23.09
+C21138,Apex Systems 19,Logistics,2023-07-07,Referral,35.12
+C21139,Summit Logistics 96,Education,2023-08-22,PPC,116.75
+C21140,Zenith Corp 50,Retail,2024-03-22,Referral,16.7
+C21141,Acme Ventures 40,Logistics,2023-09-07,PPC,145.82
+C21142,Helix Ventures 73,Logistics,2024-08-31,Referral,24.19
+C21143,Core Corp 54,Retail,2024-06-20,PPC,156.6
+C21144,Stellar Corp 77,Healthcare,2023-04-30,SEO,33.13
+C21145,Zenith Corp 67,Technology,2024-01-23,PPC,123.84
+C21146,Apex Ventures 85,Healthcare,2023-06-23,Inbound Sales,318.78
+C21147,Acme Corp 41,Healthcare,2024-08-31,SEO,34.59
+C21148,Vivid Global 33,Logistics,2023-12-17,Outbound Sales,776.01
+C21149,Apex Ventures 73,Finance,2024-03-05,Inbound Sales,402.14
+C21150,Quantum Solutions 53,Logistics,2023-02-11,Referral,27.65
+C21151,Vivid Corp 91,Healthcare,2023-12-25,Referral,29.18
+C21152,Vivid Industries 55,Finance,2023-09-07,Referral,25.74
+C21153,Helix Industries 30,Technology,2024-02-05,SEO,50.67
+C21154,Apex Ventures 81,Finance,2024-02-27,Referral,30.91
+C21155,Vivid Systems 17,Technology,2024-10-28,Referral,23.77
+C21156,Summit Industries 15,Retail,2024-02-18,SEO,42.61
+C21157,Helix Solutions 20,Healthcare,2024-08-16,PPC,171.91
+C21158,Stellar Systems 27,Technology,2023-08-07,Inbound Sales,402.62
+C21159,Helix Logistics 56,Healthcare,2023-11-18,SEO,60.14
+C21160,Stellar Logistics 50,Retail,2024-09-07,PPC,147.82
+C21161,Vivid Industries 49,Logistics,2024-12-12,PPC,102.21
+C21162,Quantum Systems 86,Technology,2024-05-04,Inbound Sales,306.46
+C21163,Vivid Industries 58,Retail,2023-11-22,SEO,40.77
+C21164,Zenith Global 91,Education,2024-06-30,SEO,41.37
+C21165,Acme Systems 37,Finance,2023-11-24,SEO,44.81
+C21166,Quantum Global 63,Finance,2024-05-01,Outbound Sales,958.07
+C21167,Vivid Corp 73,Logistics,2023-11-06,Inbound Sales,230.05
+C21168,Quantum Solutions 63,Logistics,2023-03-02,Referral,36.53
+C21169,Quantum Global 76,Education,2024-02-19,SEO,33.98
+C21170,Helix Ventures 70,Finance,2023-11-20,PPC,142.84
+C21171,Core Systems 51,Finance,2024-08-07,PPC,161.41
+C21172,Core Industries 12,Retail,2023-11-09,PPC,119.84
+C21173,Zenith Industries 43,Logistics,2024-01-31,Referral,30.05
+C21174,Apex Logistics 12,Logistics,2024-07-16,Referral,23.29
+C21175,Quantum Systems 28,Technology,2023-03-21,Referral,19.61
+C21176,Helix Systems 78,Logistics,2023-11-17,PPC,157.26
+C21177,Core Tech 37,Technology,2023-10-08,SEO,40.1
+C21178,Zenith Corp 66,Logistics,2024-05-26,SEO,40.35
+C21179,Nova Solutions 90,Logistics,2023-11-05,Referral,23.54
+C21180,Nova Logistics 93,Finance,2023-10-26,Outbound Sales,926.68
+C21181,Acme Solutions 70,Healthcare,2023-04-16,PPC,138.61
+C21182,Helix Corp 73,Finance,2024-07-22,Referral,25.76
+C21183,Apex Global 57,Education,2023-12-12,Referral,23.21
+C21184,Core Global 78,Logistics,2024-11-01,Referral,27.75
+C21185,Apex Solutions 59,Retail,2024-04-01,SEO,37.08
+C21186,Summit Ventures 49,Finance,2024-03-23,PPC,184.91
+C21187,Core Logistics 92,Technology,2023-11-23,SEO,28.08
+C21188,Zenith Global 18,Education,2023-07-24,SEO,41.93
+C21189,Acme Systems 72,Retail,2024-03-10,SEO,47.22
+C21190,Stellar Industries 26,Logistics,2024-02-09,SEO,45.34
+C21191,Quantum Solutions 67,Technology,2024-09-07,SEO,37.9
+C21192,Acme Tech 14,Technology,2023-10-01,PPC,155.96
+C21193,Acme Corp 18,Technology,2023-10-15,SEO,38.1
+C21194,Zenith Solutions 87,Technology,2023-07-15,Outbound Sales,845.16
+C21195,Stellar Ventures 68,Finance,2023-07-26,Outbound Sales,722.43
+C21196,Helix Systems 65,Finance,2024-01-13,PPC,191.21
+C21197,Stellar Corp 36,Retail,2023-06-26,Outbound Sales,738.54
+C21198,Core Global 26,Logistics,2023-07-02,SEO,42.94
+C21199,Helix Corp 39,Technology,2023-10-15,SEO,49.28
+C21200,Core Logistics 74,Healthcare,2024-01-25,PPC,142.75
+C21201,Helix Industries 13,Finance,2023-02-26,Outbound Sales,651.15
+C21202,Zenith Solutions 91,Healthcare,2024-01-03,Outbound Sales,837.19
+C21203,Acme Tech 78,Logistics,2023-08-21,SEO,32.0
+C21204,Core Systems 17,Education,2023-07-03,PPC,153.68
+C21205,Stellar Logistics 11,Technology,2023-03-29,PPC,156.76
+C21206,Apex Ventures 34,Retail,2023-09-06,PPC,142.75
+C21207,Quantum Industries 21,Retail,2024-11-12,PPC,171.85
+C21208,Stellar Ventures 63,Technology,2024-01-09,PPC,125.96
+C21209,Nova Logistics 23,Logistics,2024-02-16,Outbound Sales,576.42
+C21210,Quantum Solutions 99,Healthcare,2024-02-05,SEO,54.22
+C21211,Vivid Ventures 41,Finance,2024-03-16,Outbound Sales,685.5
+C21212,Apex Logistics 19,Healthcare,2024-05-22,PPC,171.46
+C21213,Core Ventures 17,Healthcare,2023-04-05,Inbound Sales,268.23
+C21214,Helix Solutions 23,Retail,2024-04-09,PPC,165.08
+C21215,Vivid Global 24,Education,2023-11-11,SEO,42.14
+C21216,Nova Corp 73,Technology,2024-10-10,Referral,24.48
+C21217,Acme Ventures 97,Retail,2023-11-20,Outbound Sales,768.81
+C21218,Helix Corp 99,Retail,2024-02-24,SEO,35.45
+C21219,Nova Industries 70,Logistics,2023-03-31,Inbound Sales,307.46
+C21220,Apex Tech 44,Logistics,2024-01-07,PPC,167.66
+C21221,Zenith Logistics 24,Logistics,2024-03-28,Inbound Sales,386.24
+C21222,Quantum Logistics 73,Logistics,2024-05-24,PPC,209.48
+C21223,Helix Systems 65,Technology,2024-03-18,SEO,26.34
+C21224,Summit Tech 74,Technology,2023-11-14,PPC,169.78
+C21225,Nova Tech 28,Logistics,2023-05-30,Referral,25.22
+C21226,Vivid Corp 34,Education,2023-02-13,PPC,139.71
+C21227,Helix Industries 58,Retail,2024-02-26,SEO,27.38
+C21228,Nova Solutions 93,Finance,2024-07-21,SEO,51.64
+C21229,Acme Global 64,Education,2023-06-22,Outbound Sales,744.73
+C21230,Core Solutions 62,Technology,2024-04-20,SEO,35.66
+C21231,Quantum Corp 19,Finance,2024-04-20,Referral,30.09
+C21232,Nova Solutions 19,Logistics,2023-10-26,SEO,19.91
+C21233,Summit Tech 87,Finance,2024-10-03,Referral,21.3
+C21234,Nova Ventures 71,Education,2024-07-01,SEO,40.97
+C21235,Stellar Corp 78,Healthcare,2023-11-02,PPC,135.1
+C21236,Vivid Systems 47,Technology,2023-11-16,SEO,49.32
+C21237,Nova Ventures 69,Finance,2024-01-18,PPC,179.05
+C21238,Apex Global 53,Technology,2024-06-28,PPC,156.4
+C21239,Vivid Tech 20,Healthcare,2024-10-18,Inbound Sales,394.13
+C21240,Stellar Global 10,Technology,2023-07-17,Referral,27.68
+C21241,Zenith Corp 75,Technology,2023-10-20,Referral,25.59
+C21242,Apex Logistics 14,Education,2024-01-14,SEO,13.11
+C21243,Vivid Industries 65,Logistics,2023-06-18,SEO,39.06
+C21244,Nova Logistics 12,Finance,2023-12-13,Inbound Sales,426.31
+C21245,Quantum Systems 30,Healthcare,2024-05-02,SEO,25.23
+C21246,Apex Systems 95,Retail,2024-02-14,Referral,15.58
+C21247,Zenith Corp 16,Technology,2024-03-29,Referral,15.53
+C21248,Acme Tech 78,Technology,2023-07-29,Outbound Sales,733.64
+C21249,Zenith Systems 17,Healthcare,2024-02-29,Inbound Sales,382.39
+C21250,Vivid Solutions 94,Technology,2023-04-09,Referral,15.56
+C21251,Nova Ventures 68,Retail,2023-10-05,Outbound Sales,797.02
+C21252,Vivid Global 49,Logistics,2023-11-30,PPC,170.38
+C21253,Quantum Solutions 29,Technology,2024-07-04,SEO,37.14
+C21254,Core Tech 11,Education,2023-06-15,PPC,147.44
+C21255,Core Global 26,Technology,2023-04-28,Outbound Sales,622.95
+C21256,Nova Logistics 87,Logistics,2023-03-03,Outbound Sales,537.56
+C21257,Apex Industries 11,Technology,2023-07-10,Referral,28.19
+C21258,Quantum Industries 91,Finance,2024-09-03,PPC,86.91
+C21259,Helix Industries 42,Healthcare,2024-01-21,PPC,180.04
+C21260,Acme Corp 52,Finance,2024-07-30,Outbound Sales,811.2
+C21261,Stellar Solutions 73,Retail,2023-10-30,SEO,34.13
+C21262,Helix Industries 54,Logistics,2024-06-19,PPC,194.73
+C21263,Vivid Tech 86,Healthcare,2023-11-24,Inbound Sales,350.17
+C21264,Helix Global 46,Technology,2023-09-25,SEO,33.87
+C21265,Nova Logistics 66,Logistics,2024-08-23,Outbound Sales,837.56
+C21266,Summit Tech 18,Retail,2024-05-29,SEO,26.82
+C21267,Acme Logistics 49,Finance,2023-11-29,PPC,146.35
+C21268,Acme Logistics 16,Technology,2023-10-11,SEO,34.68
+C21269,Stellar Tech 55,Logistics,2023-12-07,PPC,113.28
+C21270,Apex Corp 47,Education,2024-11-05,Inbound Sales,361.54
+C21271,Zenith Systems 76,Healthcare,2024-07-27,Inbound Sales,303.23
+C21272,Summit Systems 60,Healthcare,2024-04-12,PPC,143.66
+C21273,Apex Systems 59,Healthcare,2023-05-24,Inbound Sales,357.38
+C21274,Helix Global 21,Logistics,2024-05-19,PPC,134.27
+C21275,Stellar Systems 76,Retail,2024-12-06,SEO,36.08
+C21276,Nova Systems 59,Finance,2024-03-29,SEO,38.52
+C21277,Vivid Industries 14,Finance,2023-12-29,SEO,48.74
+C21278,Summit Ventures 13,Logistics,2024-07-07,Inbound Sales,427.42
+C21279,Apex Ventures 80,Retail,2024-10-30,SEO,38.87
+C21280,Helix Solutions 98,Healthcare,2023-12-16,SEO,23.24
+C21281,Vivid Tech 96,Healthcare,2023-10-19,PPC,124.81
+C21282,Nova Tech 59,Technology,2024-07-18,Referral,29.25
+C21283,Acme Systems 47,Finance,2024-12-06,Outbound Sales,589.1
+C21284,Vivid Global 66,Logistics,2024-06-26,Referral,19.47
+C21285,Apex Corp 75,Education,2024-03-12,SEO,36.23
+C21286,Apex Systems 28,Technology,2025-01-22,PPC,136.58
+C21287,Core Logistics 64,Healthcare,2024-01-13,Outbound Sales,692.63
+C21288,Apex Solutions 10,Technology,2023-09-25,SEO,29.68
+C21289,Acme Logistics 93,Education,2023-09-24,PPC,154.22
+C21290,Nova Tech 25,Finance,2023-07-10,Outbound Sales,848.28
+C21291,Helix Global 45,Logistics,2023-10-11,Outbound Sales,829.85
+C21292,Nova Industries 44,Technology,2023-11-10,Outbound Sales,773.3
+C21293,Apex Logistics 55,Technology,2024-01-21,PPC,148.65
+C21294,Acme Systems 60,Education,2024-08-15,Referral,28.44
+C21295,Summit Corp 56,Technology,2024-04-13,PPC,70.67
+C21296,Zenith Tech 76,Technology,2024-11-16,Referral,20.86
+C21297,Zenith Industries 86,Retail,2024-05-13,Outbound Sales,689.38
+C21298,Nova Tech 39,Technology,2023-09-16,Referral,26.89
+C21299,Summit Systems 16,Technology,2024-12-18,PPC,180.58
+C21300,Nova Industries 81,Finance,2023-10-02,SEO,30.62
+C21301,Acme Corp 62,Finance,2023-07-11,PPC,144.2
+C21302,Quantum Ventures 93,Finance,2023-07-06,Referral,23.51
+C21303,Zenith Tech 46,Education,2024-05-10,SEO,38.72
+C21304,Vivid Tech 17,Technology,2023-11-06,Referral,25.05
+C21305,Summit Logistics 10,Technology,2024-09-06,Inbound Sales,345.43
+C21306,Stellar Global 17,Education,2023-06-16,SEO,34.32
+C21307,Zenith Logistics 80,Technology,2024-06-21,Inbound Sales,424.78
+C21308,Quantum Global 31,Finance,2024-10-20,Referral,29.07
+C21309,Acme Corp 71,Retail,2024-06-23,Inbound Sales,304.91
+C21310,Core Corp 47,Technology,2023-09-23,Inbound Sales,285.58
+C21311,Vivid Ventures 84,Retail,2023-07-18,Outbound Sales,887.29
+C21312,Zenith Ventures 50,Technology,2024-03-26,PPC,201.92
+C21313,Nova Industries 41,Retail,2024-03-14,PPC,119.55
+C21314,Zenith Industries 34,Technology,2023-10-07,Outbound Sales,765.0
+C21315,Nova Logistics 98,Technology,2024-01-24,PPC,148.37
+C21316,Nova Solutions 63,Retail,2024-02-16,PPC,171.07
+C21317,Stellar Systems 34,Technology,2024-07-08,SEO,44.94
+C21318,Core Global 39,Technology,2023-08-03,Outbound Sales,713.41
+C21319,Vivid Tech 58,Technology,2025-01-22,Outbound Sales,700.92
+C21320,Apex Corp 86,Logistics,2023-09-10,PPC,144.13
+C21321,Quantum Logistics 69,Healthcare,2023-08-09,SEO,39.05
+C21322,Quantum Industries 50,Healthcare,2023-05-08,Inbound Sales,293.22
+C21323,Core Ventures 80,Retail,2023-08-27,PPC,194.23
+C21324,Nova Industries 15,Technology,2024-07-05,SEO,60.07
+C21325,Stellar Industries 83,Logistics,2023-12-22,Outbound Sales,699.66
+C21326,Summit Systems 20,Healthcare,2024-04-30,Outbound Sales,866.03
+C21327,Core Global 32,Education,2023-12-26,Inbound Sales,326.71
+C21328,Nova Ventures 57,Retail,2024-04-14,Outbound Sales,956.22
+C21329,Acme Global 38,Finance,2024-01-29,SEO,32.9
+C21330,Vivid Tech 49,Technology,2024-10-05,SEO,34.4
+C21331,Helix Systems 83,Retail,2024-01-12,PPC,161.38
+C21332,Zenith Tech 97,Logistics,2024-02-08,PPC,87.96
+C21333,Vivid Solutions 73,Healthcare,2024-04-25,SEO,45.33
+C21334,Vivid Ventures 96,Logistics,2023-07-07,Inbound Sales,267.03
+C21335,Nova Tech 42,Technology,2023-12-04,SEO,42.65
+C21336,Helix Logistics 17,Technology,2024-03-06,PPC,194.0
+C21337,Core Solutions 36,Retail,2024-08-06,PPC,139.46
+C21338,Core Logistics 16,Healthcare,2023-10-31,Inbound Sales,362.33
+C21339,Vivid Systems 13,Technology,2024-02-12,PPC,104.24
+C21340,Quantum Corp 90,Healthcare,2024-01-08,PPC,193.03
+C21341,Acme Logistics 25,Technology,2023-11-18,Inbound Sales,243.65
+C21342,Helix Tech 19,Technology,2024-01-23,PPC,145.83
+C21343,Apex Solutions 93,Education,2024-03-11,PPC,137.82
+C21344,Summit Logistics 29,Finance,2023-06-05,SEO,44.04
+C21345,Core Corp 21,Finance,2024-08-19,Outbound Sales,765.21
+C21346,Stellar Systems 72,Education,2024-05-26,Outbound Sales,674.92
+C21347,Nova Logistics 49,Healthcare,2023-07-05,PPC,120.47
+C21348,Quantum Logistics 80,Finance,2024-01-25,PPC,153.62
+C21349,Vivid Systems 68,Retail,2024-03-20,SEO,48.43
+C21350,Quantum Solutions 49,Retail,2024-06-12,Referral,32.16
+C21351,Summit Solutions 20,Technology,2023-02-26,Referral,23.29
+C21352,Stellar Corp 60,Retail,2024-02-12,Inbound Sales,333.96
+C21353,Acme Industries 52,Healthcare,2023-10-19,PPC,113.86
+C21354,Nova Systems 28,Education,2024-02-24,Inbound Sales,374.43
+C21355,Nova Industries 30,Healthcare,2024-02-29,PPC,151.24
+C21356,Helix Logistics 40,Technology,2024-05-27,Inbound Sales,266.91
+C21357,Zenith Tech 39,Technology,2023-04-04,Inbound Sales,447.92
+C21358,Nova Systems 28,Logistics,2024-04-27,SEO,37.44
+C21359,Zenith Industries 33,Education,2023-10-17,Outbound Sales,565.63
+C21360,Apex Corp 97,Finance,2023-09-07,PPC,157.07
+C21361,Zenith Solutions 92,Technology,2024-02-07,Outbound Sales,763.66
+C21362,Zenith Industries 42,Technology,2023-10-21,Inbound Sales,339.35
+C21363,Vivid Systems 25,Logistics,2023-09-26,Referral,23.78
+C21364,Quantum Logistics 66,Finance,2023-07-08,Inbound Sales,323.8
+C21365,Helix Ventures 17,Technology,2023-05-24,Inbound Sales,324.52
+C21366,Zenith Logistics 14,Retail,2024-04-28,Outbound Sales,700.52
+C21367,Vivid Solutions 14,Healthcare,2024-08-08,PPC,139.8
+C21368,Apex Global 58,Finance,2024-06-26,Referral,24.55
+C21369,Quantum Tech 87,Education,2023-07-06,Referral,26.36
+C21370,Acme Corp 18,Technology,2023-12-21,SEO,38.5
+C21371,Nova Industries 85,Education,2024-04-14,PPC,164.94
+C21372,Summit Logistics 55,Retail,2023-07-05,PPC,152.05
+C21373,Quantum Logistics 30,Technology,2023-06-11,PPC,148.17
+C21374,Helix Corp 11,Technology,2024-04-29,PPC,152.63
+C21375,Vivid Global 12,Education,2023-05-22,PPC,184.25
+C21376,Helix Ventures 92,Retail,2023-04-01,SEO,37.48
+C21377,Summit Tech 17,Education,2024-04-06,Outbound Sales,734.24
+C21378,Quantum Systems 60,Education,2023-08-27,Outbound Sales,910.22
+C21379,Nova Global 71,Technology,2024-04-19,SEO,43.31
+C21380,Quantum Ventures 33,Finance,2024-04-28,SEO,26.39
+C21381,Helix Ventures 88,Logistics,2023-10-08,PPC,122.27
+C21382,Apex Logistics 97,Finance,2023-12-28,Inbound Sales,450.64
+C21383,Quantum Industries 86,Technology,2024-02-08,Referral,27.69
+C21384,Core Corp 18,Healthcare,2024-04-02,SEO,31.0
+C21385,Apex Ventures 77,Education,2024-01-29,PPC,108.0
+C21386,Zenith Industries 25,Healthcare,2024-02-17,SEO,35.35
+C21387,Nova Corp 70,Retail,2024-04-01,Inbound Sales,449.44
+C21388,Acme Tech 49,Retail,2024-05-30,SEO,47.32
+C21389,Vivid Industries 87,Education,2024-01-02,PPC,151.77
+C21390,Helix Solutions 96,Finance,2024-07-20,Outbound Sales,623.06
+C21391,Core Tech 58,Technology,2023-06-01,Referral,31.87
+C21392,Nova Global 83,Technology,2023-04-22,PPC,153.58
+C21393,Helix Ventures 26,Technology,2023-10-16,Inbound Sales,364.22
+C21394,Summit Corp 49,Finance,2023-11-15,PPC,138.11
+C21395,Apex Tech 91,Logistics,2023-11-08,SEO,44.86
+C21396,Core Corp 57,Technology,2023-08-07,Inbound Sales,296.57
+C21397,Stellar Global 30,Education,2023-10-19,Referral,27.02
+C21398,Apex Corp 37,Education,2024-04-18,SEO,33.25
+C21399,Nova Ventures 46,Logistics,2023-08-12,SEO,27.12
+C21400,Summit Corp 43,Logistics,2024-01-06,Referral,25.6
+C21401,Quantum Corp 25,Retail,2023-12-08,Outbound Sales,761.91
+C21402,Stellar Corp 33,Technology,2024-05-06,PPC,194.85
+C21403,Summit Industries 55,Education,2024-08-20,PPC,175.2
+C21404,Summit Ventures 76,Healthcare,2023-04-18,Referral,19.98
+C21405,Acme Ventures 84,Logistics,2024-06-23,PPC,212.82
+C21406,Quantum Tech 46,Healthcare,2024-09-22,Outbound Sales,965.99
+C21407,Apex Industries 68,Logistics,2023-08-21,Inbound Sales,327.18
+C21408,Stellar Systems 30,Logistics,2023-08-06,SEO,26.57
+C21409,Vivid Solutions 87,Education,2023-11-20,PPC,176.43
+C21410,Nova Logistics 87,Finance,2024-02-08,PPC,141.27
+C21411,Nova Corp 29,Retail,2024-02-03,SEO,46.11
+C21412,Zenith Logistics 55,Technology,2023-12-22,PPC,114.25
+C21413,Stellar Industries 57,Finance,2024-09-13,PPC,164.73
+C21414,Summit Solutions 57,Finance,2024-09-06,SEO,41.41
+C21415,Apex Global 26,Technology,2024-02-14,PPC,135.46
+C21416,Nova Global 27,Technology,2024-10-22,Referral,24.5
+C21417,Acme Systems 34,Finance,2023-10-24,PPC,141.72
+C21418,Acme Tech 68,Education,2024-03-28,PPC,112.23
+C21419,Zenith Industries 86,Finance,2024-03-01,PPC,150.3
+C21420,Acme Global 83,Education,2023-11-05,Referral,27.11
+C21421,Core Corp 65,Technology,2024-02-12,SEO,34.01
+C21422,Zenith Corp 20,Technology,2024-07-07,Inbound Sales,470.92
+C21423,Core Corp 89,Logistics,2023-10-08,Outbound Sales,564.65
+C21424,Nova Tech 10,Education,2024-07-03,PPC,146.86
+C21425,Quantum Corp 47,Technology,2023-12-30,Inbound Sales,394.49
+C21426,Quantum Ventures 17,Retail,2023-12-11,PPC,183.07
+C21427,Stellar Global 29,Logistics,2023-10-08,PPC,170.14
+C21428,Vivid Corp 43,Healthcare,2023-10-23,PPC,120.21
+C21429,Nova Global 45,Technology,2023-07-23,Referral,20.53
+C21430,Acme Tech 82,Education,2024-08-17,SEO,38.46
+C21431,Core Logistics 71,Retail,2024-06-24,Outbound Sales,819.42
+C21432,Acme Industries 48,Logistics,2023-08-19,SEO,34.79
+C21433,Zenith Global 84,Healthcare,2024-11-18,SEO,41.15
+C21434,Summit Industries 51,Education,2023-12-31,Inbound Sales,294.68
+C21435,Nova Logistics 81,Finance,2023-05-07,SEO,38.5
+C21436,Summit Ventures 67,Logistics,2024-05-20,Inbound Sales,402.07
+C21437,Stellar Logistics 50,Finance,2024-04-04,Referral,24.29
+C21438,Apex Industries 81,Logistics,2023-12-22,SEO,48.11
+C21439,Core Global 63,Technology,2023-12-16,Referral,21.03
+C21440,Core Global 73,Education,2023-11-16,PPC,168.06
+C21441,Summit Global 50,Logistics,2023-12-16,Outbound Sales,583.96
+C21442,Vivid Corp 40,Finance,2023-09-11,Inbound Sales,334.56
+C21443,Quantum Industries 80,Education,2024-06-09,Outbound Sales,697.98
+C21444,Zenith Tech 83,Technology,2023-12-10,Referral,14.52
+C21445,Stellar Tech 83,Education,2023-09-02,Outbound Sales,687.17
+C21446,Helix Industries 49,Logistics,2024-07-11,Referral,24.69
+C21447,Core Corp 80,Technology,2023-12-29,SEO,44.3
+C21448,Acme Systems 46,Healthcare,2024-08-25,SEO,43.28
+C21449,Stellar Corp 95,Retail,2023-07-12,Outbound Sales,845.15
+C21450,Vivid Solutions 78,Finance,2024-02-08,SEO,44.39
+C21451,Stellar Global 39,Healthcare,2024-04-26,Inbound Sales,348.73
+C21452,Acme Logistics 14,Finance,2024-03-24,SEO,54.24
+C21453,Core Corp 66,Technology,2024-06-28,PPC,125.84
+C21454,Acme Tech 19,Education,2023-11-19,Outbound Sales,556.99
+C21455,Quantum Global 92,Education,2023-10-27,SEO,37.28
+C21456,Vivid Logistics 70,Logistics,2024-01-27,PPC,171.15
+C21457,Nova Corp 61,Logistics,2024-04-12,SEO,52.28
+C21458,Helix Solutions 92,Finance,2024-01-18,PPC,122.09
+C21459,Zenith Global 30,Technology,2024-03-30,Outbound Sales,726.97
+C21460,Nova Global 25,Technology,2024-01-02,SEO,50.62
+C21461,Zenith Ventures 60,Education,2023-09-15,SEO,42.53
+C21462,Acme Global 99,Technology,2023-07-02,Inbound Sales,235.48
+C21463,Summit Global 55,Education,2023-12-26,PPC,140.28
+C21464,Zenith Ventures 18,Logistics,2023-06-28,Inbound Sales,408.48
+C21465,Core Ventures 77,Finance,2023-08-15,Referral,29.8
+C21466,Quantum Corp 79,Technology,2023-05-24,Outbound Sales,822.43
+C21467,Nova Corp 16,Technology,2023-12-10,SEO,43.35
+C21468,Quantum Logistics 54,Technology,2024-04-08,PPC,162.87
+C21469,Quantum Global 63,Retail,2024-01-25,SEO,46.17
+C21470,Vivid Systems 54,Finance,2023-10-02,SEO,32.04
+C21471,Nova Ventures 57,Technology,2023-11-06,Outbound Sales,922.15
+C21472,Acme Corp 37,Logistics,2024-11-24,Outbound Sales,756.28
+C21473,Core Tech 75,Technology,2023-09-18,SEO,42.77
+C21474,Summit Tech 91,Technology,2023-08-14,PPC,103.97
+C21475,Helix Industries 10,Finance,2023-09-10,Outbound Sales,795.53
+C21476,Nova Systems 59,Technology,2024-03-30,SEO,30.35
+C21477,Nova Solutions 78,Education,2024-06-28,Referral,21.75
+C21478,Acme Industries 62,Logistics,2024-03-05,Inbound Sales,339.79
+C21479,Helix Ventures 35,Education,2024-04-28,SEO,49.63
+C21480,Helix Solutions 45,Technology,2024-10-28,SEO,43.28
+C21481,Apex Global 91,Technology,2023-05-15,Outbound Sales,945.94
+C21482,Acme Corp 33,Healthcare,2023-11-10,Outbound Sales,744.67
+C21483,Apex Systems 11,Logistics,2024-07-04,PPC,113.44
+C21484,Quantum Ventures 65,Logistics,2023-11-03,PPC,161.42
+C21485,Helix Systems 79,Technology,2024-07-27,Inbound Sales,385.93
+C21486,Vivid Logistics 53,Technology,2024-06-08,PPC,167.75
+C21487,Summit Ventures 94,Retail,2023-08-24,SEO,43.86
+C21488,Vivid Ventures 99,Education,2023-09-18,SEO,46.01
+C21489,Core Industries 24,Retail,2024-02-02,SEO,32.99
+C21490,Core Global 33,Education,2025-01-09,Outbound Sales,780.29
+C21491,Acme Logistics 52,Technology,2023-09-01,Inbound Sales,376.95
+C21492,Acme Tech 15,Retail,2023-06-19,PPC,154.47
+C21493,Acme Systems 13,Logistics,2023-08-27,Referral,20.97
+C21494,Acme Systems 92,Education,2024-02-05,Inbound Sales,398.07
+C21495,Summit Systems 78,Finance,2024-05-26,PPC,97.29
+C21496,Stellar Corp 51,Education,2024-03-17,SEO,30.72
+C21497,Summit Ventures 87,Retail,2024-01-22,SEO,40.3
+C21498,Vivid Systems 76,Retail,2023-10-23,SEO,45.95
+C21499,Nova Ventures 43,Finance,2024-03-25,PPC,137.87
+C21500,Quantum Ventures 91,Retail,2023-09-09,Referral,26.03
+C21501,Quantum Industries 59,Healthcare,2024-04-14,SEO,33.23
+C21502,Acme Corp 21,Retail,2024-02-07,Outbound Sales,656.07
+C21503,Acme Industries 37,Education,2023-03-24,PPC,146.13
+C21504,Summit Global 19,Education,2023-02-17,PPC,154.3
+C21505,Quantum Ventures 53,Education,2024-10-28,PPC,120.64
+C21506,Acme Tech 65,Technology,2023-10-10,SEO,42.85
+C21507,Helix Global 23,Technology,2023-07-09,Outbound Sales,562.93
+C21508,Quantum Logistics 17,Technology,2023-09-29,PPC,127.71
+C21509,Helix Corp 12,Finance,2024-09-25,Outbound Sales,489.86
+C21510,Helix Global 13,Finance,2023-07-01,Referral,28.54
+C21511,Nova Tech 55,Technology,2023-07-08,Referral,38.51
+C21512,Apex Systems 86,Technology,2023-07-31,PPC,167.16
+C21513,Apex Corp 47,Technology,2023-05-23,Inbound Sales,321.65
+C21514,Acme Tech 76,Finance,2023-12-29,SEO,44.45
+C21515,Nova Tech 54,Logistics,2024-01-27,Inbound Sales,372.54
+C21516,Zenith Corp 78,Healthcare,2023-10-17,Referral,26.58
+C21517,Acme Ventures 26,Technology,2024-06-05,PPC,129.42
+C21518,Vivid Industries 45,Finance,2023-11-15,PPC,152.57
+C21519,Stellar Industries 37,Education,2024-05-25,PPC,177.02
+C21520,Acme Tech 81,Logistics,2023-04-04,PPC,189.96
+C21521,Core Industries 27,Retail,2024-06-28,Referral,22.15
+C21522,Acme Ventures 30,Technology,2023-08-19,PPC,104.02
+C21523,Zenith Tech 81,Technology,2024-05-31,SEO,37.77
+C21524,Zenith Tech 90,Logistics,2023-07-20,Referral,17.22
+C21525,Zenith Ventures 45,Finance,2023-09-11,SEO,33.98
+C21526,Apex Logistics 12,Finance,2023-07-03,SEO,48.71
+C21527,Vivid Systems 99,Education,2023-04-15,PPC,152.11
+C21528,Acme Ventures 76,Healthcare,2024-11-30,Referral,32.99
+C21529,Helix Solutions 78,Retail,2024-10-25,Inbound Sales,406.23
+C21530,Quantum Global 30,Technology,2024-07-26,SEO,39.21
+C21531,Zenith Corp 26,Retail,2024-07-20,Inbound Sales,374.99
+C21532,Helix Corp 84,Logistics,2023-09-11,SEO,52.71
+C21533,Acme Global 13,Technology,2023-12-13,Inbound Sales,401.59
+C21534,Summit Global 80,Technology,2024-03-08,SEO,29.93
+C21535,Quantum Corp 27,Healthcare,2023-04-20,SEO,34.76
+C21536,Quantum Ventures 33,Technology,2023-08-16,SEO,54.83
+C21537,Zenith Corp 88,Technology,2024-07-29,Inbound Sales,363.33
+C21538,Nova Global 88,Technology,2024-06-24,SEO,33.84
+C21539,Apex Logistics 61,Finance,2023-10-21,SEO,34.63
+C21540,Quantum Systems 63,Healthcare,2024-02-10,Referral,32.91
+C21541,Quantum Industries 44,Technology,2023-03-18,Referral,27.43
+C21542,Core Industries 78,Technology,2023-05-08,PPC,139.84
+C21543,Core Ventures 80,Logistics,2024-06-29,PPC,157.37
+C21544,Stellar Solutions 87,Technology,2023-03-14,Inbound Sales,502.86
+C21545,Apex Solutions 50,Education,2024-08-28,PPC,116.65
+C21546,Quantum Tech 60,Retail,2023-05-19,SEO,44.94
+C21547,Summit Logistics 85,Finance,2023-11-16,Referral,26.99
+C21548,Vivid Ventures 99,Retail,2024-01-11,PPC,115.34
+C21549,Zenith Solutions 97,Logistics,2023-07-16,Inbound Sales,401.44
+C21550,Acme Tech 21,Healthcare,2024-10-31,Outbound Sales,658.46
+C21551,Acme Industries 14,Finance,2023-09-19,PPC,149.78
+C21552,Quantum Logistics 16,Retail,2024-05-12,Outbound Sales,1037.01
+C21553,Helix Logistics 56,Retail,2024-02-16,Outbound Sales,903.66
+C21554,Quantum Industries 45,Healthcare,2023-08-17,Referral,21.75
+C21555,Nova Global 48,Finance,2024-07-07,Referral,20.46
+C21556,Helix Global 67,Healthcare,2023-03-12,SEO,30.18
+C21557,Stellar Systems 65,Healthcare,2024-05-19,Referral,22.89
+C21558,Core Ventures 76,Education,2023-08-15,PPC,117.88
+C21559,Summit Industries 44,Technology,2023-10-06,Inbound Sales,375.5
+C21560,Core Logistics 98,Retail,2023-05-26,Referral,28.59
+C21561,Vivid Solutions 75,Education,2025-01-03,PPC,203.13
+C21562,Acme Corp 69,Healthcare,2024-11-08,Referral,25.03
+C21563,Nova Ventures 32,Healthcare,2023-10-16,PPC,113.59
+C21564,Helix Corp 29,Healthcare,2023-11-06,Outbound Sales,867.24
+C21565,Nova Corp 69,Retail,2024-07-31,Inbound Sales,349.24
+C21566,Helix Industries 21,Technology,2023-12-03,Inbound Sales,363.89
+C21567,Zenith Logistics 88,Retail,2024-02-23,PPC,130.04
+C21568,Stellar Systems 54,Logistics,2023-08-17,PPC,184.13
+C21569,Nova Logistics 91,Education,2024-07-11,Outbound Sales,729.75
+C21570,Core Systems 50,Technology,2023-05-29,SEO,40.5
+C21571,Zenith Industries 98,Retail,2024-11-14,PPC,180.03
+C21572,Quantum Systems 57,Logistics,2024-05-18,Outbound Sales,777.13
+C21573,Summit Ventures 25,Education,2024-02-04,SEO,40.82
+C21574,Summit Industries 66,Retail,2023-10-31,PPC,156.2
+C21575,Apex Corp 49,Technology,2023-09-11,PPC,114.68
+C21576,Apex Ventures 13,Technology,2024-05-11,SEO,43.74
+C21577,Acme Tech 40,Finance,2024-05-03,Outbound Sales,837.29
+C21578,Stellar Global 58,Technology,2024-02-03,PPC,147.75
+C21579,Quantum Corp 36,Technology,2024-03-12,PPC,152.01
+C21580,Acme Solutions 56,Logistics,2023-10-15,PPC,186.98
+C21581,Core Ventures 20,Finance,2024-04-10,Inbound Sales,239.08
+C21582,Stellar Global 18,Logistics,2024-10-08,Inbound Sales,336.6
+C21583,Apex Solutions 91,Technology,2023-10-28,Referral,32.04
+C21584,Stellar Global 47,Finance,2024-10-02,SEO,38.9
+C21585,Quantum Logistics 10,Technology,2024-01-31,Inbound Sales,393.98
+C21586,Vivid Corp 67,Technology,2024-05-09,SEO,51.17
+C21587,Core Logistics 13,Technology,2023-06-21,Outbound Sales,859.21
+C21588,Vivid Tech 53,Technology,2023-04-09,PPC,151.0
+C21589,Zenith Global 41,Finance,2023-08-25,PPC,170.21
+C21590,Vivid Solutions 37,Technology,2023-12-19,PPC,181.55
+C21591,Vivid Corp 46,Retail,2024-12-04,PPC,120.21
+C21592,Nova Corp 44,Technology,2024-02-10,PPC,128.05
+C21593,Summit Tech 38,Technology,2024-02-02,SEO,32.41
+C21594,Nova Industries 30,Technology,2023-08-29,Inbound Sales,291.13
+C21595,Summit Systems 18,Technology,2024-01-27,Inbound Sales,368.49
+C21596,Apex Ventures 35,Healthcare,2023-06-27,PPC,107.55
+C21597,Acme Systems 87,Healthcare,2024-12-14,Inbound Sales,301.01
+C21598,Acme Global 16,Technology,2024-05-10,PPC,174.32
+C21599,Quantum Industries 64,Retail,2024-03-12,PPC,123.3
+C21600,Quantum Industries 72,Education,2024-06-04,Outbound Sales,786.71
+C21601,Zenith Industries 58,Technology,2023-12-22,PPC,136.71
+C21602,Apex Global 84,Finance,2023-03-14,PPC,164.29
+C21603,Vivid Systems 93,Logistics,2024-01-02,Outbound Sales,734.18
+C21604,Summit Tech 74,Technology,2023-08-02,Outbound Sales,684.48
+C21605,Acme Systems 66,Technology,2023-07-13,Outbound Sales,819.55
+C21606,Core Systems 55,Finance,2024-01-09,SEO,42.27
+C21607,Nova Ventures 71,Education,2023-10-15,Inbound Sales,423.33
+C21608,Zenith Systems 71,Technology,2024-07-04,SEO,29.45
+C21609,Core Global 93,Retail,2023-10-21,Referral,18.21
+C21610,Stellar Industries 50,Retail,2023-05-24,Inbound Sales,350.24
+C21611,Acme Tech 15,Education,2023-09-07,SEO,39.64
+C21612,Helix Ventures 84,Healthcare,2024-01-31,PPC,125.68
+C21613,Helix Systems 47,Retail,2024-03-13,SEO,34.72
+C21614,Nova Tech 94,Retail,2023-06-19,SEO,46.37
+C21615,Zenith Tech 14,Retail,2023-09-11,Referral,20.82
+C21616,Zenith Systems 24,Finance,2023-05-20,Outbound Sales,971.47
+C21617,Summit Ventures 90,Finance,2023-07-13,SEO,41.53
+C21618,Summit Logistics 32,Healthcare,2024-05-29,Referral,24.5
+C21619,Summit Tech 57,Education,2024-08-15,Inbound Sales,329.09
+C21620,Helix Industries 12,Healthcare,2023-04-20,PPC,146.8
+C21621,Zenith Systems 23,Healthcare,2024-03-10,SEO,41.78
+C21622,Core Industries 10,Retail,2023-03-27,Outbound Sales,642.43
+C21623,Helix Ventures 55,Technology,2024-06-20,Outbound Sales,666.83
+C21624,Summit Industries 26,Retail,2023-05-18,Outbound Sales,578.13
+C21625,Vivid Global 41,Education,2024-08-11,PPC,142.23
+C21626,Apex Ventures 70,Logistics,2024-01-10,Outbound Sales,829.66
+C21627,Summit Industries 72,Logistics,2024-03-27,PPC,143.6
+C21628,Apex Systems 10,Technology,2024-01-17,Outbound Sales,805.41
+C21629,Apex Global 99,Logistics,2023-10-22,Referral,27.35
+C21630,Quantum Logistics 51,Education,2023-09-19,PPC,145.21
+C21631,Vivid Solutions 90,Technology,2023-12-24,PPC,154.27
+C21632,Vivid Logistics 90,Healthcare,2024-04-17,Referral,23.55
+C21633,Nova Solutions 92,Education,2023-07-24,SEO,33.9
+C21634,Zenith Ventures 23,Logistics,2023-07-20,Outbound Sales,716.8
+C21635,Stellar Industries 93,Finance,2023-09-21,Inbound Sales,281.67
+C21636,Stellar Corp 30,Technology,2024-01-18,Referral,20.93
+C21637,Vivid Systems 44,Retail,2023-06-23,SEO,31.41
+C21638,Stellar Tech 20,Education,2024-01-27,PPC,137.49
+C21639,Zenith Global 12,Finance,2023-07-23,SEO,28.4
+C21640,Vivid Corp 24,Finance,2024-02-24,Referral,16.66
+C21641,Apex Systems 77,Finance,2023-10-13,Outbound Sales,809.1
+C21642,Quantum Global 30,Education,2023-04-10,PPC,117.2
+C21643,Apex Solutions 15,Finance,2024-04-08,PPC,152.04
+C21644,Core Tech 10,Finance,2024-03-16,Inbound Sales,305.84
+C21645,Vivid Corp 56,Logistics,2024-11-18,SEO,38.93
+C21646,Nova Systems 42,Finance,2024-11-16,Inbound Sales,370.46
+C21647,Apex Logistics 86,Technology,2024-08-26,Outbound Sales,797.42
+C21648,Apex Corp 82,Healthcare,2024-08-09,Inbound Sales,285.0
+C21649,Quantum Corp 76,Technology,2023-07-07,Referral,34.74
+C21650,Nova Tech 13,Education,2023-12-02,Outbound Sales,856.73
+C21651,Core Systems 31,Education,2024-10-20,SEO,43.08
+C21652,Stellar Corp 53,Healthcare,2023-05-28,Outbound Sales,693.76
+C21653,Core Systems 92,Technology,2024-09-07,Referral,24.45
+C21654,Zenith Global 97,Technology,2023-11-07,SEO,46.03
+C21655,Apex Solutions 69,Finance,2023-10-09,SEO,18.78
+C21656,Helix Solutions 89,Healthcare,2024-01-08,Inbound Sales,369.19
+C21657,Helix Industries 71,Healthcare,2024-09-21,Outbound Sales,627.6
+C21658,Quantum Solutions 88,Finance,2023-09-01,Outbound Sales,714.98
+C21659,Acme Ventures 63,Technology,2023-05-28,PPC,157.49
+C21660,Stellar Systems 93,Education,2023-10-17,PPC,112.97
+C21661,Core Ventures 55,Education,2024-11-12,Referral,25.25
+C21662,Vivid Logistics 85,Finance,2023-12-17,Outbound Sales,766.57
+C21663,Core Logistics 25,Education,2023-11-24,PPC,142.05
+C21664,Quantum Solutions 23,Technology,2023-11-02,SEO,39.64
+C21665,Summit Solutions 27,Education,2023-12-11,SEO,33.59
+C21666,Acme Systems 14,Technology,2024-05-25,PPC,164.82
+C21667,Core Ventures 62,Technology,2023-08-11,Outbound Sales,593.91
+C21668,Nova Corp 16,Healthcare,2024-03-28,PPC,176.65
+C21669,Helix Ventures 50,Finance,2024-04-07,Inbound Sales,436.73
+C21670,Nova Corp 51,Technology,2024-02-10,PPC,132.39
+C21671,Summit Logistics 75,Technology,2023-08-19,PPC,155.67
+C21672,Summit Ventures 59,Healthcare,2024-11-08,PPC,163.91
+C21673,Apex Logistics 68,Technology,2023-04-05,Outbound Sales,827.89
+C21674,Stellar Tech 46,Technology,2024-05-23,Outbound Sales,676.79
+C21675,Stellar Solutions 51,Logistics,2024-06-17,SEO,31.58
+C21676,Summit Logistics 52,Technology,2023-02-11,PPC,178.55
+C21677,Summit Ventures 79,Education,2023-08-10,SEO,43.54
+C21678,Stellar Systems 45,Healthcare,2023-11-12,PPC,160.64
+C21679,Core Global 27,Technology,2024-04-29,Outbound Sales,833.24
+C21680,Stellar Solutions 60,Finance,2023-10-16,Outbound Sales,482.1
+C21681,Nova Ventures 21,Logistics,2024-07-21,PPC,147.54
+C21682,Nova Logistics 90,Finance,2023-09-30,Inbound Sales,343.76
+C21683,Quantum Global 43,Technology,2023-09-13,PPC,128.8
+C21684,Apex Industries 77,Technology,2024-08-10,PPC,154.5
+C21685,Zenith Tech 49,Finance,2023-05-03,SEO,45.4
+C21686,Zenith Solutions 91,Logistics,2024-07-14,Inbound Sales,393.84
+C21687,Zenith Tech 22,Healthcare,2024-01-24,Outbound Sales,1074.56
+C21688,Zenith Industries 18,Technology,2024-06-30,PPC,160.53
+C21689,Helix Ventures 60,Retail,2023-10-06,PPC,216.29
+C21690,Stellar Systems 18,Technology,2024-05-10,Inbound Sales,256.18
+C21691,Vivid Logistics 74,Technology,2023-12-07,Inbound Sales,261.41
+C21692,Quantum Ventures 14,Technology,2023-09-03,SEO,36.46
+C21693,Nova Logistics 48,Logistics,2024-02-08,PPC,90.14
+C21694,Summit Industries 62,Technology,2024-01-07,SEO,40.82
+C21695,Acme Industries 34,Retail,2023-11-05,PPC,152.16
+C21696,Stellar Global 84,Logistics,2023-11-09,PPC,138.28
+C21697,Vivid Tech 29,Education,2023-10-10,Inbound Sales,282.95
+C21698,Apex Corp 34,Education,2023-09-09,Inbound Sales,249.88
+C21699,Core Solutions 33,Retail,2023-09-23,Inbound Sales,347.53
+C21700,Zenith Solutions 94,Finance,2023-06-13,Outbound Sales,652.57
+C21701,Core Solutions 62,Finance,2024-02-02,Outbound Sales,747.19
+C21702,Summit Global 47,Education,2023-06-18,Inbound Sales,426.44
+C21703,Summit Systems 61,Technology,2023-08-15,PPC,114.47
+C21704,Core Global 14,Healthcare,2023-07-02,Referral,22.03
+C21705,Summit Solutions 55,Retail,2023-08-27,Referral,16.51
+C21706,Nova Ventures 86,Technology,2023-12-09,PPC,162.03
+C21707,Quantum Industries 92,Logistics,2023-10-13,PPC,145.37
+C21708,Core Ventures 48,Logistics,2024-02-07,SEO,36.36
+C21709,Helix Industries 15,Logistics,2024-03-12,SEO,36.6
+C21710,Core Tech 66,Logistics,2023-12-18,SEO,36.89
+C21711,Helix Tech 83,Technology,2024-07-03,SEO,47.37
+C21712,Quantum Industries 92,Education,2024-08-17,PPC,109.09
+C21713,Quantum Logistics 75,Education,2024-05-14,PPC,175.16
+C21714,Helix Solutions 69,Finance,2023-08-16,Referral,27.07
+C21715,Core Tech 86,Finance,2024-02-21,Referral,26.12
+C21716,Core Systems 96,Finance,2023-04-22,PPC,155.08
+C21717,Stellar Tech 31,Logistics,2024-08-23,Referral,30.83
+C21718,Acme Tech 87,Education,2023-11-15,Referral,19.89
+C21719,Helix Ventures 91,Education,2024-04-29,Referral,25.93
+C21720,Apex Solutions 32,Technology,2024-03-09,Outbound Sales,667.4
+C21721,Core Industries 82,Logistics,2024-03-24,PPC,105.7
+C21722,Acme Logistics 45,Finance,2023-12-07,Referral,16.83
+C21723,Vivid Ventures 73,Finance,2024-10-24,SEO,62.63
+C21724,Vivid Industries 30,Technology,2023-06-16,SEO,34.56
+C21725,Zenith Solutions 98,Finance,2023-05-01,SEO,45.84
+C21726,Nova Solutions 60,Technology,2024-07-18,PPC,184.37
+C21727,Stellar Global 28,Technology,2024-07-12,Outbound Sales,812.03
+C21728,Summit Systems 64,Logistics,2025-01-09,SEO,28.59
+C21729,Summit Solutions 80,Finance,2024-08-08,PPC,120.78
+C21730,Zenith Corp 50,Technology,2024-03-01,PPC,157.62
+C21731,Nova Industries 16,Finance,2023-09-26,SEO,38.78
+C21732,Acme Systems 10,Logistics,2023-05-10,Outbound Sales,937.03
+C21733,Helix Global 99,Education,2023-12-21,Outbound Sales,694.76
+C21734,Helix Ventures 15,Logistics,2023-11-03,Inbound Sales,349.06
+C21735,Stellar Industries 75,Technology,2023-05-06,SEO,45.32
+C21736,Helix Global 35,Technology,2024-11-14,Referral,20.08
+C21737,Nova Global 74,Finance,2023-10-02,SEO,29.77
+C21738,Quantum Industries 49,Retail,2024-01-01,PPC,120.88
+C21739,Nova Tech 93,Technology,2023-08-18,PPC,187.3
+C21740,Quantum Ventures 43,Technology,2023-11-25,PPC,135.37
+C21741,Vivid Industries 57,Retail,2024-05-01,PPC,134.28
+C21742,Nova Tech 76,Education,2023-04-19,PPC,121.05
+C21743,Stellar Industries 33,Logistics,2023-05-09,SEO,50.95
+C21744,Summit Systems 35,Technology,2023-12-21,SEO,39.2
+C21745,Core Global 64,Logistics,2025-02-03,Referral,26.17
+C21746,Quantum Tech 91,Retail,2023-07-30,SEO,28.23
+C21747,Stellar Logistics 68,Technology,2024-01-10,PPC,182.87
+C21748,Vivid Logistics 58,Logistics,2024-01-25,Referral,25.18
+C21749,Acme Tech 56,Finance,2024-01-16,PPC,191.96
+C21750,Stellar Systems 20,Healthcare,2023-12-19,SEO,35.58
+C21751,Summit Tech 99,Technology,2024-02-05,Outbound Sales,660.27
+C21752,Summit Tech 33,Logistics,2024-01-03,Referral,21.79
+C21753,Helix Tech 42,Finance,2025-02-25,PPC,169.09
+C21754,Helix Tech 28,Technology,2023-06-28,Outbound Sales,900.13
+C21755,Core Logistics 10,Healthcare,2025-03-12,PPC,220.29
+C21756,Stellar Global 95,Finance,2024-06-07,SEO,46.37
+C21757,Stellar Logistics 10,Technology,2023-09-25,Referral,29.53
+C21758,Helix Tech 43,Education,2024-05-04,Referral,27.62
+C21759,Core Logistics 80,Logistics,2024-09-22,Inbound Sales,322.43
+C21760,Quantum Systems 47,Finance,2023-04-13,SEO,36.6
+C21761,Apex Global 47,Logistics,2024-12-15,SEO,31.09
+C21762,Summit Solutions 32,Technology,2024-04-14,Referral,24.84
+C21763,Zenith Corp 83,Technology,2023-04-20,PPC,119.94
+C21764,Nova Tech 28,Retail,2023-08-03,Inbound Sales,328.43
+C21765,Helix Global 77,Technology,2023-05-11,Referral,26.1
+C21766,Zenith Corp 74,Retail,2024-08-24,Outbound Sales,899.03
+C21767,Helix Ventures 17,Technology,2023-04-30,SEO,49.65
+C21768,Apex Ventures 63,Retail,2024-03-05,Referral,29.81
+C21769,Vivid Solutions 74,Technology,2023-04-04,Referral,33.71
+C21770,Nova Industries 99,Technology,2023-05-28,PPC,161.7
+C21771,Apex Tech 42,Education,2023-09-25,PPC,119.73
+C21772,Acme Solutions 60,Technology,2024-10-06,PPC,142.09
+C21773,Core Systems 54,Technology,2024-01-21,Outbound Sales,640.93
+C21774,Vivid Logistics 79,Education,2023-10-13,Inbound Sales,339.68
+C21775,Apex Corp 50,Technology,2023-12-02,Inbound Sales,391.96
+C21776,Summit Solutions 75,Healthcare,2023-03-15,Inbound Sales,287.29
+C21777,Stellar Industries 86,Healthcare,2023-08-13,PPC,192.86
+C21778,Vivid Corp 97,Technology,2024-03-02,Inbound Sales,327.97
+C21779,Core Corp 29,Healthcare,2023-07-22,Referral,16.66
+C21780,Zenith Corp 78,Healthcare,2023-11-07,Referral,23.26
+C21781,Helix Industries 19,Healthcare,2024-07-28,PPC,118.22
+C21782,Summit Tech 69,Technology,2023-09-16,SEO,40.95
+C21783,Nova Corp 73,Education,2024-01-26,Inbound Sales,391.35
+C21784,Acme Solutions 10,Education,2023-08-22,SEO,46.54
+C21785,Zenith Global 60,Technology,2024-02-13,SEO,39.26
+C21786,Nova Logistics 65,Technology,2023-04-13,PPC,148.19
+C21787,Apex Solutions 46,Retail,2023-09-14,Outbound Sales,603.54
+C21788,Helix Tech 84,Technology,2023-11-30,SEO,40.37
+C21789,Stellar Ventures 61,Retail,2024-04-18,Inbound Sales,328.44
+C21790,Acme Global 31,Technology,2023-07-16,PPC,117.62
+C21791,Acme Corp 50,Retail,2024-12-29,PPC,122.64
+C21792,Core Tech 89,Technology,2023-09-27,Inbound Sales,255.86
+C21793,Summit Logistics 74,Education,2024-09-11,PPC,103.88
+C21794,Apex Ventures 76,Healthcare,2023-08-31,Outbound Sales,694.98
+C21795,Quantum Global 80,Technology,2023-03-28,Inbound Sales,428.76
+C21796,Quantum Corp 27,Logistics,2023-10-14,SEO,52.26
+C21797,Stellar Global 35,Technology,2023-04-16,SEO,34.02
+C21798,Summit Tech 42,Healthcare,2024-04-26,Inbound Sales,364.95
+C21799,Zenith Logistics 47,Logistics,2023-06-09,Outbound Sales,923.97
+C21800,Summit Ventures 74,Education,2024-11-27,Outbound Sales,917.22
+C21801,Summit Solutions 12,Education,2024-02-28,SEO,36.17
+C21802,Zenith Systems 79,Logistics,2023-09-17,SEO,40.05
+C21803,Acme Industries 50,Finance,2023-09-29,PPC,127.6
+C21804,Summit Logistics 38,Education,2024-12-25,PPC,162.67
+C21805,Stellar Systems 11,Technology,2023-04-04,Inbound Sales,259.18
+C21806,Nova Systems 86,Retail,2024-07-14,SEO,47.45
+C21807,Summit Industries 19,Healthcare,2024-01-29,Outbound Sales,882.83
+C21808,Helix Industries 90,Education,2023-10-01,PPC,179.73
+C21809,Zenith Ventures 39,Retail,2023-03-20,Referral,23.14
+C21810,Apex Global 39,Education,2023-05-05,PPC,146.31
+C21811,Stellar Global 99,Retail,2024-01-27,SEO,41.82
+C21812,Nova Corp 50,Retail,2024-03-22,Inbound Sales,332.2
+C21813,Acme Corp 64,Technology,2024-04-27,Outbound Sales,785.82
+C21814,Acme Solutions 61,Technology,2023-10-28,Inbound Sales,342.97
+C21815,Summit Tech 49,Technology,2024-02-18,Referral,23.23
+C21816,Apex Corp 53,Technology,2024-03-30,Outbound Sales,883.37
+C21817,Acme Corp 78,Healthcare,2023-08-17,Inbound Sales,342.14
+C21818,Helix Ventures 34,Retail,2023-07-07,Inbound Sales,248.69
+C21819,Zenith Systems 86,Technology,2024-02-04,SEO,39.64
+C21820,Apex Corp 41,Technology,2024-02-21,Outbound Sales,505.42
+C21821,Core Tech 19,Technology,2024-01-06,SEO,35.84
+C21822,Stellar Industries 11,Technology,2023-07-20,Outbound Sales,596.02
+C21823,Stellar Systems 59,Education,2023-07-15,Referral,27.37
+C21824,Helix Systems 56,Logistics,2023-07-26,SEO,29.84
+C21825,Apex Ventures 59,Finance,2024-07-27,SEO,29.64
+C21826,Nova Corp 37,Technology,2024-08-24,PPC,131.09
+C21827,Acme Solutions 67,Logistics,2024-04-26,PPC,158.7
+C21828,Summit Solutions 92,Healthcare,2023-10-28,SEO,56.18
+C21829,Acme Systems 11,Finance,2023-09-18,Referral,18.99
+C21830,Core Global 99,Logistics,2024-01-02,Outbound Sales,618.78
+C21831,Summit Logistics 98,Finance,2023-09-03,PPC,173.18
+C21832,Summit Corp 52,Retail,2024-02-13,PPC,148.54
+C21833,Apex Tech 86,Finance,2024-03-17,PPC,164.51
+C21834,Acme Systems 81,Finance,2024-03-04,Outbound Sales,980.48
+C21835,Stellar Solutions 92,Finance,2023-08-06,SEO,38.45
+C21836,Helix Tech 33,Logistics,2024-04-21,PPC,106.79
+C21837,Summit Industries 40,Technology,2023-12-21,SEO,45.72
+C21838,Core Tech 94,Healthcare,2023-11-10,PPC,80.61
+C21839,Nova Ventures 60,Healthcare,2024-06-13,SEO,29.9
+C21840,Quantum Ventures 19,Technology,2023-12-14,Referral,28.96
+C21841,Acme Logistics 61,Technology,2024-01-30,Referral,16.94
+C21842,Nova Tech 21,Healthcare,2023-12-13,SEO,41.31
+C21843,Vivid Tech 20,Education,2024-05-19,Referral,29.9
+C21844,Core Global 92,Healthcare,2023-05-06,Referral,33.47
+C21845,Stellar Industries 20,Retail,2024-07-03,Outbound Sales,788.42
+C21846,Zenith Logistics 32,Finance,2023-11-14,SEO,42.42
+C21847,Zenith Global 32,Technology,2024-03-14,PPC,125.42
+C21848,Zenith Industries 30,Technology,2023-09-10,SEO,43.26
+C21849,Helix Global 30,Finance,2023-06-13,Outbound Sales,699.92
+C21850,Helix Global 68,Finance,2024-06-07,Inbound Sales,316.31
+C21851,Vivid Solutions 22,Technology,2024-05-22,Outbound Sales,440.86
+C21852,Quantum Logistics 76,Logistics,2024-07-08,Inbound Sales,286.83
+C21853,Summit Logistics 17,Logistics,2024-04-28,SEO,29.33
+C21854,Apex Systems 94,Technology,2023-10-07,SEO,50.27
+C21855,Acme Global 61,Technology,2024-01-01,PPC,170.27
+C21856,Helix Ventures 12,Logistics,2023-11-09,PPC,149.2
+C21857,Quantum Ventures 10,Healthcare,2023-04-10,Referral,31.77
+C21858,Zenith Global 70,Technology,2023-05-25,PPC,142.11
+C21859,Zenith Ventures 73,Healthcare,2023-03-09,SEO,50.48
+C21860,Stellar Tech 73,Technology,2024-06-18,PPC,140.56
+C21861,Zenith Systems 46,Technology,2024-02-29,SEO,46.91
+C21862,Acme Corp 53,Technology,2024-12-22,SEO,37.76
+C21863,Acme Corp 71,Healthcare,2024-08-11,SEO,49.14
+C21864,Nova Solutions 24,Technology,2023-12-06,Referral,29.05
+C21865,Stellar Ventures 94,Technology,2023-06-16,PPC,129.68
+C21866,Apex Systems 48,Healthcare,2023-09-26,SEO,45.62
+C21867,Acme Industries 46,Finance,2023-09-28,Referral,24.04
+C21868,Summit Solutions 16,Finance,2024-04-06,Referral,27.82
+C21869,Helix Corp 23,Education,2023-12-27,Inbound Sales,296.4
+C21870,Vivid Logistics 28,Technology,2024-06-15,PPC,162.26
+C21871,Helix Tech 95,Retail,2024-04-01,SEO,30.81
+C21872,Stellar Solutions 82,Technology,2023-08-28,PPC,152.99
+C21873,Stellar Corp 63,Logistics,2024-08-09,PPC,176.0
+C21874,Zenith Solutions 69,Education,2023-09-23,Inbound Sales,341.94
+C21875,Core Ventures 96,Technology,2023-07-20,SEO,35.9
+C21876,Stellar Logistics 86,Technology,2024-04-16,Outbound Sales,729.87
+C21877,Zenith Solutions 60,Healthcare,2023-11-02,SEO,37.44
+C21878,Acme Systems 37,Education,2024-04-19,SEO,48.08
+C21879,Helix Ventures 84,Retail,2024-10-01,Outbound Sales,787.45
+C21880,Quantum Corp 83,Retail,2024-08-24,SEO,41.26
+C21881,Summit Systems 27,Education,2023-10-20,PPC,184.64
+C21882,Summit Systems 61,Finance,2023-11-22,SEO,34.11
+C21883,Acme Tech 99,Technology,2024-03-08,Outbound Sales,849.49
+C21884,Helix Corp 14,Healthcare,2024-03-07,SEO,32.41
+C21885,Core Solutions 73,Retail,2023-08-15,SEO,36.54
+C21886,Zenith Ventures 47,Retail,2023-09-23,Inbound Sales,301.57
+C21887,Summit Corp 37,Retail,2023-07-13,Inbound Sales,295.07
+C21888,Nova Tech 97,Retail,2023-09-08,PPC,163.26
+C21889,Summit Logistics 15,Healthcare,2024-05-10,PPC,118.55
+C21890,Core Solutions 13,Technology,2024-11-02,PPC,164.04
+C21891,Zenith Solutions 78,Finance,2023-08-11,SEO,45.95
+C21892,Summit Tech 80,Healthcare,2023-09-01,Inbound Sales,430.94
+C21893,Quantum Tech 25,Finance,2023-11-16,Outbound Sales,850.74
+C21894,Stellar Corp 32,Healthcare,2024-04-10,PPC,145.6
+C21895,Helix Tech 14,Logistics,2023-06-14,PPC,137.08
+C21896,Acme Logistics 19,Technology,2024-02-14,Referral,30.67
+C21897,Apex Solutions 51,Healthcare,2023-10-11,PPC,62.24
+C21898,Summit Solutions 31,Technology,2023-08-03,Inbound Sales,299.09
+C21899,Nova Systems 64,Technology,2023-07-05,SEO,43.15
+C21900,Acme Ventures 29,Retail,2023-07-10,SEO,30.02
+C21901,Stellar Logistics 64,Finance,2024-07-13,Inbound Sales,368.13
+C21902,Apex Solutions 52,Education,2023-09-19,SEO,36.26
+C21903,Apex Global 87,Healthcare,2024-10-25,PPC,156.6
+C21904,Helix Logistics 38,Logistics,2024-06-29,PPC,173.68
+C21905,Zenith Logistics 87,Technology,2023-11-08,PPC,181.1
+C21906,Quantum Global 94,Healthcare,2023-09-25,PPC,158.35
+C21907,Vivid Systems 93,Healthcare,2023-11-08,SEO,46.83
+C21908,Quantum Ventures 56,Healthcare,2023-10-11,PPC,201.36
+C21909,Core Systems 22,Retail,2024-01-01,Outbound Sales,701.76
+C21910,Vivid Tech 68,Technology,2024-04-27,Inbound Sales,246.83
+C21911,Core Ventures 73,Healthcare,2023-10-15,SEO,39.61
+C21912,Zenith Global 49,Healthcare,2024-07-12,SEO,38.85
+C21913,Zenith Global 37,Technology,2024-10-26,SEO,56.3
+C21914,Acme Industries 98,Technology,2023-06-28,PPC,183.86
+C21915,Quantum Industries 73,Retail,2023-06-10,PPC,125.63
+C21916,Helix Tech 90,Technology,2024-12-08,Referral,23.8
+C21917,Acme Systems 77,Technology,2024-08-27,PPC,153.48
+C21918,Stellar Corp 38,Healthcare,2023-09-28,Outbound Sales,796.73
+C21919,Vivid Corp 14,Finance,2024-03-22,SEO,53.15
+C21920,Helix Tech 44,Technology,2023-11-30,SEO,55.0
+C21921,Summit Logistics 16,Education,2024-04-03,PPC,157.36
+C21922,Vivid Systems 41,Technology,2024-08-17,PPC,110.89
+C21923,Zenith Logistics 11,Retail,2023-10-26,Outbound Sales,736.54
+C21924,Apex Corp 59,Technology,2024-06-14,Inbound Sales,392.22
+C21925,Quantum Corp 23,Education,2023-11-19,Inbound Sales,358.07
+C21926,Summit Global 75,Retail,2023-11-18,PPC,206.09
+C21927,Vivid Ventures 38,Technology,2024-01-29,SEO,38.24
+C21928,Quantum Solutions 19,Technology,2023-07-31,PPC,172.68
+C21929,Core Solutions 88,Technology,2023-12-06,Referral,24.33
+C21930,Helix Tech 94,Finance,2024-01-23,Outbound Sales,957.61
+C21931,Quantum Industries 11,Healthcare,2024-09-06,Outbound Sales,735.33
+C21932,Apex Systems 93,Education,2023-05-15,SEO,48.4
+C21933,Apex Industries 37,Retail,2023-09-02,PPC,166.68
+C21934,Zenith Tech 63,Education,2024-11-13,SEO,39.05
+C21935,Acme Logistics 65,Healthcare,2024-04-25,Referral,25.28
+C21936,Stellar Industries 65,Logistics,2023-12-20,PPC,155.72
+C21937,Stellar Solutions 25,Retail,2023-04-30,SEO,34.63
+C21938,Vivid Global 28,Finance,2023-10-19,SEO,41.18
+C21939,Core Global 27,Finance,2024-02-24,PPC,222.54
+C21940,Core Solutions 55,Education,2024-01-29,Inbound Sales,352.28
+C21941,Vivid Logistics 91,Education,2024-08-05,PPC,175.33
+C21942,Apex Systems 18,Healthcare,2024-10-28,Outbound Sales,748.71
+C21943,Quantum Solutions 16,Healthcare,2024-07-02,PPC,162.54
+C21944,Quantum Corp 55,Logistics,2024-10-04,Outbound Sales,915.12
+C21945,Helix Tech 88,Logistics,2023-12-22,SEO,45.02
+C21946,Apex Systems 76,Technology,2024-03-22,PPC,138.6
+C21947,Acme Industries 14,Logistics,2024-05-03,SEO,32.53
+C21948,Helix Corp 95,Logistics,2023-05-13,SEO,37.47
+C21949,Summit Ventures 77,Healthcare,2023-12-16,Inbound Sales,354.2
+C21950,Vivid Systems 67,Finance,2024-01-10,PPC,155.66
+C21951,Core Corp 92,Education,2023-09-09,SEO,41.32
+C21952,Core Global 56,Technology,2024-03-21,PPC,190.75
+C21953,Core Tech 58,Technology,2023-11-23,SEO,42.93
+C21954,Core Logistics 23,Technology,2023-03-25,Outbound Sales,693.87
+C21955,Nova Tech 27,Technology,2024-08-05,Referral,27.21
+C21956,Stellar Industries 27,Finance,2023-11-07,PPC,154.15
+C21957,Nova Systems 12,Logistics,2023-08-24,SEO,59.06
+C21958,Stellar Solutions 40,Logistics,2023-10-06,Inbound Sales,341.3
+C21959,Zenith Global 42,Education,2023-07-02,PPC,113.72
+C21960,Quantum Solutions 93,Technology,2023-11-22,PPC,109.87
+C21961,Acme Tech 33,Logistics,2023-08-20,Inbound Sales,307.66
+C21962,Core Solutions 81,Healthcare,2023-07-07,PPC,161.8
+C21963,Vivid Corp 91,Healthcare,2023-07-27,Referral,27.72
+C21964,Acme Ventures 73,Education,2023-06-17,SEO,43.48
+C21965,Apex Systems 72,Finance,2024-06-09,Referral,19.6
+C21966,Apex Tech 90,Technology,2024-07-20,Inbound Sales,436.07
+C21967,Summit Solutions 87,Technology,2023-12-17,PPC,201.2
+C21968,Quantum Tech 57,Healthcare,2023-12-08,PPC,103.61
+C21969,Acme Systems 47,Technology,2023-09-28,Outbound Sales,801.3
+C21970,Zenith Solutions 25,Healthcare,2024-04-04,Outbound Sales,676.29
+C21971,Nova Industries 21,Education,2023-11-17,SEO,33.08
+C21972,Quantum Systems 23,Technology,2024-07-25,SEO,32.82
+C21973,Nova Systems 60,Retail,2023-10-28,SEO,55.9
+C21974,Apex Corp 40,Education,2023-11-11,PPC,133.24
+C21975,Apex Logistics 83,Technology,2023-10-04,Inbound Sales,262.91
+C21976,Apex Tech 81,Technology,2023-08-26,SEO,36.38
+C21977,Vivid Logistics 81,Finance,2023-10-02,PPC,123.19
+C21978,Apex Systems 14,Logistics,2023-04-30,Referral,22.37
+C21979,Quantum Systems 51,Technology,2023-06-21,Referral,33.64
+C21980,Nova Solutions 79,Technology,2023-09-07,PPC,76.09
+C21981,Summit Ventures 57,Logistics,2023-12-31,SEO,35.89
+C21982,Zenith Industries 90,Finance,2024-02-19,PPC,171.44
+C21983,Vivid Global 91,Healthcare,2023-07-26,SEO,44.33
+C21984,Stellar Global 82,Technology,2023-05-01,PPC,110.17
+C21985,Stellar Industries 59,Logistics,2024-03-07,Outbound Sales,766.88
+C21986,Core Corp 20,Technology,2023-11-04,SEO,31.92
+C21987,Quantum Industries 94,Logistics,2024-06-19,SEO,34.66
+C21988,Vivid Logistics 58,Technology,2024-03-03,Inbound Sales,403.52
+C21989,Nova Corp 36,Education,2024-07-31,Inbound Sales,366.05
+C21990,Summit Logistics 31,Retail,2023-08-15,Inbound Sales,361.77
+C21991,Stellar Tech 18,Finance,2023-08-16,Referral,19.04
+C21992,Summit Ventures 26,Technology,2024-01-07,Inbound Sales,388.69
+C21993,Core Tech 24,Finance,2023-10-04,SEO,35.83
+C21994,Quantum Tech 28,Retail,2023-08-07,PPC,143.46
+C21995,Acme Global 72,Retail,2023-11-25,Referral,26.97
+C21996,Acme Systems 41,Technology,2024-06-23,PPC,163.01
+C21997,Core Solutions 49,Finance,2024-04-05,SEO,47.64
+C21998,Apex Logistics 81,Retail,2024-02-08,Outbound Sales,643.24
+C21999,Apex Corp 84,Logistics,2024-01-17,Inbound Sales,342.44
+C22000,Acme Systems 52,Finance,2023-08-12,PPC,120.77
+C22001,Summit Corp 23,Logistics,2024-05-09,SEO,49.5
+C22002,Quantum Logistics 37,Technology,2023-11-06,Inbound Sales,397.67
+C22003,Acme Solutions 54,Healthcare,2023-05-14,Outbound Sales,817.7
+C22004,Acme Global 91,Retail,2024-07-15,Referral,19.44
+C22005,Nova Industries 65,Healthcare,2024-01-25,SEO,43.29
+C22006,Apex Industries 41,Healthcare,2023-12-15,PPC,131.54
+C22007,Zenith Corp 15,Technology,2024-10-26,PPC,125.06
+C22008,Zenith Corp 49,Technology,2024-03-02,Referral,24.88
+C22009,Zenith Logistics 57,Finance,2023-03-09,Referral,22.57
+C22010,Helix Corp 41,Education,2023-04-22,Outbound Sales,755.88
+C22011,Acme Industries 81,Technology,2024-01-06,SEO,46.59
+C22012,Stellar Logistics 94,Healthcare,2024-04-29,Outbound Sales,748.32
+C22013,Helix Industries 59,Healthcare,2023-08-03,SEO,32.21
+C22014,Zenith Logistics 53,Technology,2024-01-14,Inbound Sales,270.14
+C22015,Zenith Global 85,Finance,2024-12-07,Referral,25.69
+C22016,Zenith Systems 47,Technology,2024-09-28,Outbound Sales,532.94
+C22017,Summit Ventures 38,Logistics,2024-04-22,PPC,143.26
+C22018,Vivid Corp 44,Technology,2023-07-24,Inbound Sales,283.79
+C22019,Zenith Solutions 66,Logistics,2023-04-30,SEO,27.95
+C22020,Helix Solutions 38,Education,2024-06-09,PPC,160.45
+C22021,Acme Corp 13,Technology,2023-12-06,PPC,160.38
+C22022,Stellar Solutions 37,Technology,2024-02-08,Inbound Sales,369.82
+C22023,Acme Solutions 77,Logistics,2023-06-15,Inbound Sales,352.46
+C22024,Zenith Global 65,Retail,2023-11-21,Referral,32.66
+C22025,Core Systems 94,Technology,2023-04-15,Inbound Sales,312.53
+C22026,Quantum Ventures 88,Technology,2024-06-21,PPC,184.9
+C22027,Summit Logistics 77,Retail,2023-12-06,Referral,26.92
+C22028,Summit Global 20,Education,2025-01-31,PPC,177.26
+C22029,Vivid Logistics 34,Education,2024-01-31,SEO,47.77
+C22030,Vivid Ventures 31,Retail,2025-01-14,Referral,24.48
+C22031,Quantum Systems 13,Technology,2024-06-14,SEO,41.58
+C22032,Summit Solutions 74,Retail,2024-02-04,PPC,160.62
+C22033,Nova Tech 72,Education,2023-12-06,PPC,147.49
+C22034,Vivid Corp 69,Logistics,2023-12-04,SEO,33.16
+C22035,Apex Industries 23,Technology,2024-12-29,Inbound Sales,397.19
+C22036,Vivid Tech 22,Education,2023-03-13,PPC,179.39
+C22037,Core Systems 97,Healthcare,2024-02-23,PPC,139.1
+C22038,Core Global 89,Logistics,2023-02-27,SEO,27.88
+C22039,Helix Global 36,Retail,2024-02-27,Outbound Sales,750.27
+C22040,Zenith Systems 63,Finance,2024-01-23,SEO,42.95
+C22041,Quantum Industries 85,Technology,2023-06-03,PPC,193.05
+C22042,Acme Corp 19,Retail,2024-06-28,SEO,47.91
+C22043,Zenith Global 54,Technology,2023-09-05,Referral,19.97
+C22044,Apex Systems 39,Technology,2024-02-09,PPC,154.97
+C22045,Helix Corp 94,Retail,2024-07-29,SEO,31.27
+C22046,Nova Corp 25,Finance,2024-03-28,PPC,150.01
+C22047,Core Logistics 87,Healthcare,2024-05-01,Inbound Sales,387.54
+C22048,Vivid Logistics 71,Retail,2023-06-19,SEO,52.11
+C22049,Helix Solutions 91,Technology,2023-10-10,PPC,153.17
+C22050,Summit Ventures 22,Retail,2024-06-19,SEO,43.02
+C22051,Core Industries 17,Finance,2023-08-20,SEO,45.66
+C22052,Nova Solutions 17,Retail,2023-09-26,Referral,28.12
+C22053,Nova Logistics 37,Education,2024-02-02,SEO,51.23
+C22054,Helix Solutions 62,Technology,2024-08-30,Referral,26.13
+C22055,Core Global 31,Finance,2023-11-20,Referral,21.56
+C22056,Nova Ventures 45,Technology,2023-10-16,SEO,53.8
+C22057,Nova Tech 55,Logistics,2023-12-11,PPC,133.37
+C22058,Apex Industries 89,Technology,2024-11-11,Outbound Sales,682.85
+C22059,Nova Logistics 19,Technology,2024-09-22,PPC,110.04
+C22060,Vivid Tech 51,Technology,2024-05-08,Outbound Sales,756.94
+C22061,Stellar Corp 75,Logistics,2023-10-16,SEO,36.88
+C22062,Quantum Systems 25,Logistics,2023-05-25,Referral,31.71
+C22063,Quantum Corp 94,Technology,2024-07-06,PPC,74.34
+C22064,Core Logistics 58,Healthcare,2023-05-02,PPC,118.63
+C22065,Stellar Solutions 61,Technology,2024-01-13,SEO,53.23
+C22066,Quantum Industries 70,Technology,2023-12-20,Outbound Sales,728.58
+C22067,Acme Systems 90,Logistics,2024-07-21,Outbound Sales,598.61
+C22068,Vivid Logistics 23,Technology,2024-04-02,Referral,22.67
+C22069,Nova Ventures 99,Healthcare,2023-09-21,SEO,38.49
+C22070,Vivid Industries 68,Technology,2024-03-09,PPC,117.14
+C22071,Nova Tech 65,Finance,2024-07-25,SEO,34.45
+C22072,Vivid Industries 27,Finance,2024-04-21,Inbound Sales,224.96
+C22073,Helix Ventures 17,Healthcare,2023-11-28,Referral,25.68
+C22074,Helix Corp 48,Technology,2023-05-16,PPC,151.74
+C22075,Summit Tech 43,Finance,2024-07-28,PPC,176.46
+C22076,Nova Logistics 33,Technology,2024-01-08,SEO,36.57
+C22077,Core Logistics 18,Logistics,2023-02-23,PPC,141.7
+C22078,Vivid Logistics 23,Education,2023-05-19,PPC,113.88
+C22079,Summit Corp 55,Finance,2024-07-14,Outbound Sales,717.58
+C22080,Stellar Solutions 34,Technology,2024-01-21,SEO,33.18
+C22081,Nova Solutions 35,Logistics,2024-01-05,PPC,188.8
+C22082,Apex Global 44,Finance,2023-11-01,Inbound Sales,325.66
+C22083,Helix Logistics 89,Retail,2024-02-05,Referral,24.6
+C22084,Vivid Systems 13,Retail,2023-12-31,SEO,47.92
+C22085,Nova Industries 36,Technology,2023-10-06,PPC,97.53
+C22086,Quantum Corp 25,Retail,2024-04-12,Inbound Sales,284.42
+C22087,Vivid Industries 19,Technology,2023-12-31,SEO,49.84
+C22088,Summit Solutions 51,Logistics,2023-05-23,SEO,40.62
+C22089,Stellar Ventures 52,Education,2023-09-03,PPC,123.99
+C22090,Vivid Tech 56,Healthcare,2023-10-03,SEO,32.93
+C22091,Zenith Systems 77,Retail,2023-11-12,SEO,49.45
+C22092,Acme Systems 41,Retail,2024-01-01,SEO,41.33
+C22093,Quantum Solutions 17,Finance,2023-12-11,PPC,151.06
+C22094,Zenith Systems 30,Technology,2023-04-21,Inbound Sales,327.72
+C22095,Helix Corp 29,Finance,2024-06-22,PPC,170.95
+C22096,Summit Industries 80,Healthcare,2023-11-07,SEO,42.34
+C22097,Core Logistics 75,Technology,2024-01-03,PPC,158.55
+C22098,Quantum Systems 76,Technology,2024-10-05,PPC,115.37
+C22099,Stellar Solutions 89,Retail,2024-10-10,SEO,33.67
+C22100,Acme Ventures 93,Healthcare,2023-11-19,Inbound Sales,382.94
+C22101,Acme Global 56,Finance,2024-01-26,PPC,107.85
+C22102,Zenith Ventures 15,Logistics,2023-12-22,Outbound Sales,764.1
+C22103,Apex Logistics 90,Technology,2023-07-12,Inbound Sales,282.04
+C22104,Helix Ventures 56,Finance,2024-07-18,PPC,152.43
+C22105,Core Tech 73,Finance,2024-06-04,Outbound Sales,650.44
+C22106,Helix Logistics 88,Healthcare,2024-08-07,PPC,133.64
+C22107,Zenith Ventures 55,Finance,2023-07-12,PPC,114.86
+C22108,Quantum Tech 47,Education,2024-07-25,SEO,56.94
+C22109,Apex Industries 70,Education,2023-11-19,Outbound Sales,617.87
+C22110,Vivid Global 52,Technology,2024-11-26,Inbound Sales,328.29
+C22111,Stellar Systems 58,Technology,2024-04-30,PPC,151.1
+C22112,Apex Tech 12,Retail,2024-09-26,PPC,173.08
+C22113,Stellar Logistics 87,Education,2023-12-11,Referral,24.72
+C22114,Summit Ventures 52,Finance,2024-01-20,SEO,26.39
+C22115,Core Industries 41,Logistics,2024-01-07,Outbound Sales,652.64
+C22116,Stellar Tech 35,Finance,2023-06-11,Inbound Sales,271.49
+C22117,Core Ventures 48,Finance,2024-03-22,Outbound Sales,454.8
+C22118,Zenith Global 53,Technology,2023-09-14,Outbound Sales,985.76
+C22119,Zenith Corp 39,Technology,2024-03-07,SEO,56.83
+C22120,Zenith Tech 65,Retail,2023-11-03,Referral,28.28
+C22121,Quantum Solutions 52,Logistics,2023-05-07,PPC,122.48
+C22122,Acme Tech 40,Retail,2023-05-28,SEO,39.76
+C22123,Vivid Global 32,Technology,2024-01-02,PPC,157.48
+C22124,Acme Ventures 90,Technology,2023-07-12,Outbound Sales,772.08
+C22125,Summit Solutions 49,Finance,2023-11-16,Outbound Sales,792.81
+C22126,Core Global 22,Technology,2024-03-22,SEO,42.62
+C22127,Nova Industries 26,Logistics,2023-08-13,Outbound Sales,935.78
+C22128,Stellar Logistics 98,Technology,2023-08-31,SEO,44.98
+C22129,Summit Tech 70,Healthcare,2023-10-27,Outbound Sales,408.56
+C22130,Vivid Industries 10,Retail,2024-07-19,PPC,112.88
+C22131,Nova Corp 32,Technology,2024-11-05,Referral,18.19
+C22132,Stellar Ventures 21,Finance,2024-07-07,PPC,179.44
+C22133,Helix Corp 47,Retail,2023-10-04,Referral,21.86
+C22134,Vivid Systems 88,Technology,2023-07-23,SEO,36.88
+C22135,Apex Corp 76,Education,2023-11-16,Outbound Sales,1062.29
+C22136,Apex Global 86,Finance,2023-07-28,Referral,20.39
+C22137,Zenith Tech 47,Retail,2024-06-09,Inbound Sales,385.32
+C22138,Helix Corp 97,Healthcare,2023-12-03,SEO,36.84
+C22139,Acme Industries 52,Retail,2023-05-24,Outbound Sales,901.05
+C22140,Core Corp 57,Technology,2023-10-14,Outbound Sales,727.57
+C22141,Helix Tech 47,Technology,2024-02-26,SEO,45.66
+C22142,Helix Systems 61,Education,2023-11-28,Inbound Sales,308.94
+C22143,Vivid Global 93,Healthcare,2024-07-03,PPC,117.15
+C22144,Summit Systems 77,Education,2024-08-09,SEO,33.02
+C22145,Quantum Global 50,Logistics,2023-06-27,Inbound Sales,370.87
+C22146,Acme Industries 30,Retail,2024-07-22,Inbound Sales,291.36
+C22147,Quantum Systems 83,Healthcare,2023-12-28,PPC,138.14
+C22148,Stellar Tech 49,Finance,2023-08-25,Referral,28.93
+C22149,Helix Global 91,Education,2023-10-24,SEO,33.92
+C22150,Quantum Industries 77,Healthcare,2024-09-02,Referral,27.93
+C22151,Helix Global 28,Healthcare,2024-06-07,PPC,197.85
+C22152,Acme Industries 59,Technology,2023-07-19,PPC,177.89
+C22153,Acme Corp 72,Healthcare,2023-06-27,Inbound Sales,385.68
+C22154,Summit Ventures 10,Technology,2023-12-06,SEO,38.6
+C22155,Nova Corp 25,Finance,2024-03-16,Referral,23.1
+C22156,Summit Ventures 39,Logistics,2024-01-02,PPC,145.1
+C22157,Helix Systems 84,Retail,2023-08-10,Inbound Sales,326.1
+C22158,Quantum Corp 31,Healthcare,2023-08-08,PPC,139.75
+C22159,Vivid Solutions 19,Retail,2024-01-14,Referral,29.29
+C22160,Nova Tech 22,Education,2023-12-08,Referral,23.93
+C22161,Summit Corp 41,Finance,2024-08-29,Referral,17.31
+C22162,Helix Industries 32,Education,2024-07-16,PPC,173.2
+C22163,Vivid Logistics 49,Logistics,2024-04-23,PPC,128.43
+C22164,Helix Industries 21,Technology,2024-07-08,Inbound Sales,298.0
+C22165,Stellar Corp 77,Education,2023-06-28,SEO,31.2
+C22166,Helix Tech 57,Education,2024-04-12,PPC,122.78
+C22167,Zenith Industries 45,Logistics,2023-03-27,PPC,174.98
+C22168,Zenith Systems 77,Healthcare,2024-10-15,PPC,99.41
+C22169,Quantum Global 70,Logistics,2024-06-15,Referral,27.03
+C22170,Helix Ventures 44,Logistics,2024-06-17,Referral,26.69
+C22171,Vivid Solutions 28,Healthcare,2024-05-05,PPC,127.12
+C22172,Apex Industries 83,Logistics,2023-02-18,Referral,15.72
+C22173,Core Logistics 94,Healthcare,2024-04-05,SEO,38.54
+C22174,Core Solutions 41,Technology,2023-05-26,Referral,33.83
+C22175,Vivid Global 50,Logistics,2023-05-02,Referral,25.35
+C22176,Vivid Systems 89,Healthcare,2024-05-26,Inbound Sales,392.74
+C22177,Apex Solutions 64,Healthcare,2024-05-12,Referral,26.9
+C22178,Quantum Solutions 63,Logistics,2023-04-18,SEO,29.77
+C22179,Nova Global 26,Logistics,2024-01-01,PPC,150.96
+C22180,Vivid Industries 81,Logistics,2024-01-08,SEO,36.64
+C22181,Acme Solutions 17,Education,2024-06-11,Referral,26.4
+C22182,Helix Systems 78,Education,2024-01-31,SEO,20.47
+C22183,Stellar Industries 61,Healthcare,2023-10-20,Inbound Sales,330.31
+C22184,Acme Solutions 34,Technology,2023-05-25,PPC,199.4
+C22185,Stellar Global 54,Technology,2024-04-08,SEO,43.25
+C22186,Apex Ventures 28,Logistics,2023-10-17,SEO,43.94
+C22187,Summit Tech 47,Education,2023-10-17,Inbound Sales,493.93
+C22188,Nova Logistics 20,Logistics,2024-01-23,SEO,45.54
+C22189,Summit Tech 89,Technology,2025-01-26,Referral,25.73
+C22190,Apex Logistics 75,Logistics,2024-02-13,Inbound Sales,285.48
+C22191,Stellar Global 92,Education,2023-11-03,SEO,35.32
+C22192,Acme Industries 17,Logistics,2023-11-16,PPC,144.96
+C22193,Quantum Solutions 69,Logistics,2024-01-24,Inbound Sales,363.64
+C22194,Nova Systems 16,Technology,2024-02-02,SEO,32.91
+C22195,Stellar Solutions 78,Technology,2023-07-12,Outbound Sales,785.2
+C22196,Zenith Logistics 75,Logistics,2024-08-18,SEO,21.52
+C22197,Core Tech 39,Finance,2023-07-28,PPC,175.07
+C22198,Nova Logistics 28,Healthcare,2024-02-28,Outbound Sales,662.83
+C22199,Apex Corp 60,Technology,2024-03-07,PPC,116.69
+C22200,Summit Solutions 53,Healthcare,2023-06-19,Outbound Sales,831.53
+C22201,Vivid Systems 80,Technology,2023-05-11,Outbound Sales,858.57
+C22202,Acme Corp 94,Technology,2024-12-18,SEO,35.69
+C22203,Vivid Solutions 14,Healthcare,2024-01-28,SEO,23.84
+C22204,Core Logistics 85,Finance,2023-11-16,Outbound Sales,758.98
+C22205,Summit Logistics 52,Retail,2025-05-21,Referral,18.98
+C22206,Apex Industries 53,Retail,2024-08-27,Referral,18.89
+C22207,Helix Tech 21,Healthcare,2023-06-01,Outbound Sales,772.92
+C22208,Zenith Global 45,Finance,2024-01-22,PPC,181.33
+C22209,Apex Ventures 88,Technology,2024-01-06,SEO,28.64
+C22210,Stellar Ventures 96,Retail,2023-08-02,SEO,30.86
+C22211,Summit Global 63,Logistics,2023-11-28,Referral,29.71
+C22212,Core Global 49,Education,2024-03-23,Inbound Sales,345.88
+C22213,Apex Corp 15,Healthcare,2024-01-12,Outbound Sales,618.39
+C22214,Summit Solutions 75,Logistics,2023-10-15,SEO,48.0
+C22215,Nova Corp 23,Technology,2024-11-11,SEO,41.95
+C22216,Acme Industries 49,Technology,2023-06-18,Referral,17.26
+C22217,Core Solutions 84,Retail,2024-05-31,PPC,161.21
+C22218,Helix Global 13,Finance,2023-09-07,PPC,161.17
+C22219,Quantum Ventures 55,Technology,2023-12-19,Outbound Sales,773.84
+C22220,Nova Tech 51,Technology,2024-04-13,Inbound Sales,365.32
+C22221,Stellar Global 51,Logistics,2023-10-19,PPC,112.18
+C22222,Zenith Systems 45,Healthcare,2024-05-27,Referral,29.9
+C22223,Helix Logistics 10,Technology,2024-02-03,PPC,143.44
+C22224,Summit Solutions 16,Finance,2023-10-15,Referral,21.49
+C22225,Apex Global 15,Finance,2024-04-10,PPC,134.82
+C22226,Stellar Solutions 41,Technology,2024-10-10,PPC,124.28
+C22227,Zenith Tech 71,Education,2024-01-08,SEO,45.5
+C22228,Stellar Solutions 97,Logistics,2024-03-20,PPC,180.65
+C22229,Stellar Industries 26,Logistics,2025-05-02,PPC,143.41
+C22230,Helix Corp 74,Healthcare,2023-09-04,SEO,52.42
+C22231,Vivid Corp 60,Finance,2024-08-25,Outbound Sales,606.8
+C22232,Helix Global 59,Logistics,2024-01-18,PPC,209.47
+C22233,Quantum Tech 77,Finance,2023-08-09,PPC,167.5
+C22234,Nova Solutions 41,Retail,2023-11-21,Outbound Sales,501.35
+C22235,Apex Industries 94,Technology,2023-07-14,PPC,152.67
+C22236,Stellar Industries 29,Logistics,2024-10-04,SEO,47.8
+C22237,Stellar Corp 94,Technology,2024-02-19,PPC,134.45
+C22238,Stellar Tech 75,Education,2023-08-25,Inbound Sales,409.93
+C22239,Zenith Solutions 60,Technology,2023-09-22,Outbound Sales,845.73
+C22240,Summit Ventures 74,Healthcare,2024-06-02,PPC,162.36
+C22241,Vivid Industries 26,Finance,2024-05-05,Referral,17.75
+C22242,Nova Logistics 53,Finance,2023-07-22,SEO,39.81
+C22243,Acme Solutions 28,Education,2023-06-07,Outbound Sales,571.99
+C22244,Helix Solutions 77,Technology,2024-06-18,PPC,211.62
+C22245,Vivid Ventures 97,Education,2024-08-20,SEO,33.53
+C22246,Acme Corp 89,Technology,2023-06-25,Outbound Sales,820.56
+C22247,Core Corp 57,Logistics,2023-06-08,SEO,28.17
+C22248,Core Logistics 61,Retail,2024-03-07,PPC,108.12
+C22249,Quantum Tech 85,Education,2023-05-22,SEO,32.28
+C22250,Nova Tech 87,Healthcare,2024-06-10,Outbound Sales,689.27
+C22251,Stellar Systems 90,Finance,2023-10-21,Referral,18.87
+C22252,Quantum Solutions 53,Retail,2023-11-26,SEO,38.73
+C22253,Quantum Ventures 83,Logistics,2024-01-20,Inbound Sales,320.32
+C22254,Quantum Systems 96,Technology,2023-11-04,Inbound Sales,317.99
+C22255,Zenith Industries 11,Retail,2024-07-08,Inbound Sales,442.03
+C22256,Stellar Solutions 64,Healthcare,2025-01-28,Outbound Sales,663.19
+C22257,Apex Tech 19,Finance,2023-05-19,Referral,27.36
+C22258,Apex Logistics 92,Retail,2024-04-15,Inbound Sales,365.24
+C22259,Acme Systems 11,Technology,2023-08-04,Outbound Sales,874.6
+C22260,Summit Tech 40,Technology,2024-01-03,PPC,149.2
+C22261,Nova Industries 31,Retail,2024-04-14,SEO,40.34
+C22262,Apex Industries 40,Healthcare,2023-09-18,Referral,22.58
+C22263,Stellar Solutions 25,Finance,2024-01-07,Outbound Sales,643.1
+C22264,Stellar Global 23,Technology,2024-04-29,SEO,42.08
+C22265,Helix Tech 46,Retail,2023-08-11,SEO,41.09
+C22266,Zenith Tech 85,Education,2023-12-14,Outbound Sales,602.45
+C22267,Summit Ventures 85,Logistics,2024-04-22,Outbound Sales,688.94
+C22268,Nova Industries 50,Logistics,2023-08-09,Outbound Sales,788.79
+C22269,Helix Systems 83,Healthcare,2024-12-17,PPC,109.09
+C22270,Vivid Systems 84,Retail,2024-07-03,SEO,36.73
+C22271,Helix Corp 42,Healthcare,2024-06-30,Inbound Sales,360.58
+C22272,Zenith Solutions 46,Technology,2023-11-05,SEO,34.12
+C22273,Quantum Industries 85,Technology,2023-10-25,SEO,47.79
+C22274,Apex Tech 26,Logistics,2023-06-10,Inbound Sales,427.26
+C22275,Vivid Logistics 63,Technology,2023-09-28,Referral,27.54
+C22276,Nova Logistics 38,Finance,2023-10-20,SEO,38.57
+C22277,Vivid Global 23,Retail,2023-07-28,Outbound Sales,810.37
+C22278,Helix Corp 26,Education,2023-06-04,SEO,49.58
+C22279,Zenith Tech 63,Retail,2023-08-22,Inbound Sales,312.46
+C22280,Helix Tech 99,Technology,2024-05-13,SEO,39.18
+C22281,Quantum Industries 18,Retail,2024-01-02,Inbound Sales,495.85
+C22282,Zenith Global 56,Finance,2024-01-26,PPC,204.85
+C22283,Summit Logistics 79,Finance,2025-02-28,PPC,133.15
+C22284,Vivid Logistics 70,Retail,2024-06-03,Referral,26.92
+C22285,Acme Systems 21,Technology,2023-11-27,SEO,36.91
+C22286,Core Global 32,Technology,2024-10-31,SEO,47.26
+C22287,Vivid Corp 13,Technology,2023-10-14,Outbound Sales,892.21
+C22288,Helix Ventures 71,Technology,2023-11-26,Inbound Sales,418.93
+C22289,Nova Corp 75,Logistics,2023-08-29,Referral,18.51
+C22290,Nova Global 17,Finance,2024-08-14,PPC,155.76
+C22291,Summit Industries 18,Technology,2024-12-01,SEO,36.72
+C22292,Apex Ventures 63,Finance,2024-09-13,Outbound Sales,705.09
+C22293,Apex Corp 66,Technology,2023-10-17,Referral,34.88
+C22294,Summit Systems 30,Education,2024-05-11,PPC,143.85
+C22295,Quantum Corp 30,Finance,2023-12-05,PPC,139.81
+C22296,Apex Ventures 59,Finance,2023-08-11,Referral,27.49
+C22297,Stellar Logistics 60,Technology,2024-07-20,PPC,164.51
+C22298,Acme Tech 30,Logistics,2024-04-20,Referral,26.53
+C22299,Nova Logistics 87,Logistics,2024-04-22,SEO,50.35
+C22300,Helix Tech 79,Healthcare,2024-01-15,Outbound Sales,666.98
+C22301,Nova Corp 52,Technology,2024-09-03,Referral,30.86
+C22302,Apex Global 35,Finance,2025-02-22,PPC,149.93
+C22303,Helix Industries 57,Education,2024-09-11,SEO,43.3
+C22304,Apex Systems 65,Education,2023-10-13,SEO,43.76
+C22305,Helix Solutions 80,Technology,2023-09-07,Inbound Sales,420.06
+C22306,Zenith Logistics 51,Finance,2023-12-17,SEO,31.19
+C22307,Zenith Global 66,Finance,2023-10-19,SEO,11.75
+C22308,Stellar Logistics 50,Logistics,2024-09-22,PPC,176.22
+C22309,Quantum Systems 46,Technology,2025-05-08,SEO,30.61
+C22310,Vivid Ventures 52,Healthcare,2024-04-10,Outbound Sales,633.17
+C22311,Quantum Solutions 38,Education,2023-04-17,Inbound Sales,404.87
+C22312,Core Corp 95,Logistics,2023-10-31,PPC,152.25
+C22313,Zenith Corp 64,Logistics,2024-02-11,Inbound Sales,312.77
+C22314,Core Global 46,Retail,2023-07-14,PPC,139.88
+C22315,Apex Tech 15,Retail,2024-03-30,SEO,32.14
+C22316,Quantum Industries 24,Retail,2024-06-15,Outbound Sales,744.46
+C22317,Helix Global 24,Technology,2024-09-28,PPC,119.05
+C22318,Acme Logistics 16,Education,2023-07-04,SEO,52.36
+C22319,Nova Ventures 51,Technology,2024-09-04,Inbound Sales,494.33
+C22320,Vivid Systems 12,Education,2023-05-05,SEO,40.39
+C22321,Apex Corp 26,Finance,2024-03-24,Inbound Sales,316.32
+C22322,Acme Ventures 30,Technology,2023-11-10,PPC,198.5
+C22323,Quantum Corp 39,Retail,2023-07-21,Outbound Sales,800.16
+C22324,Helix Ventures 17,Retail,2024-03-06,SEO,42.67
+C22325,Core Industries 83,Logistics,2023-11-28,SEO,47.22
+C22326,Helix Tech 62,Finance,2025-01-11,PPC,152.63
+C22327,Zenith Industries 32,Retail,2023-07-02,Outbound Sales,844.23
+C22328,Stellar Industries 54,Education,2023-03-12,SEO,42.27
+C22329,Stellar Solutions 87,Education,2023-12-21,Referral,24.17
+C22330,Stellar Logistics 63,Education,2024-08-17,PPC,163.08
+C22331,Zenith Corp 41,Finance,2023-05-01,SEO,40.15
+C22332,Helix Global 96,Healthcare,2024-06-22,SEO,32.5
+C22333,Stellar Tech 10,Technology,2023-10-22,Inbound Sales,442.41
+C22334,Quantum Solutions 93,Healthcare,2024-04-13,SEO,33.27
+C22335,Acme Global 25,Logistics,2023-09-17,PPC,170.6
+C22336,Helix Systems 26,Finance,2023-07-28,Referral,27.41
+C22337,Quantum Industries 52,Technology,2023-08-21,Outbound Sales,834.47
+C22338,Core Tech 20,Education,2024-06-23,SEO,45.66
+C22339,Zenith Systems 32,Healthcare,2023-07-15,Inbound Sales,395.07
+C22340,Quantum Tech 33,Logistics,2023-05-28,Outbound Sales,700.56
+C22341,Acme Solutions 66,Education,2024-04-13,PPC,176.68
+C22342,Quantum Ventures 11,Healthcare,2023-06-21,Referral,20.93
+C22343,Summit Ventures 22,Education,2024-10-28,SEO,44.22
+C22344,Nova Industries 22,Healthcare,2023-03-11,Referral,28.16
+C22345,Core Corp 61,Education,2023-12-17,Outbound Sales,967.13
+C22346,Nova Industries 81,Technology,2023-03-21,PPC,164.05
+C22347,Acme Corp 80,Education,2023-12-12,Outbound Sales,713.12
+C22348,Acme Tech 56,Retail,2024-03-31,PPC,143.06
+C22349,Core Logistics 23,Healthcare,2024-09-07,Outbound Sales,776.99
+C22350,Zenith Global 90,Education,2023-05-03,SEO,32.96
+C22351,Stellar Corp 88,Education,2023-07-08,PPC,113.86
+C22352,Vivid Tech 70,Technology,2024-07-30,SEO,52.71
+C22353,Acme Global 61,Finance,2024-03-19,Outbound Sales,736.0
+C22354,Helix Industries 65,Retail,2023-11-10,PPC,171.83
+C22355,Vivid Systems 59,Finance,2024-03-28,SEO,40.85
+C22356,Summit Ventures 28,Education,2023-08-24,Inbound Sales,401.48
+C22357,Acme Corp 67,Logistics,2024-08-12,Inbound Sales,443.18
+C22358,Core Systems 99,Finance,2024-02-22,PPC,160.54
+C22359,Zenith Systems 42,Education,2023-08-24,PPC,194.47
+C22360,Acme Corp 64,Technology,2024-02-12,PPC,128.87
+C22361,Vivid Global 61,Technology,2024-07-22,Referral,22.13
+C22362,Core Solutions 98,Retail,2023-05-06,Referral,27.49
+C22363,Vivid Industries 99,Technology,2023-11-19,Inbound Sales,284.87
+C22364,Helix Industries 22,Technology,2024-04-03,Outbound Sales,643.28
+C22365,Quantum Logistics 75,Logistics,2023-10-11,SEO,45.94
+C22366,Helix Corp 76,Finance,2024-11-09,SEO,46.44
+C22367,Nova Tech 52,Finance,2023-06-17,PPC,173.98
+C22368,Nova Corp 99,Retail,2024-01-12,Inbound Sales,346.68
+C22369,Nova Logistics 21,Logistics,2023-08-08,Outbound Sales,613.61
+C22370,Nova Ventures 82,Technology,2024-04-26,Outbound Sales,1011.09
+C22371,Vivid Global 63,Technology,2024-04-30,Inbound Sales,255.61
+C22372,Core Logistics 25,Education,2024-09-06,PPC,152.71
+C22373,Stellar Tech 88,Technology,2023-04-21,Outbound Sales,895.36
+C22374,Helix Corp 64,Finance,2024-03-30,SEO,43.25
+C22375,Zenith Industries 67,Technology,2023-12-20,Inbound Sales,232.36
+C22376,Core Ventures 65,Healthcare,2023-11-02,SEO,36.77
+C22377,Helix Systems 60,Retail,2023-10-16,PPC,151.38
+C22378,Acme Logistics 26,Retail,2024-02-08,PPC,158.39
+C22379,Acme Global 66,Technology,2024-04-26,Inbound Sales,358.33
+C22380,Nova Systems 10,Finance,2023-12-25,PPC,103.71
+C22381,Helix Systems 88,Finance,2023-09-23,Referral,25.15
+C22382,Nova Systems 73,Technology,2023-12-07,Referral,24.02
+C22383,Stellar Industries 36,Finance,2023-05-28,PPC,163.01
+C22384,Core Solutions 86,Logistics,2024-02-19,PPC,196.06
+C22385,Vivid Corp 20,Logistics,2024-07-27,PPC,157.07
+C22386,Vivid Solutions 11,Logistics,2023-07-13,SEO,29.18
+C22387,Zenith Industries 85,Finance,2024-03-11,PPC,144.97
+C22388,Core Global 19,Healthcare,2023-11-14,Referral,18.91
+C22389,Acme Ventures 20,Finance,2023-05-11,Inbound Sales,226.29
+C22390,Apex Tech 17,Healthcare,2024-04-26,Referral,25.26
+C22391,Nova Solutions 14,Retail,2024-01-18,Inbound Sales,309.46
+C22392,Nova Solutions 49,Logistics,2025-02-08,Inbound Sales,426.09
+C22393,Stellar Tech 49,Technology,2023-06-27,SEO,34.2
+C22394,Apex Corp 45,Finance,2024-01-11,SEO,27.6
+C22395,Apex Logistics 83,Finance,2023-05-06,SEO,23.56
+C22396,Vivid Logistics 62,Education,2023-12-26,SEO,27.84
+C22397,Helix Logistics 21,Healthcare,2023-06-02,SEO,35.35
+C22398,Acme Solutions 97,Finance,2023-10-15,Referral,25.03
+C22399,Helix Systems 79,Technology,2023-11-06,PPC,184.22
+C22400,Zenith Logistics 99,Technology,2024-03-28,Referral,35.56
+C22401,Quantum Logistics 72,Technology,2023-12-10,SEO,44.11
+C22402,Zenith Solutions 96,Logistics,2024-03-01,SEO,29.56
+C22403,Zenith Tech 19,Finance,2024-06-24,SEO,49.32
+C22404,Stellar Global 65,Education,2023-05-24,SEO,43.77
+C22405,Vivid Tech 99,Retail,2023-04-27,Referral,34.27
+C22406,Vivid Logistics 56,Logistics,2023-08-19,SEO,46.15
+C22407,Helix Industries 65,Retail,2024-06-21,SEO,46.61
+C22408,Helix Ventures 26,Technology,2024-04-08,SEO,53.48
+C22409,Helix Corp 55,Healthcare,2023-04-11,SEO,49.22
+C22410,Helix Industries 41,Logistics,2023-11-09,SEO,37.34
+C22411,Zenith Industries 37,Finance,2024-05-19,PPC,168.06
+C22412,Apex Ventures 93,Finance,2024-08-25,SEO,46.16
+C22413,Acme Tech 15,Finance,2023-07-27,Referral,29.66
+C22414,Summit Corp 87,Technology,2023-09-10,PPC,159.11
+C22415,Vivid Logistics 41,Technology,2023-10-21,SEO,40.29
+C22416,Nova Corp 10,Education,2023-09-26,SEO,26.04
+C22417,Quantum Tech 40,Retail,2023-06-03,PPC,158.49
+C22418,Summit Solutions 13,Technology,2024-03-21,PPC,166.8
+C22419,Acme Tech 53,Education,2023-05-08,Inbound Sales,281.67
+C22420,Stellar Tech 98,Technology,2023-05-15,Inbound Sales,402.45
+C22421,Quantum Corp 86,Retail,2024-07-27,Outbound Sales,811.82
+C22422,Core Systems 43,Healthcare,2023-12-03,Inbound Sales,291.86
+C22423,Quantum Corp 23,Logistics,2025-01-14,Inbound Sales,253.68
+C22424,Core Tech 96,Retail,2023-06-08,Referral,24.06
+C22425,Vivid Industries 20,Retail,2024-05-10,PPC,159.16
+C22426,Apex Global 40,Technology,2024-07-31,Inbound Sales,482.54
+C22427,Zenith Industries 85,Finance,2024-03-14,Outbound Sales,822.34
+C22428,Vivid Logistics 47,Technology,2024-04-05,Referral,25.92
+C22429,Summit Corp 75,Education,2024-01-05,PPC,145.29
+C22430,Vivid Solutions 42,Technology,2024-01-03,SEO,34.09
+C22431,Zenith Systems 12,Technology,2023-11-27,Referral,22.01
+C22432,Core Tech 30,Retail,2024-09-10,SEO,33.77
+C22433,Stellar Corp 27,Technology,2024-06-21,PPC,126.21
+C22434,Summit Solutions 97,Retail,2024-10-21,SEO,46.28
+C22435,Stellar Systems 16,Healthcare,2023-12-03,Referral,27.3
+C22436,Apex Global 73,Technology,2024-11-28,PPC,135.02
+C22437,Acme Solutions 86,Logistics,2023-07-28,Referral,26.55
+C22438,Helix Corp 90,Technology,2023-09-22,SEO,46.3
+C22439,Helix Corp 62,Logistics,2023-04-30,PPC,165.74
+C22440,Core Global 53,Finance,2023-08-23,Referral,25.79
+C22441,Summit Global 58,Retail,2023-09-21,Outbound Sales,636.0
+C22442,Zenith Corp 89,Finance,2024-06-10,SEO,33.97
+C22443,Stellar Corp 41,Logistics,2024-03-17,SEO,25.19
+C22444,Nova Tech 98,Technology,2023-07-18,Referral,21.33
+C22445,Zenith Tech 98,Finance,2024-06-27,PPC,137.53
+C22446,Apex Solutions 15,Retail,2024-05-28,PPC,148.47
+C22447,Summit Corp 55,Education,2024-03-02,Inbound Sales,344.5
+C22448,Nova Tech 47,Healthcare,2024-04-21,SEO,45.4
+C22449,Helix Tech 93,Finance,2024-05-25,PPC,204.01
+C22450,Stellar Tech 95,Healthcare,2023-08-20,Referral,25.02
+C22451,Apex Industries 50,Logistics,2024-06-15,SEO,46.23
+C22452,Vivid Tech 27,Logistics,2024-09-05,Outbound Sales,748.17
+C22453,Apex Corp 98,Finance,2024-01-11,SEO,35.03
+C22454,Quantum Industries 53,Education,2024-01-18,SEO,34.07
+C22455,Quantum Solutions 18,Education,2023-12-14,Referral,21.64
+C22456,Core Industries 66,Technology,2023-07-04,SEO,53.03
+C22457,Zenith Tech 76,Healthcare,2023-03-13,Inbound Sales,418.97
+C22458,Acme Logistics 32,Healthcare,2023-10-12,PPC,176.11
+C22459,Nova Logistics 92,Education,2023-11-08,SEO,43.22
+C22460,Core Corp 31,Healthcare,2024-02-17,PPC,207.65
+C22461,Acme Logistics 57,Finance,2024-08-16,SEO,38.38
+C22462,Acme Industries 59,Education,2025-01-22,Outbound Sales,803.93
+C22463,Stellar Logistics 91,Logistics,2024-07-01,Outbound Sales,623.41
+C22464,Helix Ventures 42,Technology,2023-10-21,PPC,171.01
+C22465,Quantum Logistics 80,Healthcare,2024-10-01,PPC,167.31
+C22466,Apex Corp 94,Technology,2023-09-19,Outbound Sales,696.5
+C22467,Nova Corp 21,Logistics,2023-11-19,SEO,40.91
+C22468,Acme Global 10,Technology,2023-08-27,Inbound Sales,253.0
+C22469,Summit Tech 71,Finance,2024-02-16,Referral,22.62
+C22470,Acme Industries 34,Technology,2023-06-12,PPC,145.0
+C22471,Zenith Solutions 55,Logistics,2023-08-10,Inbound Sales,412.21
+C22472,Acme Ventures 53,Healthcare,2024-01-26,Inbound Sales,296.38
+C22473,Zenith Tech 10,Retail,2024-04-24,PPC,187.69
+C22474,Core Systems 99,Education,2024-03-16,Outbound Sales,738.59
+C22475,Stellar Ventures 21,Logistics,2024-08-28,Inbound Sales,452.26
+C22476,Summit Industries 87,Healthcare,2024-02-18,Outbound Sales,865.81
+C22477,Quantum Systems 71,Finance,2023-07-24,PPC,145.26
+C22478,Nova Ventures 48,Finance,2024-03-25,SEO,34.05
+C22479,Summit Ventures 81,Retail,2023-12-02,SEO,33.52
+C22480,Quantum Ventures 79,Logistics,2023-07-08,Referral,27.06
+C22481,Zenith Tech 21,Logistics,2024-10-11,SEO,46.35
+C22482,Zenith Logistics 49,Retail,2023-07-17,Outbound Sales,869.55
+C22483,Apex Ventures 68,Retail,2023-08-25,SEO,41.62
+C22484,Nova Tech 29,Technology,2024-04-30,PPC,170.21
+C22485,Core Industries 37,Technology,2023-10-17,SEO,36.16
+C22486,Core Ventures 75,Technology,2024-06-20,SEO,61.52
+C22487,Nova Ventures 87,Technology,2023-09-18,SEO,44.53
+C22488,Stellar Logistics 35,Healthcare,2024-12-01,SEO,46.09
+C22489,Quantum Global 27,Education,2023-03-27,Outbound Sales,830.07
+C22490,Core Ventures 32,Technology,2023-11-22,SEO,31.4
+C22491,Apex Systems 46,Technology,2023-10-14,SEO,56.72
+C22492,Helix Ventures 49,Finance,2024-04-05,Referral,28.08
+C22493,Summit Industries 70,Retail,2024-05-01,PPC,151.05
+C22494,Zenith Tech 89,Healthcare,2024-07-04,SEO,49.03
+C22495,Core Industries 67,Logistics,2025-02-12,Inbound Sales,268.28
+C22496,Apex Global 45,Retail,2023-04-26,Referral,29.2
+C22497,Stellar Corp 55,Education,2024-12-02,PPC,160.03
+C22498,Core Tech 69,Finance,2024-02-29,Referral,20.19
+C22499,Core Ventures 55,Finance,2024-03-23,Inbound Sales,297.17
+C22500,Acme Industries 58,Education,2024-01-28,Referral,19.36

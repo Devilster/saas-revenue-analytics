@@ -1,0 +1,91 @@
+-- ============================================================================
+-- SaaS Recurring Revenue & Product Engagement Analytics Platform (SRREAP)
+-- Power BI Ingestion SQL Queries
+-- Author: Antigravity Portfolio Architect
+-- ============================================================================
+
+-- Use these SQL queries in Power BI Desktop (using "Get Data" -> "PostgreSQL database"
+-- or "Import from Database" option) to feed your analytical model directly with clean, 
+-- structured SaaS tables.
+
+-- ----------------------------------------------------------------------------
+-- 1. LOAD CUSTOMER DIMENSION (dim_customers)
+--    Fetches full B2B customer profile details and Customer Acquisition Cost.
+-- ----------------------------------------------------------------------------
+SELECT 
+    customer_id,
+    company_name,
+    industry,
+    signup_date,
+    acquisition_channel,
+    cac
+FROM dim_customers;
+
+-- ----------------------------------------------------------------------------
+-- 2. LOAD PLAN DIMENSION (dim_plans)
+--    Fetches SaaS subscription product metrics.
+-- ----------------------------------------------------------------------------
+SELECT 
+    plan_id,
+    plan_name,
+    monthly_price,
+    seat_limit
+FROM dim_plans;
+
+-- ----------------------------------------------------------------------------
+-- 3. LOAD DATE DIMENSION (dim_dates)
+--    Fetches time intelligence helper columns.
+-- ----------------------------------------------------------------------------
+SELECT 
+    date_key,
+    date,
+    year,
+    quarter,
+    month,
+    month_name,
+    day_of_week,
+    day_name,
+    is_weekend
+FROM dim_dates;
+
+-- ----------------------------------------------------------------------------
+-- 4. LOAD SUBSCRIPTIONS FACT (fact_subscriptions)
+--    Fetches historical monthly customer active recurring revenues.
+-- ----------------------------------------------------------------------------
+SELECT 
+    fact_sub_id,
+    customer_id,
+    plan_id,
+    date_key,
+    mrr_amount
+FROM fact_subscriptions;
+
+-- ----------------------------------------------------------------------------
+-- 5. LOAD USAGE FACT (fact_usage_summary)
+--    Fetches product logs (logins and core module clicks).
+-- ----------------------------------------------------------------------------
+SELECT 
+    fact_usage_id,
+    customer_id,
+    date_key,
+    active_seats,
+    login_count,
+    clicks_dashboard,
+    clicks_reports,
+    clicks_integrations,
+    clicks_settings
+FROM fact_usage_summary;
+
+-- ============================================================================
+-- PRE-AGGREGATED SAAS VIEWS (EXCELLENT FOR DIRECT EXECUTIVE DOCKING)
+-- ============================================================================
+
+-- ----------------------------------------------------------------------------
+-- View Ingestion: Monthly SaaS Growth Performance Metrics
+-- ----------------------------------------------------------------------------
+SELECT * FROM v_saas_metrics;
+
+-- ----------------------------------------------------------------------------
+-- View Ingestion: Churn Risk Accounts Profile
+-- ----------------------------------------------------------------------------
+SELECT * FROM v_churn_risk_profiles;
